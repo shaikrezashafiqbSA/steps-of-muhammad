@@ -183,8 +183,9 @@ const VAULT_NAVIGATION_TREE = [
       { label: "Al-Muʿawwidhāt Before Sleep - Breathe into your palms and wipe your body, three times", gloss: "Al-Muʿawwidhāt 〜 ×3", path: "web/render.html?file=content/05-adhkar-al-layl/02-before-sleep/muawwidhat-nafth.md", num: "1", ref: "Bukhārī 5017", reps: "×3", grade: "sahih", time: ["night-presleep"] },
       { label: "Āyat al-Kursī at Night - A guardian over you, and no devil near until morning", gloss: "Āyat al-Kursī", path: "web/render.html?file=content/05-adhkar-al-layl/02-before-sleep/ayat-al-kursi-guard.md", num: "2", ref: "Bukhārī 2311", grade: "sahih", time: ["night-presleep"] },
       { label: "Tasbīḥ Fāṭimah - Better for you both than a servant", gloss: "Tasbīḥ Fāṭimah 〜 33·33·34", path: "web/render.html?file=content/05-adhkar-al-layl/02-before-sleep/tasbih-fatimah.md", num: "3", ref: "Bukhārī 3705", reps: "×100", grade: "sahih", time: ["night-presleep"] },
-      { label: "Entrusting Myself to Allah - Wuḍūʾ, right side, and you die on the fiṭrah", gloss: "Allāhumma Aslamtu Wajhī Ilayk", path: "web/render.html?file=content/05-adhkar-al-layl/02-before-sleep/aslamtu-wajhi.md", num: "4", ref: "Bukhārī 247", grade: "sahih", time: ["night-presleep"] },
-      { label: "Bismika Amūtu wa Aḥyā - The last words of the day, and the first of the next", gloss: "Bismika Amūtu wa Aḥyā", path: "web/render.html?file=content/05-adhkar-al-layl/02-before-sleep/bismika-amutu-wa-ahya.md", num: "5", ref: "Bukhārī 6312", grade: "sahih", time: ["night-presleep", "day-fajr-adhan"] },
+      { label: "Bismika Amūtu wa Aḥyā - The last words of the day, and the first of the next", gloss: "Bismika Amūtu wa Aḥyā", path: "web/render.html?file=content/05-adhkar-al-layl/02-before-sleep/bismika-amutu-wa-ahya.md", num: "4", ref: "Bukhārī 6312", grade: "sahih", time: ["night-presleep", "day-fajr-adhan"] },
+      { label: "Entrusting Myself to Allah - Wuḍūʾ, right side, and you die on the fiṭrah", gloss: "Allāhumma Aslamtu Wajhī Ilayk", path: "web/render.html?file=content/05-adhkar-al-layl/02-before-sleep/aslamtu-wajhi.md", num: "5", ref: "Bukhārī 247", grade: "sahih", time: ["night-presleep"] },
+      
       // Left sleep
       { type: "family", label: "Left sleep", gloss: "Tahajjud", time: ["night-2nd-third", "night-last-third"] },
       { label: "Waking in the Dark - Say this, then ask, and you are answered", gloss: "Man Taʿārra mina-l-Layl", path: "web/render.html?file=content/05-adhkar-al-layl/03-left-sleep/man-taarra-min-al-layl.md", ref: "Bukhārī 1154", grade: "sahih", time: ["night-2nd-third", "night-last-third"] },
@@ -202,7 +203,8 @@ const VAULT_NAVIGATION_TREE = [
     desc: "Send ṣalawāt upon the Prophet ﷺ",
     items: [
       { label: "Maḥallul Qiyām - The standing recital", gloss: "Ṣalawāt al-Maḥallul Qiyām", path: "web/render.html?file=content/06-salawat/mahalul-qiyam.md", ref: "Compiled wird" },
-      { label: "Ṣalawāt Tafrījiyyah - Relief when a knot will not loosen", gloss: "Ṣalawāt Tafrījiyyah", path: "web/render.html?file=content/06-salawat/salawat-tafrijiyyah.md", ref: "Compiled wird" }
+      { label: "Ṣalawāt Tafrījiyyah - Relief when a knot will not loosen", gloss: "Ṣalawāt Tafrījiyyah", path: "web/render.html?file=content/06-salawat/salawat-tafrijiyyah.md", ref: "Compiled wird" },
+      { label: "JazaAllahu anna Muhammadan", path: "web/render.html?file=content/06-salawat/jazaallahu-anna-muhammad.md", ref: "Al-Muʿjam al-Kabīr 11509", grade: "daif" }
     ]
   },
   {
