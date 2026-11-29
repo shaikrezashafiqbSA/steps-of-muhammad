@@ -182,6 +182,9 @@
     persist();
   }
   function reset(slotId) { delete userPlan.slots[slotId]; persist(); }
+  // Every slot the reader has edited, and a way to send them all back to the default.
+  function customSlots() { return Object.keys(userPlan.slots).filter(id => Array.isArray(userPlan.slots[id])); }
+  function resetAll() { userPlan.slots = {}; persist(); }
 
   function has(slotId, entry) {
     const k = entryKey(normalise(entry));
@@ -358,7 +361,7 @@
     PRAYER_ORDER, PRAYER_NAME, SLOT_DEFS,
     slotsFor: prayer => BY_PRAYER[prayer] || [],
     allSlots: () => PRAYER_ORDER.map(p => ({ prayer: p, name: PRAYER_NAME[p], slots: BY_PRAYER[p] || [] })),
-    entries, defaultEntries, isCustom, reset, has, add, removeAt, move, write,
+    entries, defaultEntries, isCustom, reset, customSlots, resetAll, has, add, removeAt, move, write,
     resolve, library, sets, setById, suggestionsFor, asCollection, shareText, contextFor,
     onChange: fn => listeners.push(fn),
     get version() { return version; }

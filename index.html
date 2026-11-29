@@ -1601,6 +1601,41 @@
     .app-update-btn:disabled { opacity: 0.55; cursor: default; }
     .app-update-btn:disabled:hover { background: rgba(255, 251, 241, 0.7); color: #7D5243; }
     .app-update-status:empty { display: none; }
+    /* Press-and-hold on the footer line opens the secret menu. The line glows
+       while held, so the reader can tell something is happening. */
+    .foam { display: inline-block; padding: 0.3rem 0.4rem; border-radius: 6px; -webkit-touch-callout: none; touch-action: manipulation; transition: color 0.9s ease, text-shadow 0.9s ease; }
+    .foam.holding { color: #B08A4B; text-shadow: 0 0 10px rgba(212, 175, 55, 0.55); }
+    .foam-wrap { position: relative; display: inline-block; }
+    /* The menu floats above the line like a tooltip that stays open, with a small
+       arrow pointing down at it. It sits over the page, so nothing moves. */
+    .secret-pop {
+      position: absolute; left: 50%; bottom: calc(100% + 10px); transform: translateX(-50%);
+      z-index: 60; width: max-content; min-width: 15rem; max-width: calc(100vw - 2rem);
+      padding: 0.35rem; border-radius: 12px; text-align: left;
+      text-transform: none; letter-spacing: normal; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 0.8rem; color: #4A3B36;
+      background: rgba(255, 251, 241, 0.97); border: 1px solid rgba(176, 138, 75, 0.45);
+      box-shadow: 0 10px 28px rgba(74, 59, 54, 0.28); backdrop-filter: blur(8px);
+      animation: secret-in 0.18s ease-out;
+    }
+    .secret-pop[hidden] { display: none; }
+    .secret-pop::after {
+      content: ''; position: absolute; left: 50%; top: 100%; margin-left: -7px;
+      border: 7px solid transparent; border-top-color: rgba(255, 251, 241, 0.97);
+    }
+    @keyframes secret-in { from { opacity: 0; transform: translate(-50%, 6px); } to { opacity: 1; transform: translate(-50%, 0); } }
+    @media (prefers-reduced-motion: reduce) { .secret-pop { animation: none; } }
+    .secret-head { padding: 0.3rem 0.6rem 0.4rem; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: #9A8A7E; }
+    .secret-item {
+      display: flex; align-items: center; gap: 0.6rem; width: 100%; padding: 0.55rem 0.6rem;
+      border: 0; border-radius: 8px; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer;
+    }
+    .secret-item:hover, .secret-item:focus-visible { background: rgba(176, 138, 75, 0.14); outline: none; }
+    .secret-item:disabled { opacity: 0.5; cursor: default; background: transparent; }
+    .secret-ico { width: 1.6rem; height: 1.6rem; flex: none; display: grid; place-items: center; border-radius: 999px; background: rgba(125, 82, 67, 0.1); color: #7D5243; }
+    .secret-txt { display: flex; flex-direction: column; line-height: 1.25; }
+    .secret-txt small { font-size: 0.7rem; color: #8A7A70; }
+    .secret-item.done { opacity: 1; }
+    .secret-item.done .secret-ico { background: #5E7D4F; color: #fff; }
 
     /* ══════════════════════════════════════════════════════
        THE MOON TOOLTIP 〜 opens when the moon on the horizon is tapped
@@ -2206,7 +2241,19 @@
   </button>
 
   <footer class="w-full text-center text-[10px] text-[#7A6F6C] font-mono-app tracking-widest uppercase pb-6 select-none relative z-10">
-    Compiled for ✦ the foam of the seas
+    <!-- Secret menu: press and hold the line for about a second. It floats above
+         the line and stays open until you tap outside it (or press Esc).
+         To add an option, add another <button class="secret-item"> below. -->
+    <span class="foam-wrap">
+      <span id="foam" class="foam">Compiled for ✦ the foam of the seas</span>
+      <div id="secret-menu" class="secret-pop" role="menu" aria-label="Hidden options" hidden>
+        <div class="secret-head">✦ Hidden options</div>
+        <button type="button" role="menuitem" id="btn-reset-lists" class="secret-item">
+          <span class="secret-ico">↺</span>
+          <span class="secret-txt"><b>Reset my lists</b><small id="reset-sub">Bring back the default list for every slot</small></span>
+        </button>
+      </div>
+    </span>
     <div class="app-ver">
       <span id="app-version">v…</span>
       <button type="button" id="btn-update" class="app-update-btn" title="Get the latest version of the app">⟳ Update</button>
@@ -3367,6 +3414,56 @@
         });
       });
     }
+
+    // ── Secret menu: press and hold "Compiled for ✦ the foam of the seas" ──
+    (function () {
+      const foam = document.getElementById('foam');
+      const menu = document.getElementById('secret-menu');
+      const btn = document.getElementById('btn-reset-lists');
+      const sub = document.getElementById('reset-sub');
+      if (!foam || !menu || !btn) return;
+      const HOLD_MS = 1000;
+      let timer = null;
+
+      function refresh() {
+        const n = window.SomPlan ? SomPlan.customSlots().length : 0;
+        btn.disabled = n === 0;
+        btn.classList.remove('done');
+        sub.textContent = n ? `${n} slot${n > 1 ? 's' : ''} edited on this device` : 'Every slot is on the default';
+      }
+      function open() {
+        refresh();
+        menu.hidden = false;
+        if (navigator.vibrate) navigator.vibrate(15);
+        const first = menu.querySelector('.secret-item:not(:disabled)');
+        if (first) first.focus({ preventScroll: true });
+      }
+      function close() { menu.hidden = true; }
+
+      function cancel() { clearTimeout(timer); timer = null; foam.classList.remove('holding'); }
+      foam.addEventListener('pointerdown', () => {
+        cancel();
+        foam.classList.add('holding');
+        timer = setTimeout(() => { cancel(); open(); }, HOLD_MS);
+      });
+      ['pointerup', 'pointerleave', 'pointercancel'].forEach(t => foam.addEventListener(t, cancel));
+      foam.addEventListener('contextmenu', (e) => e.preventDefault());  // no copy menu on a long press
+
+      // Stays open until a tap lands outside the box, or Esc.
+      document.addEventListener('pointerdown', (e) => {
+        if (!menu.hidden && !menu.contains(e.target) && e.target !== foam) close();
+      });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) close(); });
+
+      btn.addEventListener('click', () => {
+        if (!window.SomPlan) return;
+        if (!confirm('Bring back the default list for every time slot? Your own edits will be lost.')) return;
+        SomPlan.resetAll();
+        btn.disabled = true;
+        btn.classList.add('done');
+        sub.textContent = 'Done. Every slot is back on the default';
+      });
+    })();
 
     // ── Version label + Update button (footer) ──
     // The version comes from the service worker the phone is running, so the
