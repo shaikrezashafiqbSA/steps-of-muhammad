@@ -14,7 +14,12 @@
      cap; the app still renders offline once they are cached.
    ════════════════════════════════════════════════════════════════ */
 
-const VERSION = 'v1.8.1';
+/* The app's one version number. The footer shows it and the Update button
+   compares against it. Bump it on every push, or phones keep the old build:
+     last digit   v1.0.0 → v1.0.1   cards, wording, small fixes
+     middle digit v1.0 → v1.1.0     a new feature
+     first digit  v1 → v2.0.0       a big redesign */
+const VERSION = 'v1.0.0';
 const SHELL_CACHE = `shell-${VERSION}`;
 const RUNTIME_CACHE = `runtime-${VERSION}`;
 const CDN_CACHE = `cdn-${VERSION}`;
@@ -206,6 +211,15 @@ self.addEventListener('fetch', (event) => {
 });
 
 /* ── message: allow the page to trigger an immediate update ── */
+/* The page talks to the worker through a MessageChannel and gets its answer on port 0.
+   GET_VERSION  → { version }: the build this phone is actually running.
+   CLEAR_CARDS  → { cleared }: drop cached cards and images so the next open is fresh. */
 self.addEventListener('message', (event) => {
-  if (event.data === 'SKIP_WAITING') self.skipWaiting();
+  if (event.data === 'SKIP_WAITING') { self.skipWaiting(); return; }
+  const reply = event.ports && event.ports[0];
+  if (!reply) return;
+  if (event.data === 'GET_VERSION') reply.postMessage({ version: VERSION });
+  if (event.data === 'CLEAR_CARDS') {
+    event.waitUntil(caches.delete(RUNTIME_CACHE).then((cleared) => reply.postMessage({ cleared })));
+  }
 });
