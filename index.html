@@ -1589,6 +1589,19 @@
     .share-app-btn:hover { background: #7D5243; color: #FFFBF1; transform: translateY(-1px); }
     body.plan-sheet-open .share-app-btn { display: none; }
 
+    /* Version + manual update, in the footer */
+    .app-ver { margin-top: 0.55rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem; flex-wrap: wrap; text-transform: none; letter-spacing: 0.08em; }
+    .app-update-btn {
+      font: inherit; letter-spacing: 0.06em; color: #7D5243; cursor: pointer;
+      padding: 0.2rem 0.6rem; border-radius: 999px;
+      border: 1px solid rgba(176, 138, 75, 0.45); background: rgba(255, 251, 241, 0.7);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .app-update-btn:hover { background: #7D5243; color: #FFFBF1; }
+    .app-update-btn:disabled { opacity: 0.55; cursor: default; }
+    .app-update-btn:disabled:hover { background: rgba(255, 251, 241, 0.7); color: #7D5243; }
+    .app-update-status:empty { display: none; }
+
     /* ══════════════════════════════════════════════════════
        THE MOON TOOLTIP 〜 opens when the moon on the horizon is tapped
        ══════════════════════════════════════════════════════ */
@@ -2194,6 +2207,11 @@
 
   <footer class="w-full text-center text-[10px] text-[#7A6F6C] font-mono-app tracking-widest uppercase pb-6 select-none relative z-10">
     Compiled for ✦ the foam of the seas
+    <div class="app-ver">
+      <span id="app-version">v…</span>
+      <button type="button" id="btn-update" class="app-update-btn" title="Get the latest version of the app">⟳ Update</button>
+      <span id="update-status" class="app-update-status" aria-live="polite"></span>
+    </div>
   </footer>
 
 
@@ -3349,6 +3367,95 @@
         });
       });
     }
+
+    // ── Version label + Update button (footer) ──
+    // The version comes from the service worker the phone is running, so the
+    // label shows the build it really has. With no worker yet (first visit, or
+    // a browser without them) the page came straight from the network, so the
+    // published sw.js is the right answer.
+    (function () {
+      const label = document.getElementById('app-version');
+      const btn = document.getElementById('btn-update');
+      const status = document.getElementById('update-status');
+      if (!label || !btn) return;
+      const sw = navigator.serviceWorker;
+
+      function ask(worker, msg) {
+        return new Promise((resolve) => {
+          const ch = new MessageChannel();
+          const t = setTimeout(() => resolve(null), 2000);
+          ch.port1.onmessage = (e) => { clearTimeout(t); resolve(e.data); };
+          worker.postMessage(msg, [ch.port2]);
+        });
+      }
+      async function publishedVersion() {
+        try {
+          const txt = await (await fetch('sw.js', { cache: 'no-store' })).text();
+          return (txt.match(/const VERSION = '([^']+)'/) || [])[1] || null;
+        } catch (e) { return null; }
+      }
+      async function currentVersion() {
+        const ctl = sw && sw.controller;
+        const r = ctl ? await ask(ctl, 'GET_VERSION') : null;
+        return (r && r.version) || await publishedVersion();
+      }
+      function say(text) { status.textContent = text; }
+
+      currentVersion().then((v) => { label.textContent = v || 'v?'; });
+      try {
+        const was = sessionStorage.getItem('som-updated-from');
+        if (was) { sessionStorage.removeItem('som-updated-from'); currentVersion().then((v) => say(`Updated ${was} → ${v}`)); }
+      } catch (e) { /* private mode */ }
+
+      // Wait for a newly found worker to take over. The worker skips waiting by
+      // itself, and the controllerchange handler above then reloads the page.
+      function waitForTakeover(worker) {
+        return new Promise((resolve) => {
+          const t = setTimeout(() => resolve(false), 20000);
+          worker.addEventListener('statechange', () => {
+            if (worker.state === 'activated') { clearTimeout(t); resolve(true); }
+            if (worker.state === 'redundant') { clearTimeout(t); resolve(false); }
+          });
+        });
+      }
+
+      btn.addEventListener('click', async () => {
+        btn.disabled = true;
+        say('Checking…');
+        try {
+          const reg = sw && await sw.getRegistration();
+          if (!reg) {            // no worker: nothing is cached, a reload is the update
+            say('Reloading…');
+            location.reload();
+            return;
+          }
+          await reg.update();   // fetches sw.js past the browser's own cache
+          const fresh = reg.installing || reg.waiting;
+          if (fresh) {
+            say('Updating…');
+            try { sessionStorage.setItem('som-updated-from', label.textContent); } catch (e) {}
+            if (reg.waiting) reg.waiting.postMessage('SKIP_WAITING');
+            if (!(await waitForTakeover(fresh))) { say('Update failed. Try again'); btn.disabled = false; }
+            return;             // the page reloads itself when the new version takes over
+          }
+          // Same version: still refresh the cards, which are kept from earlier reads.
+          if (reg.active) await ask(reg.active, 'CLEAR_CARDS');
+          say('Up to date ✓');
+        } catch (e) {
+          say(navigator.onLine === false ? 'Offline. Try again later' : 'Could not check. Try again');
+        }
+        btn.disabled = false;
+      });
+
+      // Check quietly whenever the app comes back on screen (at most every
+      // 10 minutes), so an app left open in the background still updates.
+      let lastCheck = Date.now();
+      document.addEventListener('visibilitychange', async () => {
+        if (document.visibilityState !== 'visible' || Date.now() - lastCheck < 10 * 60e3) return;
+        lastCheck = Date.now();
+        try { const reg = sw && await sw.getRegistration(); if (reg) reg.update(); } catch (e) {}
+      });
+    })();
   </script>
 
   <script>
