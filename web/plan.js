@@ -133,10 +133,46 @@
     return out;
   }
 
+  // A slot the reader has edited is saved as a full copy of its card paths, so
+  // when a card file is later moved to another folder the saved copy still points
+  // at the old place and the card fails to open. Repair it by file name: if the
+  // old path is unknown and exactly one known card has the same file name, that
+  // is where it went.
+  let knownPaths = null;
+  function known() {
+    if (knownPaths) return knownPaths;
+    knownPaths = new Set(library().map(r => r.path));
+    if (typeof SOM_DEFAULT_PLAN !== 'undefined') {
+      Object.values(SOM_DEFAULT_PLAN).forEach(list => (list || []).forEach(raw => {
+        const e = normalise(raw);
+        if (e && e.type === 'card') knownPaths.add(e.path);
+      }));
+    }
+    return knownPaths;
+  }
+  function repairPath(p) {
+    const all = known();
+    if (!p || all.has(p)) return p;
+    const name = p.split('/').pop();
+    const hits = [...all].filter(k => k.split('/').pop() === name);
+    return hits.length === 1 ? hits[0] : p;
+  }
+
   function entries(slotId) {
     const mine = userPlan.slots[slotId];
-    if (Array.isArray(mine)) return mine.map(normalise).filter(Boolean);
-    return defaultEntries(slotId);
+    if (!Array.isArray(mine)) return defaultEntries(slotId);
+    let moved = false;
+    const list = mine.map(normalise).filter(Boolean).map(e => {
+      if (e.type !== 'card') return e;
+      const p = repairPath(e.path);
+      if (p !== e.path) { moved = true; return Object.assign({}, e, { path: p }); }
+      return e;
+    });
+    if (moved) {  // save the fix quietly, so it is done once
+      userPlan.slots[slotId] = list;
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(userPlan)); } catch (e) { /* private mode */ }
+    }
+    return list;
   }
   function isCustom(slotId) { return Array.isArray(userPlan.slots[slotId]); }
 
