@@ -204,7 +204,7 @@ const VAULT_NAVIGATION_TREE = [
     items: [
       { label: "Maḥallul Qiyām - The standing recital", gloss: "Ṣalawāt al-Maḥallul Qiyām", path: "web/render.html?file=content/06-salawat/mahalul-qiyam.md", ref: "Compiled wird" },
       { label: "Ṣalawāt Tafrījiyyah - Relief when a knot will not loosen", gloss: "Ṣalawāt Tafrījiyyah", path: "web/render.html?file=content/06-salawat/salawat-tafrijiyyah.md", ref: "Compiled wird" },
-      { label: "JazaAllahu anna Muhammadan", path: "web/render.html?file=content/06-salawat/jazaallahu-anna-muhammad.md", ref: "Al-Muʿjam al-Kabīr 11509", grade: "daif" }
+      { label: "JazaAllahu anna Muhammadan", path: "web/render.html?file=content/06-salawat/jazaallahu-anna-muhammad.md", ref: "Al-Muʿjam al-Kabīr 11509", grade: "daif" },
     ]
   },
   {
@@ -215,6 +215,7 @@ const VAULT_NAVIGATION_TREE = [
     items: [
       { label: "Tawassul Before Al-Fātiḥah - Dedicating its reward to the Prophets, the Companions and the Caliphs", gloss: "Tawassul before Al Fatihah", path: "web/render.html?file=content/07-tahleel/al-fatihah-ilaa-ruhi.md", ref: "Compiled wird" },
       { label: "Dua Arwah by Haji Sajeed", gloss: "Dua Arwah", path: "web/render.html?file=content/07-tahleel/dua-arwah-papa.md", ref: "Compiled wird" },
+      { label: "Dua Jenazah", gloss: "Allahumaghfir lahu wa 'afihi wa' fu 'anhu ...", path: "web/render.html?file=content/07-tahleel/dua-jenazah.md", ref: "Sahih Muslim 963", grade: "sahih" },
     ]
   },
   // {
