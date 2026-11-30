@@ -81,7 +81,7 @@ The Prophet ﷺ **prayed the funeral prayer over a deceased man**, and ʿAwf ibn
 
 </details>
 
-### 🔃Variation: Popular addition (from in the Jāmiʿ at-Tirmidhī 2460)
+### 🔃Variation: Popular addition (from Jāmiʿ at-Tirmidhī 2460)
 
 [[ اللَّهُمَّ | O Allah, | allāhumma ]] [[ اجْعَلْ | make | jʿal ]] [[ قَبْرَهُ | his grave | qabrahu ]] [[ رَوْضَةً | a garden | rawḍatan ]] [[ مِنْ | from | min ]] [[ رِيَاضِ | the gardens | riyāḍi ]] [[ الْجِنَانِ، | of Paradise, | l-jināni ]]
 
