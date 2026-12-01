@@ -289,6 +289,17 @@ This is how you control clause boundaries visually 〜 e.g. one clause per line:
 - **Transliterations use academic diacritics** 〜 ā ī ū · ḥ ṣ ṭ ḍ ẓ · ʿ · ʾ
 - **Tashkeel is mandatory** 〜 every Arabic letter that takes a vowel must show its harakah
 
+**Subject forms (he / she / them):** for a du'a whose subject can change (e.g. the funeral du'a), write the alternate forms in one stack, separated by `~`, always in the order **he ~ she ~ them** ("them" also covers two people):
+
+```
+[[ لَهُ ~ لَهَا ~ لَهُمْ | him, ~ her, ~ them, | lahu ~ lahā ~ lahum ]]
+```
+
+- A field without `~` stays the same in every form (e.g. only the Arabic changes).
+- Only the pronoun is coloured, not the whole word: the ending هُ / هِ / هَا / هُمْ / هِمْ, the English him / her / them / his / their, and the transliteration ending -hu / -hā / -hum. Colours: green (he), rose (she), blue (them).
+- A **He · She · Them** switch appears under the section heading automatically. All switches on the page stay in sync, and the reader's choice is remembered.
+- Use it only in the recited Du'a section. Leave the Dalīl matn exactly as narrated.
+
 ### Block 3 〜 The Collapsible Drawer (`<details>`)
 
 For supplementary content 〜 scholarly context, original Arabic source, deeper dives.
