@@ -654,6 +654,58 @@
     }
 
     /* ════════════════════════════════════════════════
+       SUBJECT FORMS 〜 he / she / them
+       [[ لَهُ ~ لَهَا ~ لَهُمْ | … ]] renders all three forms; the body's
+       data-subject picks which one shows. Only the pronoun itself
+       (هُ / هَا / هُمْ, him / her / them, -hu / -hā / -hum) is coloured.
+       ════════════════════════════════════════════════ */
+    :root {
+      --subj-m: #3C8D4A;   /* he 〜 green */
+      --subj-f: #C8577A;   /* she 〜 rose pink */
+      --subj-p: #3A72B8;   /* them 〜 blue */
+    }
+    body { --subj-c: var(--subj-m); }
+    body[data-subject="f"] { --subj-c: var(--subj-f); }
+    body[data-subject="p"] { --subj-c: var(--subj-p); }
+
+    .fv { display: none; }
+    body:not([data-subject]) .fv[data-f="m"],
+    body[data-subject="m"] .fv[data-f="m"],
+    body[data-subject="f"] .fv[data-f="f"],
+    body[data-subject="p"] .fv[data-f="p"] { display: inline; }
+
+    .markdown-body .ayah .w .subj-hl { color: var(--subj-c); }
+    .markdown-body .ayah .w > i .subj-hl,
+    .markdown-body .ayah .w > u .subj-hl { font-weight: 700; }
+
+    .subject-switch {
+      display: inline-flex;
+      gap: 2px;
+      padding: 3px;
+      margin: 0.25rem 0 0.5rem;
+      border: 1px solid var(--divider-sand);
+      border-radius: 999px;
+      background: rgba(230, 220, 208, 0.3);
+      font-family: 'Inter', sans-serif;
+    }
+    .subject-switch button {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      color: var(--text-taupe);
+      background: transparent;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .subject-switch button[data-f="m"] { --c: var(--subj-m); }
+    .subject-switch button[data-f="f"] { --c: var(--subj-f); }
+    .subject-switch button[data-f="p"] { --c: var(--subj-p); }
+    .subject-switch button:hover { color: var(--c); }
+    .subject-switch button[aria-pressed="true"] { background: var(--c); color: #fff; }
+    .subject-switch button:focus-visible { outline: 2px solid var(--c); outline-offset: 1px; }
+
+    /* ════════════════════════════════════════════════
        COLLAPSIBLE DETAILS 〜 Hadith narration drawer
        ════════════════════════════════════════════════ */
     .markdown-body details {
@@ -1442,22 +1494,100 @@
         const arabic = (ar || '').trim();
         const english = (en || '').trim();
         const translit = (tr || '').trim();
-        let inner = `<b>${arabic}</b>`;
-        if (english) inner += `<i>${english}</i>`;
-        if (translit) inner += `<u>${translit}</u>`;
+        // Subject forms: "he ~ she ~ both ~ them" in any field (see SUBJECT_FORMS)
+        const isVar = [arabic, english, translit].some(s => s.includes('~'));
+        const field = (s, kind) => isVar ? subjectForms(s, kind) : s;
+        let inner = `<b>${field(arabic, 'ar')}</b>`;
+        if (english) inner += `<i>${field(english, 'en')}</i>`;
+        if (translit) inner += `<u>${field(translit, 'tr')}</u>`;
         // optional 4th field: a glossary slug → tapping the word opens content/kalima/<slug>.md
         const slug = (kal || '').trim().replace(/^@/, '').toLowerCase();
+        const label = arabic.split('~')[0].trim();
         const kalAttrs = /^[a-z0-9-]+$/.test(slug)
-          ? ` data-kalima="${slug}" tabindex="0" role="button" aria-label="${arabic}: open glossary entry"` : '';
-        return `<span class="w"${line ? ` data-line="${line}"` : ''}${kalAttrs}>${inner}</span>`;
+          ? ` data-kalima="${slug}" tabindex="0" role="button" aria-label="${label}: open glossary entry"` : '';
+        return `<span class="w${isVar ? ' w-var' : ''}"${line ? ` data-line="${line}"` : ''}${kalAttrs}>${inner}</span>`;
       })
       .replace(/\\\[\[/g, '[[');
 
       rootEl.innerHTML = transformed;
       somParseTips(rootEl);   // {{ word | note }} tooltips (web/tips.js)
       groupAyahs(rootEl);
+      addSubjectSwitches(rootEl);
       wrapHikmahSections(rootEl);
     }
+
+    // ════════════════════════════════════════════
+    // Subject forms 〜 he / she / them
+    //   A field written "لَهُ ~ لَهَا ~ لَهُمْ" holds the three forms in
+    //   SUBJECT_FORMS order. A field with no "~" stays the same in every form.
+    //   Only the pronoun is coloured (SUBJECT_PRONOUN_RE), not the whole word.
+    //   One switch per section (after its heading); all switches stay in sync.
+    // ════════════════════════════════════════════
+    const SUBJECT_FORMS = [
+      { key: 'm', label: 'He' },
+      { key: 'f', label: 'She' },
+      { key: 'p', label: 'Them' }
+    ];
+    const SUBJECT_KEY = 'som-dua-subject';
+    const SUBJECT_PRONOUN_RE = {
+      // attached pronoun at the end of the word: هُ هِ هَا هُمْ هِمْ (before any ، . ؛)
+      ar: /ه[ً-ْٰ]*(?:ا|م[ً-ْ]*)?(?=[\s،؛.]*$)/,
+      en: /\b(?:him|her|them|his|their)\b/gi,
+      // -hu -hi -hā -hum -him at the end of the transliteration
+      tr: /h(?:um|im|u|i|ā)(?=[^a-zāīū]*$)/
+    };
+
+    function subjectForms(s, kind) {
+      const parts = s.split('~').map(p => p.trim());
+      const re = SUBJECT_PRONOUN_RE[kind];
+      return SUBJECT_FORMS.map((f, i) => {
+        let part = parts[Math.min(i, parts.length - 1)];
+        if (re && parts.length > 1) part = part.replace(re, m => `<span class="subj-hl">${m}</span>`);
+        return `<span class="fv" data-f="${f.key}">${part}</span>`;
+      }).join('');
+    }
+
+    function getSubject() {
+      let saved = null;
+      try { saved = localStorage.getItem(SUBJECT_KEY); } catch (e) {}
+      return SUBJECT_FORMS.some(f => f.key === saved) ? saved : 'm';
+    }
+
+    function applySubject(key) {
+      document.body.setAttribute('data-subject', key);
+      try { localStorage.setItem(SUBJECT_KEY, key); } catch (e) {}
+      document.querySelectorAll('.subject-switch button').forEach(b => {
+        b.setAttribute('aria-pressed', b.dataset.f === key);
+      });
+    }
+
+    function addSubjectSwitches(rootEl) {
+      const key = getSubject();
+      rootEl.querySelectorAll('.ayah').forEach(ayah => {
+        if (!ayah.querySelector('.w-var')) return;
+        // walk back to this section's heading (or the start of its container)
+        let anchor = ayah, n = ayah.previousElementSibling;
+        while (n && !/^H[1-6]$/.test(n.tagName) && !n.classList.contains('subject-switch')) {
+          anchor = n;
+          n = n.previousElementSibling;
+        }
+        if (n && n.classList.contains('subject-switch')) return;   // section already has one
+        const sw = document.createElement('div');
+        sw.className = 'subject-switch';
+        sw.setAttribute('role', 'group');
+        sw.setAttribute('aria-label', 'Who the du\'a is for');
+        sw.innerHTML = SUBJECT_FORMS.map(f =>
+          `<button type="button" data-f="${f.key}" aria-pressed="${f.key === key}">${f.label}</button>`
+        ).join('');
+        if (n) n.after(sw); else anchor.before(sw);
+      });
+    }
+
+    document.body.setAttribute('data-subject', getSubject());
+    document.addEventListener('click', e => {
+      const b = e.target.closest && e.target.closest('.subject-switch button');
+      if (b) applySubject(b.dataset.f);
+    });
 
     // "## {{ Hikmah | @hikmah }}" plus what follows it (up to the next heading, drawer or rule)
     // goes in one .hikmah-box, so the whole section can carry the gleam.

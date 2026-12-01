@@ -19,19 +19,19 @@ The Prophet ﷺ **prayed the funeral prayer over a deceased man**, and ʿAwf ibn
 
 ## 📜✨ Du'a
 
-[[ اللَّهُمَّ | O Allah, | allāhumma ]] [[ اغْفِرْ | forgive | ghfir ]] [[ لَهُ | him, | lahu ]] [[ وَارْحَمْهُ | and have mercy on him, | wa-rḥamhu ]] [[ وَعَافِهِ | and grant him well-being, | wa-ʿāfihi ]] [[ وَاعْفُ | and pardon | wa-ʿfu ]] [[ عَنْهُ، | him; | ʿanhu ]]
+[[ اللَّهُمَّ | O Allah, | allāhumma ]] [[ اغْفِرْ | forgive | ghfir ]] [[ لَهُ ~ لَهَا ~ لَهُمْ | him, ~ her, ~ them, | lahu ~ lahā ~ lahum ]] [[ وَارْحَمْهُ ~ وَارْحَمْهَا ~ وَارْحَمْهُمْ | and have mercy on him, ~ and have mercy on her, ~ and have mercy on them, | wa-rḥamhu ~ wa-rḥamhā ~ wa-rḥamhum ]] [[ وَعَافِهِ ~ وَعَافِهَا ~ وَعَافِهِمْ | and grant him well-being, ~ and grant her well-being, ~ and grant them well-being, | wa-ʿāfihi ~ wa-ʿāfihā ~ wa-ʿāfihim ]] [[ وَاعْفُ | and pardon | wa-ʿfu ]] [[ عَنْهُ، ~ عَنْهَا، ~ عَنْهُمْ، | him; ~ her; ~ them; | ʿanhu ~ ʿanhā ~ ʿanhum ]]
 
-[[ وَأَكْرِمْ | and honour | wa-akrim ]] [[ نُزُلَهُ، | his lodging, | nuzulahu ]] [[ وَوَسِّعْ | and make wide | wa-wassiʿ ]] [[ مُدْخَلَهُ، | his entry; | mudkhalahu ]]
+[[ وَأَكْرِمْ | and honour | wa-akrim ]] [[ نُزُلَهُ، ~ نُزُلَهَا، ~ نُزُلَهُمْ، | his lodging, ~ her lodging, ~ their lodging, | nuzulahu ~ nuzulahā ~ nuzulahum ]] [[ وَوَسِّعْ | and make wide | wa-wassiʿ ]] [[ مُدْخَلَهُ، ~ مُدْخَلَهَا، ~ مُدْخَلَهُمْ، | his entry; ~ her entry; ~ their entry; | mudkhalahu ~ mudkhalahā ~ mudkhalahum ]]
 
-[[ وَاغْسِلْهُ | and wash him | wa-ghsilhu ]] [[ بِالْمَاءِ | with water | bil-māʾi ]] [[ وَالثَّلْجِ | and snow | wa-th-thalji ]] [[ وَالْبَرَدِ، | and hail, | wa-l-baradi ]]
+[[ وَاغْسِلْهُ ~ وَاغْسِلْهَا ~ وَاغْسِلْهُمْ | and wash him ~ and wash her ~ and wash them | wa-ghsilhu ~ wa-ghsilhā ~ wa-ghsilhum ]] [[ بِالْمَاءِ | with water | bil-māʾi ]] [[ وَالثَّلْجِ | and snow | wa-th-thalji ]] [[ وَالْبَرَدِ، | and hail, | wa-l-baradi ]]
 
-[[ وَنَقِّهِ | and cleanse him | wa-naqqihi ]] [[ مِنَ | of | mina ]] [[ الْخَطَايَا | the sins | l-khaṭāyā ]] [[ كَمَا | as | kamā ]] [[ يُنَقَّى | is cleansed | yunaqqā ]] [[ الثَّوْبُ | the garment | th-thawbu ]] [[ الْأَبْيَضُ | white | l-abyaḍu ]] [[ مِنَ | of | mina ]] [[ الدَّنَسِ، | dirt; | d-danasi ]]
+[[ وَنَقِّهِ ~ وَنَقِّهَا ~ وَنَقِّهِمْ | and cleanse him ~ and cleanse her ~ and cleanse them | wa-naqqihi ~ wa-naqqihā ~ wa-naqqihim ]] [[ مِنَ | of | mina ]] [[ الْخَطَايَا | the sins | l-khaṭāyā ]] [[ كَمَا | as | kamā ]] [[ يُنَقَّى | is cleansed | yunaqqā ]] [[ الثَّوْبُ | the garment | th-thawbu ]] [[ الْأَبْيَضُ | white | l-abyaḍu ]] [[ مِنَ | of | mina ]] [[ الدَّنَسِ، | dirt; | d-danasi ]]
 
-[[ وَأَبْدِلْهُ | and give him in exchange | wa-abdilhu ]] [[ دَارًا | a home | dāran ]] [[ خَيْرًا | better | khayran ]] [[ مِنْ | than | min ]] [[ دَارِهِ، | his home, | dārihi ]]
+[[ وَأَبْدِلْهُ ~ وَأَبْدِلْهَا ~ وَأَبْدِلْهُمْ | and give him in exchange ~ and give her in exchange ~ and give them in exchange | wa-abdilhu ~ wa-abdilhā ~ wa-abdilhum ]] [[ دَارًا | a home | dāran ]] [[ خَيْرًا | better | khayran ]] [[ مِنْ | than | min ]] [[ دَارِهِ، ~ دَارِهَا، ~ دَارِهِمْ، | his home, ~ her home, ~ their home, | dārihi ~ dārihā ~ dārihim ]]
 
-[[ وَأَهْلًا | and a family | wa-ahlan ]] [[ خَيْرًا | better | khayran ]] [[ مِنْ | than | min ]] [[ أَهْلِهِ، | his family; | ahlihi ]]
+[[ وَأَهْلًا | and a family | wa-ahlan ]] [[ خَيْرًا | better | khayran ]] [[ مِنْ | than | min ]] [[ أَهْلِهِ، ~ أَهْلِهَا، ~ أَهْلِهِمْ، | his family; ~ her family; ~ their family; | ahlihi ~ ahlihā ~ ahlihim ]]
 
-[[ وَقِهِ | and protect him from | wa-qihi ]] [[ فِتْنَةَ | the trial | fitnata ]] [[ الْقَبْرِ | of the grave | l-qabri ]] [[ وَعَذَابَ | and the punishment | wa-ʿadhāba ]] [[ النَّارِ. | of the Fire. | n-nāri ]]
+[[ وَقِهِ ~ وَقِهَا ~ وَقِهِمْ | and protect him from ~ and protect her from ~ and protect them from | wa-qihi ~ wa-qihā ~ wa-qihim ]] [[ فِتْنَةَ | the trial | fitnata ]] [[ الْقَبْرِ | of the grave | l-qabri ]] [[ وَعَذَابَ | and the punishment | wa-ʿadhāba ]] [[ النَّارِ. | of the Fire. | n-nāri ]]
 
 <details>
 <summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
@@ -83,11 +83,11 @@ The Prophet ﷺ **prayed the funeral prayer over a deceased man**, and ʿAwf ibn
 
 ### 🔃Variation: Popular addition (from Jāmiʿ at-Tirmidhī 2460)
 
-[[ اللَّهُمَّ | O Allah, | allāhumma ]] [[ اجْعَلْ | make | jʿal ]] [[ قَبْرَهُ | his grave | qabrahu ]] [[ رَوْضَةً | a garden | rawḍatan ]] [[ مِنْ | from | min ]] [[ رِيَاضِ | the gardens | riyāḍi ]] [[ الْجِنَانِ، | of Paradise, | l-jināni ]]
+[[ اللَّهُمَّ | O Allah, | allāhumma ]] [[ اجْعَلْ | make | jʿal ]] [[ قَبْرَهُ ~ قَبْرَهَا ~ قُبُورَهُمْ | his grave ~ her grave ~ their graves | qabrahu ~ qabrahā ~ qubūrahum ]] [[ رَوْضَةً | a garden | rawḍatan ]] [[ مِنْ | from | min ]] [[ رِيَاضِ | the gardens | riyāḍi ]] [[ الْجِنَانِ، | of Paradise, | l-jināni ]]
 
-[[ وَلَا | and do not | wa-lā ]] [[ تَجْعَلْ | make | tajʿal ]] [[ قَبْرَهُ | his grave | qabrahu ]] [[ حُفْرَةً | a pit | ḥufratan ]] [[ مِنْ | from | min ]] [[ حُفَرِ | the pits | ḥufari ]] [[ النِّيرَانِ، | of the Fire, | n-nīrāni ]]
+[[ وَلَا | and do not | wa-lā ]] [[ تَجْعَلْ | make | tajʿal ]] [[ قَبْرَهُ ~ قَبْرَهَا ~ قُبُورَهُمْ | his grave ~ her grave ~ their graves | qabrahu ~ qabrahā ~ qubūrahum ]] [[ حُفْرَةً | a pit | ḥufratan ]] [[ مِنْ | from | min ]] [[ حُفَرِ | the pits | ḥufari ]] [[ النِّيرَانِ، | of the Fire, | n-nīrāni ]]
 
-[[ وَاجْعَلِ | and make | wa-jʿali ]] [[ الْجَنَّةَ | Paradise | l-jannata ]] [[ مَأْوَاهُ. | his abode. | maʾwāhu ]]
+[[ وَاجْعَلِ | and make | wa-jʿali ]] [[ الْجَنَّةَ | Paradise | l-jannata ]] [[ مَأْوَاهُ. ~ مَأْوَاهَا. ~ مَأْوَاهُمْ. | his abode. ~ her abode. ~ their abode. | maʾwāhu ~ maʾwāhā ~ maʾwāhum ]]
 
 
 
@@ -177,4 +177,5 @@ The Prophet ﷺ **prayed the funeral prayer over a deceased man**, and ʿAwf ibn
 <!-- DRAFT NOTE: The isnād is from the second chain in Muslim 963 as shown on dorar.net. Check which sunnah.com sub-number (963a / 963b) holds it, and update the verify link. ʿAwf's closing remark in this narration (that he wished he were the dead man) is left out of the matn because I could not confirm its Arabic wording; paste it from sunnah.com. -->
 <!-- DRAFT NOTE: Two Dalīl drawers, at your request (the prompt allows one). The second summary reads "What is the Dalīl for the addition?"; change the wording if you prefer. -->
 <!-- DRAFT NOTE: Tirmidhī 2460 Arabic is verbatim from the sunnah.com text you pasted (incl. "بْنُ مَدُّويَهْ", "لاَ", "إِلاَّ", "الأَرْضِ"); only the honorific صلى الله عليه وسلم was given full tashkeel. The grader notes on ʿUbaydullāh al-Waṣṣāfī and ʿAṭiyyah come from a takhrīj note on hadithbd.com; ash-Shawkānī's note from surahquran.com. Verify both. Glosses for "qāla bi-aṣābiʿihi" (gestured) and "yufḍā bihi" (he is brought) are interpretive; check. -->
+<!-- DRAFT NOTE: He / She / Them forms were added to the Du'a and the addition only (the Dalīl matn is left as narrated, for a man). Pronoun -hu → -hā / -hum; after a kasra or yā it becomes -him (وَعَافِهِمْ، وَنَقِّهِمْ، دَارِهِمْ، أَهْلِهِمْ، وَقِهِمْ). "Them" also serves for two deceased. In the addition, قَبْرَهُ becomes قُبُورَهُمْ (plural) with رَوْضَةً / حُفْرَةً kept singular, as it is commonly recited. Verify all forms and tashkeel. -->
 <!-- DRAFT NOTE: No Hikmah: the ḥadīth states no reward. Suggested folder and filename only: content/01-dua/…/dua-janazah-awf-ibn-malik.md. -->
