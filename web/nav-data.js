@@ -218,20 +218,21 @@ const VAULT_NAVIGATION_TREE = [
       { label: "Dua Jenazah", gloss: "Allahumaghfir lahu wa 'afihi wa' fu 'anhu ...", path: "web/render.html?file=content/07-tahleel/dua-jenazah.md", ref: "Sahih Muslim 963", grade: "sahih" },
     ]
   },
-  // {
-  //   icon: "🌾",
-  //   category: "Sacred Times",
-  //   categoryAr: "الْأَوْقَاتُ الْمُبَارَكَةُ",
-  //   desc: "Wird tied to a season, a sacred month, or a day that comes once a year",
-  //   items: [
-  //     { label: "Said on a birthday; composite, read the verification notice first", gloss: "Duʿāʾ Mīlād 〜 Yā Ghaniyyu Aghninā", path: "web/render.html?file=content/_unlisted/dua-birthday.md", ref: "Tirmidhī 3505 · 3563 · Qurʾān 21:87" },
-  //     { label: "The takbīr of the days of tashrīq", gloss: "Takbīr ʿĪd al-Aḍḥā", path: "Dua Haj/takbir-eiduladha.html", ref: "Compiled wird" },
-  //     { label: "The best duʿāʾ the Prophets made, on the day of ʿArafah", gloss: "Khayru-d-Duʿāʾ Duʿāʾ Yawm ʿArafah", path: "Dua Haj/dua-prophets-made-on-arafah.html", ref: "Tirmidhī 3585" },
-  //     { label: "What the two of them said standing on ʿArafah", gloss: "ʿArafah 〜 ʿAlī and Ibn ʿUmar", path: "Dua Haj/dua-sahabah-made-on-arafah.html", ref: "Athar" },
-  //     { label: "The collected amal of the ten best days", gloss: "Dhū al-Ḥijjah 〜 First Ten Days", path: "Dua Haj/Amalan Haj.html", ref: "Compiled wird" },
-  //     { label: "The Rajab istighfār set", gloss: "Istighfār Rajab", path: "Wird/istighfar-rajab.html", ref: "Compiled wird" }
-  //   ]
-  // },
+  {
+    icon: "🌾",
+    category: "Sacred Times",
+    categoryAr: "الْأَوْقَاتُ الْمُبَارَكَةُ",
+    desc: "Wird tied to a season, a sacred month, or a day that comes once a year",
+    items: [
+      // { label: "Said on a birthday; composite, read the verification notice first", gloss: "Duʿāʾ Mīlād 〜 Yā Ghaniyyu Aghninā", path: "web/render.html?file=content/_unlisted/dua-birthday.md", ref: "Tirmidhī 3505 · 3563 · Qurʾān 21:87" },
+      // { label: "The takbīr of the days of tashrīq", gloss: "Takbīr ʿĪd al-Aḍḥā", path: "Dua Haj/takbir-eiduladha.html", ref: "Compiled wird" },
+      // { label: "The best duʿāʾ the Prophets made, on the day of ʿArafah", gloss: "Khayru-d-Duʿāʾ Duʿāʾ Yawm ʿArafah", path: "Dua Haj/dua-prophets-made-on-arafah.html", ref: "Tirmidhī 3585" },
+      // { label: "What the two of them said standing on ʿArafah", gloss: "ʿArafah 〜 ʿAlī and Ibn ʿUmar", path: "Dua Haj/dua-sahabah-made-on-arafah.html", ref: "Athar" },
+      // { label: "The collected amal of the ten best days", gloss: "Dhū al-Ḥijjah 〜 First Ten Days", path: "Dua Haj/Amalan Haj.html", ref: "Compiled wird" },
+      // { label: "The Rajab istighfār set", gloss: "Istighfār Rajab", path: "Wird/istighfar-rajab.html", ref: "Compiled wird" }
+      { label: "Dua Rajab", gloss: "Istighfār Rajab", path: "web/render.html?file=content/08-holy-months/dua-rajab.md", ref: "Compiled wird" }
+    ]
+  },
   {
     icon: "🛠️",
     category: "Documentation",
