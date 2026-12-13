@@ -230,7 +230,8 @@ const VAULT_NAVIGATION_TREE = [
       // { label: "What the two of them said standing on ʿArafah", gloss: "ʿArafah 〜 ʿAlī and Ibn ʿUmar", path: "Dua Haj/dua-sahabah-made-on-arafah.html", ref: "Athar" },
       // { label: "The collected amal of the ten best days", gloss: "Dhū al-Ḥijjah 〜 First Ten Days", path: "Dua Haj/Amalan Haj.html", ref: "Compiled wird" },
       // { label: "The Rajab istighfār set", gloss: "Istighfār Rajab", path: "Wird/istighfar-rajab.html", ref: "Compiled wird" }
-      { label: "Dua Rajab", gloss: "Istighfār Rajab", path: "web/render.html?file=content/08-holy-months/dua-rajab.md", ref: "Compiled wird" }
+      { label: "Istighfār Rajab", gloss: "Istighfār Rajab", path: "web/render.html?file=content/08-holy-months/istighfar-rajab.md", ref: "Compiled wird" },
+      { label: "Dua Rajab", gloss: "Dua Rajab", path: "web/render.html?file=content/08-holy-months/dua-rajab.md", ref: "Compiled wird" },
     ]
   },
   {
