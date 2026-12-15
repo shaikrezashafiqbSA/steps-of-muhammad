@@ -300,6 +300,19 @@ This is how you control clause boundaries visually 〜 e.g. one clause per line:
 - A **He · She · Them** switch appears under the section heading automatically. All switches on the page stay in sync, and the reader's choice is remembered.
 - Use it only in the recited Du'a section. Leave the Dalīl matn exactly as narrated.
 
+**Readings (one du'a, several narrations):** when the same du'a is narrated with different wordings, show them as one text. Put a `::readings` line under the section heading, listing each narration as `Key: Name Number (grade)`:
+
+```
+::readings T: Tirmidhī 3544 (sahih) | D: Abū Dāwūd 1495 (sahih) | N: an-Nasāʾī 1300 (sahih) | M: Ibn Mājah 3858 (hasan)
+```
+
+- `(( D N M : [[…]] [[…]] ))` wraps words that only the listed narrations have. They get a soft highlight in the grade colour of the best narration among them (ṣaḥīḥ green, ḥasan blue, ḍaʿīf ochre) and flow with the rest of the line. Hovering shows the narration names. Keep a bracket on one line (no blank line inside it).
+- `[[ ذَا ~ M: ذُو | (O) Possessor ~ M: Possessor | dhā ~ M: dhū ]]` is a word that one narration says differently: the first form is the default, and `M:` names the narration(s) for the other.
+- A switch (**All** + one button per narration) appears under the heading. "All" shows every bracket; a narration's button shows exactly its wording.
+- The scope ends at the next heading. Inside it, `~` means narrations, not he / she / them.
+- **Dalīl footnotes:** write each narration's Dalīl drawer as `<details data-reading="T">` (with a short summary such as `📜 Dalīl · Tirmidhī 3544 (Ṣaḥīḥ)`) right after the du'a line where that narration ends. It shows as a small brown tag tucked under that line's box (bottom-left, where the Arabic line ends), out of the way of the words, and opens to full width. The narration switch hides the tags of the other narrations. Its contents are left exactly as narrated, and it stays out of the table of contents.
+- Put the Hikmah section straight after the Du'a, so readers see the reward right after the words; the story and source detail come after it.
+
 ### Block 3 〜 The Collapsible Drawer (`<details>`)
 
 For supplementary content 〜 scholarly context, original Arabic source, deeper dives.

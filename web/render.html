@@ -706,6 +706,88 @@
     .subject-switch button:focus-visible { outline: 2px solid var(--c); outline-offset: 1px; }
 
     /* ════════════════════════════════════════════════
+       READINGS 〜 one du'a, several narrations
+       (( … )) additions are a soft highlight behind each word, in the colour
+       of the best grade among the narrations that have them (same colours
+       as the orbs). The words flow like the rest of the line; hovering shows
+       the narration names.
+       ════════════════════════════════════════════════ */
+    [data-grade="mutawatir"] { --rd-c: #2D5F2D; }
+    [data-grade="sahih"]     { --rd-c: #3C763D; }
+    [data-grade="hasan"]     { --rd-c: #2C7BB0; }
+    [data-grade="daif"]      { --rd-c: #B08A4B; }
+    [data-grade="mawdu"]     { --rd-c: #A94442; }
+    [data-grade="neutral"], [data-grade="all"] { --rd-c: var(--structural); }
+
+    .reading-switch { flex-wrap: wrap; border-radius: 14px; }
+    .reading-switch button { --c: var(--rd-c); }
+
+    /* the wrapper takes no space: its words sit in the line like any other */
+    .markdown-body .ayah .rd-add { display: contents; }
+    .markdown-body .ayah .rd-add > .w,
+    .markdown-body .ayah .w.rd-var {
+      background: color-mix(in srgb, var(--rd-c) 11%, transparent);
+      cursor: help;
+    }
+    .markdown-body .ayah .rd-add > .w:hover,
+    .markdown-body .ayah .w.rd-var:hover { background: color-mix(in srgb, var(--rd-c) 18%, transparent); }
+    .markdown-body .ayah .rd-add[hidden],
+    .markdown-body .ayah[hidden] { display: none; }
+
+    /* ════════════════════════════════════════════════
+       DALĪL FOOTNOTE 〜 <details data-reading="…"> after a du'a line:
+       small brown tags in a row tucked under the line's box, for those
+       who want to check the source; one opens to the full width.
+       ════════════════════════════════════════════════ */
+    .markdown-body .dalil-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;   /* bottom-left: where an Arabic line ends */
+      align-items: flex-start;
+      gap: 0.3rem;
+      margin: -1.35rem 0.6rem 1.5rem;
+    }
+    .markdown-body .dalil-row[hidden] { display: none; }
+    .markdown-body details.dalil-note {
+      direction: ltr;
+      text-align: left;
+      margin: 0;
+      padding: 0.1rem 0.55rem 0.15rem;
+      border: 0;
+      border-radius: 999px;
+      background: #E9DACB;
+      color: var(--text-espresso);
+      font-size: 0.8rem;
+    }
+    .markdown-body details.dalil-note[hidden] { display: none; }
+    .markdown-body details.dalil-note > summary {
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--structural);
+      padding: 0;
+      white-space: nowrap;
+    }
+    .markdown-body details.dalil-note > summary::before { margin-right: 0.3rem; font-size: 0.5rem; color: var(--structural); }
+    .markdown-body details.dalil-note[open] {
+      flex: 1 1 100%;
+      border-radius: 8px;
+      padding: 0.5rem 0.8rem 0.7rem;
+      background: #E9DACB;
+    }
+    .markdown-body details.dalil-note > *:not(summary) { margin-top: 0.5rem; }
+    .markdown-body details.dalil-note .ayah {
+      background: rgba(255, 251, 241, 0.6);
+      padding: 0.6rem 0.5rem 0.4rem;
+      margin: 0.5rem 0;
+      gap: 0.25rem 0.5rem;
+    }
+    .markdown-body details.dalil-note .ayah .w { min-width: 40px; padding: 0.15rem; }
+    .markdown-body details.dalil-note .ayah .w > b { font-size: 1.35rem; line-height: 1.5; }
+    .markdown-body details.dalil-note .ayah .w > i { font-size: 0.64rem; max-width: 90px; }
+    .markdown-body details.dalil-note .ayah .w > u { font-size: 0.58rem; max-width: 90px; }
+
+    /* ════════════════════════════════════════════════
        COLLAPSIBLE DETAILS 〜 Hadith narration drawer
        ════════════════════════════════════════════════ */
     .markdown-body details {
@@ -1490,31 +1572,195 @@
       // wrapped in word joiners (U+2060) so it can be traced back.
       const wordRe = /(?<!\\)(?:⁠(\d+)⁠)?\[\[([^\[\]|]+)(?:\|([^\[\]|]*))?(?:\|([^\[\]|]*))?(?:\|([^\[\]|]*))?\]\]/g;
 
-      const transformed = html.replace(wordRe, (match, line, ar, en, tr, kal) => {
+      // A "::readings …" line opens a narration scope that lasts until the
+      // next heading; inside it, "~" and (( … )) mean narrations. Drawers in
+      // the scope (the Dalīl footnotes) keep their text as narrated.
+      let rset = null, depth = 0;
+      const stack = (match, line, ar, en, tr, kal) => {
+        const rs = depth ? null : rset;
         const arabic = (ar || '').trim();
         const english = (en || '').trim();
         const translit = (tr || '').trim();
-        // Subject forms: "he ~ she ~ both ~ them" in any field (see SUBJECT_FORMS)
         const isVar = [arabic, english, translit].some(s => s.includes('~'));
-        const field = (s, kind) => isVar ? subjectForms(s, kind) : s;
+        let cls = 'w', extra = '', field = s => s;
+        const keys = new Set();
+        if (isVar && rs) {
+          // Narration forms: "default ~ M: other" (see READINGS)
+          cls += ' rd-var';
+          field = s => readingForms(s, keys);
+        } else if (isVar) {
+          // Subject forms: "he ~ she ~ them" (see SUBJECT_FORMS)
+          cls += ' w-var';
+          field = subjectForms;
+        }
         let inner = `<b>${field(arabic, 'ar')}</b>`;
         if (english) inner += `<i>${field(english, 'en')}</i>`;
         if (translit) inner += `<u>${field(translit, 'tr')}</u>`;
+        if (isVar && rs) {
+          const alt = arabic.split('~').slice(1).map(p => {
+            const m = p.match(/^\s*([A-Za-z]+(?:[\s,]+[A-Za-z]+)*)\s*:\s*(.*)$/);
+            return m ? `${m[1].trim().split(/[\s,]+/).map(k => rs.labels[k] || k).join(', ')}: ${m[2].trim()}` : p.trim();
+          }).join(' · ');
+          extra = ` data-rset="${rs.id}" data-grade="${bestGrade(rs, [...keys])}" title="${alt}"`;
+        }
         // optional 4th field: a glossary slug → tapping the word opens content/kalima/<slug>.md
         const slug = (kal || '').trim().replace(/^@/, '').toLowerCase();
         const label = arabic.split('~')[0].trim();
         const kalAttrs = /^[a-z0-9-]+$/.test(slug)
           ? ` data-kalima="${slug}" tabindex="0" role="button" aria-label="${label}: open glossary entry"` : '';
-        return `<span class="w${isVar ? ' w-var' : ''}"${line ? ` data-line="${line}"` : ''}${kalAttrs}>${inner}</span>`;
-      })
+        return `<span class="${cls}"${line ? ` data-line="${line}"` : ''}${extra}${kalAttrs}>${inner}</span>`;
+      };
+
+      const transformed = html.split(READINGS_SPLIT_RE).map(piece => {
+        const def = !depth && piece.match(READINGS_DEF_RE);
+        if (def) {
+          rset = parseReadings(def[1]);
+          return `<div class="rd-def" data-rset="${rset.id}"></div>`;
+        }
+        if (/^<\/details>/.test(piece)) { depth = Math.max(0, depth - 1); return piece; }
+        if (/^<details[\s>]/.test(piece)) {
+          depth++;
+          // a top-level drawer in the scope joins its narration switch
+          return depth === 1 && rset ? piece.replace('<details', `<details data-rset="${rset.id}"`) : piece;
+        }
+        if (!depth && /^<h[1-6][\s>]/.test(piece)) rset = null;
+        if (rset && !depth) {
+          // (( D N M : [[…]] [[…]] )) 〜 words only some narrations have
+          piece = piece.replace(READINGS_GROUP_RE, (m, keys, body) => {
+            const ks = keys.trim().split(/[\s,]+/);
+            return `<span class="rd-add" data-rset="${rset.id}" data-src="${ks.join(' ')}"` +
+              ` data-grade="${bestGrade(rset, ks)}" title="${ks.map(k => rset.labels[k] || k).join(' · ')}">${body}</span>`;
+          });
+        }
+        return piece.replace(wordRe, stack);
+      }).join('')
       .replace(/\\\[\[/g, '[[');
 
       rootEl.innerHTML = transformed;
       somParseTips(rootEl);   // {{ word | note }} tooltips (web/tips.js)
       groupAyahs(rootEl);
       addSubjectSwitches(rootEl);
+      addReadingSwitches(rootEl);
+      attachDalilNotes(rootEl);
       wrapHikmahSections(rootEl);
     }
+
+    // <details data-reading="T M"> written right after a du'a line becomes a
+    // small footnote tag tucked under that line's box, out of the way of the
+    // words; tags after the same line share one row. It opens to the full
+    // width. Its narrations are the ones it documents, so the readings switch
+    // hides it when another narration is chosen.
+    function attachDalilNotes(rootEl) {
+      rootEl.querySelectorAll('details[data-reading]').forEach(det => {
+        det.classList.add('dalil-note');
+        const prev = det.previousElementSibling;
+        if (prev && prev.classList.contains('dalil-row')) { prev.appendChild(det); return; }
+        const row = document.createElement('div');
+        row.className = 'dalil-row';
+        if (det.dataset.rset) row.dataset.rset = det.dataset.rset;
+        det.before(row);
+        row.appendChild(det);
+      });
+    }
+
+    // ════════════════════════════════════════════
+    // Readings 〜 one du'a, several narrations
+    //   ::readings T: Tirmidhī 3544 (sahih) | M: Ibn Mājah 3858 (hasan)
+    //   (( M : [[…]] [[…]] ))        words found only in the listed narrations,
+    //                                drawn as a bracket in the colour of the
+    //                                best grade among them
+    //   [[ ذَا ~ M: ذُو | … ]]        a word one narration says differently
+    //   The switch (All + one button per narration) shows the combined text
+    //   or exactly one narration's wording.
+    // ════════════════════════════════════════════
+    const READINGS_DEF_RE = /^<p>::readings\s+([^<]*)<\/p>$/;
+    const READINGS_SPLIT_RE = /(<p>::readings[^<]*<\/p>|<h[1-6][\s>]|<details[\s>]|<\/details>)/;
+    const READINGS_GROUP_RE = /\(\(\s*([A-Za-z]+(?:[\s,]+[A-Za-z]+)*)\s*:([\s\S]*?)\)\)/g;
+    const GRADE_RANK = ['mutawatir', 'sahih', 'hasan', 'daif', 'mawdu'];
+    let readingsCount = 0;
+
+    function parseReadings(spec) {
+      const set = { id: 'rs' + (++readingsCount), list: [], labels: {}, grades: {} };
+      spec.split('|').forEach(part => {
+        const m = part.match(/^\s*([A-Za-z]+)\s*:\s*(.*?)\s*(?:\(([^)]*)\))?\s*$/);
+        if (!m) return;
+        const [, key, name, grade] = m;
+        const g = (grade || '').toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
+        const short = name.replace(/\s+[\d\s.,a-z]+$/i, '').trim() || name;
+        set.list.push({ key, name, short, grade: GRADE_RANK.includes(g) ? g : 'neutral' });
+        set.labels[key] = short;
+        set.grades[key] = GRADE_RANK.includes(g) ? g : 'neutral';
+      });
+      READINGS[set.id] = set;
+      return set;
+    }
+    const READINGS = {};
+
+    function bestGrade(set, keys) {
+      const gs = keys.map(k => set.grades[k]).filter(g => GRADE_RANK.includes(g));
+      return gs.sort((a, b) => GRADE_RANK.indexOf(a) - GRADE_RANK.indexOf(b))[0] || 'neutral';
+    }
+
+    // "default ~ M: other ~ D N: third" → spans; keys collects the narrations named
+    function readingForms(s, keys) {
+      const parts = s.split('~');
+      let out = `<span class="rv" data-r="*">${parts[0].trim()}</span>`;
+      parts.slice(1).forEach(p => {
+        const m = p.match(/^\s*([A-Za-z]+(?:[\s,]+[A-Za-z]+)*)\s*:\s*([\s\S]*)$/);
+        if (!m) return;
+        const ks = m[1].trim().split(/[\s,]+/);
+        ks.forEach(k => keys.add(k));
+        out += `<span class="rv" data-r="${ks.join(' ')}" hidden>${m[2].trim()}</span>`;
+      });
+      return out;
+    }
+
+    function addReadingSwitches(rootEl) {
+      rootEl.querySelectorAll('.rd-def').forEach(def => {
+        const set = READINGS[def.dataset.rset];
+        if (!set) { def.remove(); return; }
+        const sw = document.createElement('div');
+        sw.className = 'subject-switch reading-switch';
+        sw.dataset.rset = set.id;
+        sw.setAttribute('role', 'group');
+        sw.setAttribute('aria-label', 'Which narration to read');
+        sw.innerHTML = `<button type="button" data-r="*" data-grade="all" aria-pressed="true">All</button>` +
+          set.list.map(r => `<button type="button" data-r="${r.key}" data-grade="${r.grade}" title="${r.name}" aria-pressed="false">${r.short}</button>`).join('');
+        def.replaceWith(sw);
+      });
+    }
+
+    function applyReading(rsetId, key) {
+      const scope = document.querySelectorAll(`[data-rset="${rsetId}"]`);
+      scope.forEach(el => {
+        if (el.classList.contains('reading-switch')) {
+          el.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.r === key));
+        } else if (el.classList.contains('rd-add')) {
+          el.hidden = key !== '*' && !el.dataset.src.split(' ').includes(key);
+        } else if (el.dataset.reading) {
+          el.hidden = key !== '*' && !el.dataset.reading.split(/[\s,]+/).includes(key);
+        } else if (el.classList.contains('rd-var')) {
+          el.querySelectorAll('b, i, u').forEach(f => {
+            const forms = [...f.querySelectorAll(':scope > .rv')];
+            const pick = forms.find(r => r.dataset.r.split(' ').includes(key)) || forms[0];
+            forms.forEach(r => { r.hidden = r !== pick; });
+          });
+        }
+      });
+      // a line made only of hidden additions disappears with them, and so
+      // does a row of footnote tags whose narrations are all hidden
+      new Set([...scope].map(el => el.closest('.ayah')).filter(Boolean)).forEach(ayah => {
+        ayah.hidden = ![...ayah.children].some(c => !c.hidden);
+      });
+      document.querySelectorAll(`.dalil-row[data-rset="${rsetId}"]`).forEach(row => {
+        row.hidden = ![...row.children].some(c => !c.hidden);
+      });
+    }
+
+    document.addEventListener('click', e => {
+      const b = e.target.closest && e.target.closest('.reading-switch button');
+      if (b) applyReading(b.closest('.reading-switch').dataset.rset, b.dataset.r);
+    });
 
     // ════════════════════════════════════════════
     // Subject forms 〜 he / she / them
@@ -1608,7 +1854,9 @@
     }
 
     function groupAyahs(rootEl) {
-      const allW = Array.from(rootEl.querySelectorAll('span.w'));
+      // a reading bracket (.rd-add) is one unit of the line, with its stacks inside
+      const allW = Array.from(rootEl.querySelectorAll('span.w, span.rd-add'))
+        .filter(el => !el.parentElement.closest('.rd-add'));
       let i = 0;
       while (i < allW.length) {
         const first = allW[i];
@@ -1621,7 +1869,8 @@
             next = next.nextSibling;
             continue;
           }
-          if (next.nodeType === Node.ELEMENT_NODE && next.classList && next.classList.contains('w')) {
+          if (next.nodeType === Node.ELEMENT_NODE && next.classList &&
+              (next.classList.contains('w') || next.classList.contains('rd-add'))) {
             group.push(next);
             next = next.nextSibling;
             continue;
@@ -1664,7 +1913,8 @@
       // Embedded cards and drawers nested inside another drawer stay out.
       const headings = Array.from(target.querySelectorAll('h2, h3, details')).filter(el =>
         el.tagName !== 'DETAILS' ||
-        (!el.classList.contains('embed-card') && !el.parentElement.closest('details')));
+        (!el.classList.contains('embed-card') && !el.classList.contains('dalil-note') &&
+         !el.parentElement.closest('details')));
 
       // The title is not counted: a card with fewer than two sections still gets no TOC.
       if (headings.length < 2) {
