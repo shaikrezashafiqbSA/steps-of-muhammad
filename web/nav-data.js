@@ -77,6 +77,7 @@ const VAULT_NAVIGATION_TREE = [
       // General Dua family
       { type: "family", label: "Ya Allah, teach me how to ask you", icon: "🤲" },
       { label: "Allah's Greatest Name - When He is asked by it, He gives", gloss: "Bi-Annī Ashhadu Annaka Anta-llāh", path: "web/render.html?file=content/01-dua/02-asking-allah/in-greatest-of-names.md", ref: "Tirmidhī 3475", grade: "sahih", time: ["night-last-third", "*adhan"] },
+      { label: "Allah's Greatest Name - When He is asked by it, He gives", gloss: "al-Mannan", path: "web/render.html?file=content/01-dua/02-asking-allah/in-greatest-of-names-al-hayyum.md", ref: "Tirmidhī 3544", grade: "sahih", time: ["night-last-third", "*adhan"] },
       { label: "Yunus' Dua in the Whale - When there is no way out", gloss: "Lā Ilāha Illā Anta Subḥānaka ...", path: "web/render.html?file=content/01-dua/02-asking-allah/yunus-in-whale.md", ref: "Qurʾān 21:87", grade: "sahih", time: ["*salah"] },
       { label: "Good in This World and the Next - The dua he ﷺ said most often", gloss: "Rabbana atina fid dunya...", path: "web/render.html?file=content/01-dua/02-asking-allah/rabbana-atina-fid-dunya.md", ref: "Qurʾān 2:201", grade: "sahih", time: ["*salah"] },
       { label: "ʿĀʾishah's Comprehensive Ask - All good, known and unknown", gloss: "Asʾaluka min al-Khayri Kullih", path: "web/render.html?file=content/01-dua/02-asking-allah/aisyah-comprehensive-ask.md", ref: "Ibn Mājah 3846", grade: "sahih", time: ["night-last-third"] },
