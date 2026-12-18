@@ -1,7 +1,7 @@
 ::meta
 left-orb: Ṣalāt al-Tafrijiyyah · Imam al-Qurtubī (d. 671 AH) · Khāzinat al-Asrār
-right-orb: Qobiltu Ijazah
-grade: ijazah
+right-orb: Amalan
+grade: amalan
 left-orb-compact: 🕌
 right-orb-compact: ✦
 ::
@@ -23,7 +23,7 @@ A ṣalawāt on the Prophet ﷺ transmitted by Imam al-Qurṭubī (d. 671 AH) an
 [[فِي|in|fī]] [[كُلِّ|every|kulli]] [[لَمْحَةٍ|glance|lamḥatin]] [[وَنَفَسٍ|and breath|wa nafasin]] [[بِعَدَدِ|in the number of|bi-ʿadadi]] [[كُلِّ|every|kulli]] [[مَعْلُومٍ|known thing|maʿlūmin]] [[لَكَ|to You|laka]]
 
 <details data-dalil>
-<summary>📜 Dalīl · Khāzinat al-Asrār (Qobiltu Ijazah)</summary>
+<summary>📜 Dalīl · Khāzinat al-Asrār (Amalan)</summary>
 
 **Background and who composed this salawat**
 

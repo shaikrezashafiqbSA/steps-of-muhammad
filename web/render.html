@@ -246,7 +246,7 @@
     .orb-right-mawdu     { background: #A94442; }
     .orb-right-mutawatir { background: #2D5F2D; }
     .orb-right-quran     { background: #1F6F78; }
-    .orb-right-ijazah    { background: #7A5C8E; }
+    .orb-right-amalan    { background: #7A5C8E; }
     .orb-right-neutral   {
       background: rgba(255, 251, 241, 0.92);
       color: var(--text-espresso);
@@ -902,7 +902,7 @@
     .embed-badge.g-mawdu     { background: #A94442; }
     .embed-badge.g-mutawatir { background: #2D5F2D; }
     .embed-badge.g-quran     { background: #1F6F78; }
-    .embed-badge.g-ijazah    { background: #7A5C8E; }
+    .embed-badge.g-amalan    { background: #7A5C8E; }
     .embed-footer {
       margin-top: 1rem; padding-top: 0.7rem; border-top: 1px dashed var(--divider-sand);
       font-size: 0.74rem; color: var(--text-taupe);
@@ -1514,7 +1514,7 @@
       else if (rightLower.includes('mawḍūʿ') || rightLower.includes('mawdu')) rightColorClass = 'orb-right-mawdu';
       else if (rightLower.includes('mutawātir') || rightLower.includes('mutawatir')) rightColorClass = 'orb-right-mutawatir';
       else if (/^qur/.test(rightLower)) rightColorClass = 'orb-right-quran';
-      else if (/ijazah/.test(rightLower)) rightColorClass = 'orb-right-ijazah';
+      else if (/amalan/.test(rightLower)) rightColorClass = 'orb-right-amalan';
 
       // Inline style overrides if author specified colors
       const leftStyle  = buildOrbStyle(meta['left-orb-color'],  meta['left-orb-text']);
@@ -2210,7 +2210,7 @@
       if (/mawdu|mawḍūʿ/.test(probe)) return 'g-mawdu';
       if (/mutawatir|mutawātir/.test(probe)) return 'g-mutawatir';
       if (/^qur/.test(probe)) return 'g-quran';
-      if (/^ijazah/.test(probe)) return 'g-ijazah';
+      if (/^amalan/.test(probe)) return 'g-amalan';
       return '';
     }
 
@@ -2227,8 +2227,7 @@
     function fillEmbed(card, md, path, label) {
       const { meta, stripped } = parseMetaBlock(md);
       const m = meta || {};
-      const badgeText = /^ijazah$/i.test(m.grade || '') ? 'QOBILTU IJAZAH'
-        : m.grade ? m.grade.toUpperCase()
+      const badgeText = m.grade ? m.grade.toUpperCase()
         : (m['right-orb-compact'] || (m['right-orb'] || '').replace(LEADING_ICON_RE, ''));
       const summary = card.querySelector('summary');
       summary.innerHTML = '';

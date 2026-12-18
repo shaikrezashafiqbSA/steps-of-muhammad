@@ -3,11 +3,11 @@ narrator:
 collection: Dalāʾil al-Khayrāt
 book: Third ḥizb (Wednesday), opening ṣalawāt
 hadith:
-grade: ijazah
+grade: amalan
 grade-comment: A ṣalawāt from Imam al-Jazūlī's Dalāʾil al-Khayrāt, not a ḥadīth.
 left-orb: Dalāʾil al-Khayrāt
 left-orb-compact: 🕌
-right-orb: Qobiltu Ijazah
+right-orb: Amalan
 right-orb-compact: ✦
 ::
 
@@ -26,7 +26,7 @@ A salawat upon the Prophet ﷺ, sending blessings on his soul among the souls, h
 [[ وَعَلَى | and upon | wa-ʿalā ]] [[ قَبْرِهِ | his grave | qabrihi ]] [[ فِي | among | fī ]] [[ الْقُبُورِ | the graves. | l-qubūri ]]
 
 <details data-dalil>
-<summary>📜 Dalīl · Dalāʾil al-Khayrāt (Qobiltu Ijazah)</summary>
+<summary>📜 Dalīl · Dalāʾil al-Khayrāt (Amalan)</summary>
 
 > ⚠️ **Note on authenticity:** This is a composed ṣalawāt, not a ḥadīth. The reel gives a count of 70 and promises a dream; neither was found for it in the books below, so no count is given here.
 

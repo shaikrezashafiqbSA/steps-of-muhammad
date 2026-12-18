@@ -3,11 +3,11 @@ narrator: Transmitted in the majālis of the Ḥabāʾib of Ḥaḍramawt (Ba ʿ
 collection: Awrād of the Ba ʿAlawī Tradition (with phrases from Ṣaḥīḥ Muslim, Sunan Ibn Mājah & the Qur'an)
 book: Compiled Duʿāʾ · Recited in gatherings of dhikr & after Sūrat Yāsīn
 hadith: Composite 〜 Muslim 486 · Ibn Mājah 3801 · Qur'an 37:180–182
-grade: ijazah
+grade: amalan
 grade-comment: Compiled duʿāʾ (mixed: ṣaḥīḥ, ḍaʿīf & Qur'anic elements 〜 see the Dalīl). "Lā nuḥṣī thanāʾan ʿalayk" 〜 Ṣaḥīḥ (Muslim 486); "kamā yanbaghī li-jalāli wajhik" 〜 Ḍaʿīf isnād, Ibn Mājah 3801 (al-Albānī); "ḥamdan yuwāfī niʿamahu" 〜 no established Prophetic isnād (Ibn al-Qayyim, ʿUddat aṣ-Ṣābirīn)
 left-orb: Duʿāʾ al-Ḥamd
 left-orb-compact: Rātib Al-‛Aṭṭās
-right-orb: Qobiltu Ijazah
+right-orb: Amalan
 right-orb-compact: ✦
 ::
 

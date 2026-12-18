@@ -60,17 +60,17 @@ narrator: <Narrator in formal transliteration, e.g. ʿUthmān ibn ʿAffān (ra�
 collection: <e.g. Riyāḍ aṣ-Ṣāliḥīn / Sunan Ibn Mājah / Jāmiʿ at-Tirmidhī / Qur'an>
 book: <Book Number · Book Title 〜 or Sūrah (n) · Juzʾ n for the Qur'an>
 hadith: <Hadith number 〜 or Āyah n for the Qur'an>
-grade: <sahih / hasan / daif / Quranic Scripture / ijazah>
+grade: <sahih / hasan / daif / Quranic Scripture / amalan>
 grade-comment: <optional, e.g. Ḥasan Ṣaḥīḥ (at-Tirmidhī)>
 left-orb: <Collection + number, e.g. Riyāḍ aṣ-Ṣāliḥīn 1457>
 left-orb-compact: ﷴﷺ📜
-right-orb: <grade, capitalised: Sahih / Hasan / Da'if / Qur'an / Qobiltu Ijazah>
-right-orb-compact: <۞۞۞ for sahih and Qur'an · ۞۞ for hasan · ۞ for daif · ✦ for Qobiltu Ijazah>
+right-orb: <grade, capitalised: Sahih / Hasan / Da'if / Qur'an / Amalan>
+right-orb-compact: <۞۞۞ for sahih and Qur'an · ۞۞ for hasan · ۞ for daif · ✦ for Amalan>
 ::
 ```
 
 - For the Qur'an: `narrator` is the speaker of the duʿāʾ (e.g. `Ādam and Ḥawwāʾ (ʿalayhimā as-salām)`), or `Revelation to Muḥammad ﷺ` when it is Allah's own address; `collection` is `Qur'an`; `grade` is `Quranic Scripture`.
-- **Three categories:** Qur'an, Ḥadīth (sahih / hasan / daif) and **Qobiltu Ijazah** (*qobiltu*, "I accept": what is said in the Nusantara on receiving an ijazah). The third is for a work by a **named scholar, teacher or scholarly book** (Ḥabīb ʿUmar, Imam al-Qurṭubī, …) that is not Qur'an or ḥadīth. Use `grade: ijazah`, `right-orb: Qobiltu Ijazah`, `right-orb-compact: ✦`, `left-orb-compact: 🕌`, name the scholar in `left-orb`, and say in `grade-comment` what is and is not traced. A weak ḥadīth stays Ḥadīth (`daif`). A text with no known scholar (an anonymous poem, a family or masjid recital, an untraced du'a) is **not** Qobiltu Ijazah: keep `grade: unknown` and an honest label (`Living Tradition`, `Unverified`). Never invent a scholar or a chain of authorisation.
+- **Three categories:** Qur'an, Ḥadīth (sahih / hasan / daif) and **Amalan**. The third is for a work by a **named scholar, teacher or scholarly book** (Ḥabīb ʿUmar, Imam al-Qurṭubī, …) that is not Qur'an or ḥadīth. Use `grade: amalan`, `right-orb: Amalan`, `right-orb-compact: ✦`, `left-orb-compact: 🕌`, name the scholar in `left-orb`, and say in `grade-comment` what is and is not traced. A weak ḥadīth stays Ḥadīth (`daif`). A text with no known scholar (an anonymous poem, a family or masjid recital, an untraced du'a) is **not** Amalan: keep `grade: unknown` and an honest label (`Living Tradition`, `Unverified`). Never invent a scholar or a chain. Use the word *ijazah* only inside the Dalīl, where a teacher is known to have given one.
 - Omit `grade-comment` if there is nothing to say. Do not output `hikmah-source` or `hikmah-citation`.
 - If the source is weak, folk, mawqūf, or unverified, say so plainly in `grade-comment` (see §6, flag).
 

@@ -5,9 +5,9 @@ regional-use: Widely practiced in Singapore, Malaysia, and Indonesia (Nusantara)
 status: Sound in meaning (Sahih al-Ma'na); Part 2 sourced from classical Hadith biographical literature
 left-orb: K.H. Said Agil Husin Al Munawwar
 left-orb-compact: 🕌
-right-orb: Qobiltu Ijazah
+right-orb: Amalan
 right-orb-compact: ✦
-grade: ijazah
+grade: amalan
 ::
 
 # The Memoriser's Dua - Clarity, retention, character
@@ -37,7 +37,7 @@ A scholastic supplication for students and memorisers of the Qur'an, transmitted
 [[بِرَحْمَتِكَ|By Your mercy,|bi-rahmatika]] [[يَا|O|yā]] [[أَرْحَمَ|Most Merciful of|arḥama]] [[الرَّاحِمِينَ|those who show mercy.|r-rāḥimīn.]]
 
 <details data-dalil>
-<summary>📜 Dalīl · K.H. Said Agil Husin Al Munawwar (Qobiltu Ijazah)</summary>
+<summary>📜 Dalīl · K.H. Said Agil Husin Al Munawwar (Amalan)</summary>
 
 This supplication is composed of two distinct historical segments seamlessly merged by classical scholars of Islamic pedagogy to form an ultimate student's formula:
 
