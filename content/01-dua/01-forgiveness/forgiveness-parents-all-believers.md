@@ -17,7 +17,6 @@ right-orb-compact: ۞۞
 
 Begin your dua with forgiveness - commonly found in masjids in the region after solat.
 
-
 ## 📜✨ Du'a
 
 [[ اللَّهُمَّ | O Allah, | Allāhumma ]][[ اغْفِرْ | forgive | ighfir ]][[ لَنَا | for us | lanā ]][[ ذُنُوبَنَا | our sins, | dhunūbanā ]]
@@ -32,12 +31,8 @@ Begin your dua with forgiveness - commonly found in masjids in the region after 
 
 [[ بِرَحْمَتِكَ | by Your mercy, | bi-raḥmatika ]][[ يَا | O | yā ]][[ أَرْحَمَ | Most Merciful | arḥama ]][[ الرَّاحِمِينَ | of those who show mercy. | ar-rāḥimīna ]]
 
-## {{ Hikmah | @hikmah }}
-
-The Prophet ﷺ said: ["Whoever seeks forgiveness for the believing men and the believing women, Allah will record for him one good deed for every single believing man and believing woman."](https://www.abuaminaelias.com/dailyhadithonline/2013/08/15/istighfar-for-the-believers/)
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Al-Muʿjam al-Kabīr (aṭ-Ṭabarānī) (Ḥasan)</summary>
 
 **Ḥadīth ✦ aṭ-Ṭabarānī, Musnad al-Shāmiyīn 2118**
 
@@ -48,3 +43,9 @@ Narrated by ʿUbādah ibn aṣ-Ṣāmit (raḍiyallāhu ʿanhu). *Ḥasan li-gha
 [[ كَتَبَ | records | kataba ]][[ اللَّهُ | Allah | Allāhu ]][[ لَهُ | for him | lahu ]][[ بِكُلِّ | for every | bi-kulli ]][[ مُؤْمِنٍ | believing man | muʾminin ]][[ وَمُؤْمِنَةٍ | and believing woman, | wa-muʾminatin ]][[ حَسَنَةً | one good deed. | ḥasanatan ]]
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ مَنِ | Whoever | mani ]] [[ اسْتَغْفَرَ | seeks forgiveness | istaghfara ]] [[ لِلْمُؤْمِنِينَ | for the believing men | lil-muʾminīna ]] [[ وَالْمُؤْمِنَاتِ | and the believing women, | wal-muʾmināti ]]
+
+[[ كَتَبَ | records | kataba ]] [[ اللَّهُ | Allah | Allāhu ]] [[ لَهُ | for him | lahu ]] [[ بِكُلِّ | for every | bi-kulli ]] [[ مُؤْمِنٍ | believing man | muʾminin ]] [[ وَمُؤْمِنَةٍ | and believing woman, | wa-muʾminatin ]] [[ حَسَنَةً | one good deed. | ḥasanatan ]]

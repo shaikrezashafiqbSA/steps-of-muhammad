@@ -27,20 +27,8 @@ Ibn ʿAbbās (raḍiyallāhu ʿanhumā) reported that the Prophet (ﷺ) said: "W
 
 [[ أَنْ | to | an ]] [[ يَشْفِيَكَ | heal you. | yashfiyaka ]]
 
-## {{ Hikmah | @hikmah }}
-
-[[ مَنْ | whoever | man ]] [[ عَادَ | visits | ʿāda ]] [[ مَرِيضًا | a sick person | marīḍan ]]
-
-[[ لَمْ | has not yet | lam ]] [[ يَحْضُرْهُ | come to him | yaḥḍurhu ]] [[ أَجَلُهُ | his appointed term, | ajaluhu ]]
-
-[[ سَبْعَ | seven | sabʿa ]] [[ مَرَّاتٍ | times, | marrātin ]]
-
-[[ إِلَّا | except that | illā ]] [[ عَافَاهُ | grants him recovery | ʿāfāhu ]] [[ اللهُ | Allah | Llāhu ]]
-
-[[ مِنْ | from | min ]] [[ ذَلِكَ | that | dhālika ]] [[ الْمَرَضِ | illness. | l-maraḍi ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Riyāḍ aṣ-Ṣāliḥīn 906 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Riyāḍ aṣ-Ṣāliḥīn 906**
 
@@ -82,3 +70,15 @@ Ibn ʿAbbās (raḍiyallāhu ʿanhumā) reported that the Prophet (ﷺ) said: "W
 *🔗 Verify on sunnah.com 〜 [Riyāḍ aṣ-Ṣāliḥīn 906](https://sunnah.com/riyadussalihin:906)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ مَنْ | whoever | man ]] [[ عَادَ | visits | ʿāda ]] [[ مَرِيضًا | a sick person | marīḍan ]]
+
+[[ لَمْ | has not yet | lam ]] [[ يَحْضُرْهُ | come to him | yaḥḍurhu ]] [[ أَجَلُهُ | his appointed term, | ajaluhu ]]
+
+[[ سَبْعَ | seven | sabʿa ]] [[ مَرَّاتٍ | times, | marrātin ]]
+
+[[ إِلَّا | except that | illā ]] [[ عَافَاهُ | grants him recovery | ʿāfāhu ]] [[ اللهُ | Allah | Llāhu ]]
+
+[[ مِنْ | from | min ]] [[ ذَلِكَ | that | dhālika ]] [[ الْمَرَضِ | illness. | l-maraḍi ]]

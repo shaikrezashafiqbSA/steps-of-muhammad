@@ -36,8 +36,8 @@ Instead, he withdrew to the shade of a tree, showcasing the ultimate etiquette o
 
 [[ رَبِّ | My Lord | rabbi ]][[ إِنِّي | indeed, I | innī ]][[ لِمَآ | for whatever | limā ]][[ أَنْزَلْتَ | You have sent down | anzalta ]][[ إِلَيَّ | to me | ilayya ]][[ مِنْ | of | min ]][[ خَيْرٍ | good | khayrin ]][[ فَقِيرٌ | truly in need | faqīrun ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Qur'an 28:24</summary>
 
 **Qurʾān ✦ Sūrat Qasas 28:24**
 

@@ -23,8 +23,8 @@ Al-Agharr al-Muzanī (raḍiyallāhu ʿanhu) reported that the Messenger of Alla
 
 [[ فِي | in | fī ]] [[ الْيَوْمِ | the day | l-yawmi ]] [[ مِائَةَ | a hundred | mi'ata ]] [[ مَرَّةٍ | times. | marratin ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Riyāḍ aṣ-Ṣāliḥīn 1869 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Riyāḍ aṣ-Ṣāliḥīn 1869**
 

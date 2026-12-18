@@ -102,8 +102,8 @@ This is a customary tawassul recited before Surah al-Fatihah in tahlil gathering
 [[ وَالدُّنْيَا | and this world | wad-dunyā ]]
 [[ وَالْآخِرَةِ | and the hereafter | wal-ākhirah ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl</summary>
 
 **Sources**
 

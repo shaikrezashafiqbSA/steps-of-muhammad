@@ -27,8 +27,8 @@ He then said: *"Thus Ibrāhīm ؑ used to seek refuge with Allah for Ismāʿīl 
 
 [[ وَمِنْ | and from | wa-min ]] [[ كُلِّ | every | kulli ]] [[ عَيْنٍ | eye | ʿaynin ]] [[ لاَمَّةٍ | evil | lāmmatin ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Sunan Ibn Mājah 3525 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Sunan Ibn Mājah 3525**
 
@@ -68,3 +68,5 @@ He then said: *"Thus Ibrāhīm ؑ used to seek refuge with Allah for Ismāʿīl 
 - **Grading:** Ṣaḥīḥ (Darussalam).
 
 *🔗 Verify on sunnah.com 〜 [Sunan Ibn Majah 3525](https://sunnah.com/ibnmajah:3525)*
+
+</details>

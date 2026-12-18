@@ -21,8 +21,8 @@ When asked to face Firaun, Mūsā ؑ asked for the chest to be opened first, bec
 
 [[ رَبِّ | my Lord | rabbi ]] [[ اشْرَحْ | open | ish-raḥ ]] [[ لِي | for me | lī ]] [[ صَدْرِي | my chest | ṣadrī ]] [[ وَيَسِّرْ | and ease | wa-yassir ]] [[ لِي | for me | lī ]] [[ أَمْرِي | my task | amrī ]] [[ وَاحْلُلْ | and loosen | wa-ḥlul ]] [[ عُقْدَةً | the knot | ʿuqdatam ]] [[ مِنْ | from | min ]] [[ لِسَانِي | my tongue | lisānī ]] [[ يَفْقَهُوا | they understand | yafqahū ]] [[ قَوْلِي | my speech | qawlī ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Qur'an Ṭā-Hā 20:25–28</summary>
 
 **Qurʾān ✦ Sūrat Ṭā-Hā 20:25**
 

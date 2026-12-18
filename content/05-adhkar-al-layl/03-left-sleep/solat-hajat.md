@@ -46,8 +46,8 @@ It was narrated that ʿAbdullāh bin Abī Awfā Al-Aslamī (رضي الله عن
 
 >Then he should ask Allah for whatever he wants in this world and in the Hereafter, for it is decreed.’”
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ibn Majah 1384 (Ḍaʿīf)</summary>
 
 **Ḥadīth ✦ Sunan Ibn Mājah 1384**
 

@@ -25,14 +25,8 @@ Allah, Mighty and Majestic, said to them: 'Write it down as My slave said it, un
 
 [[ وَلِعَظِيمِ | and for the greatness | wa-li-ʿaẓīmi ]] [[ سُلْطَانِكَ | of Your Might | sulṭānika ]]
 
-## {{ Hikmah | @hikmah }}
-
-The condition: the slave uttered this praise. The stated outcome 〜 Allah commands it recorded verbatim and pledges to reward him for it when they meet:
-
-[[ اكْتُبَاهَا | write it down | uktubāhā ]] [[ كَمَا | as | kamā ]] [[ قَالَ | said | qāla ]] [[ عَبْدِي | My slave | ʿabdī ]] [[ حَتَّى | until | ḥattā ]] [[ يَلْقَانِي | he meets Me | yalqānī ]] [[ فَأَجْزِيَهُ | so I reward him | fa-ajziyahū ]] [[ بِهَا | for it | bihā ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Sunan Ibn Mājah 3801 (Ḍaʿīf)</summary>
 
 **Ḥadīth ✦ Sunan Ibn Mājah 3801**
 
@@ -47,3 +41,7 @@ The condition: the slave uttered this praise. The stated outcome 〜 Allah comma
 *🔗 Verify on sunnah.com 〜 [Sunan Ibn Mājah 3801](https://sunnah.com/ibnmajah:3801)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ اكْتُبَاهَا | write it down | uktubāhā ]] [[ كَمَا | as | kamā ]] [[ قَالَ | said | qāla ]] [[ عَبْدِي | My slave | ʿabdī ]] [[ حَتَّى | until | ḥattā ]] [[ يَلْقَانِي | he meets Me | yalqānī ]] [[ فَأَجْزِيَهُ | so I reward him | fa-ajziyahū ]] [[ بِهَا | for it | bihā ]]

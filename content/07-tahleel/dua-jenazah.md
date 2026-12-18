@@ -33,8 +33,8 @@ The Prophet ﷺ **prayed the funeral prayer over a deceased man**, and ʿAwf ibn
 
 [[ وَقِهِ ~ وَقِهَا ~ وَقِهِمْ | and protect him from ~ and protect her from ~ and protect them from | wa-qihi ~ wa-qihā ~ wa-qihim ]] [[ فِتْنَةَ | the trial | fitnata ]] [[ الْقَبْرِ | of the grave | l-qabri ]] [[ وَعَذَابَ | and the punishment | wa-ʿadhāba ]] [[ النَّارِ. | of the Fire. | n-nāri ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ṣaḥīḥ Muslim 963 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ Muslim 963**
 
@@ -91,8 +91,8 @@ The Prophet ﷺ **prayed the funeral prayer over a deceased man**, and ʿAwf ibn
 
 
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Jāmiʿ at-Tirmidhī 2460 (Ḍaʿīf)</summary>
 
 > ⚠️ **Note on authenticity:** The lines from "Allāhumma jʿal qabrahu rawḍatan…" to "…wa-jʿali l-jannata maʾwāhu" are not a narrated du'a, and no narration containing them was found. Their wording echoes the last sentence of the ḥadīth below, which is graded ḍaʿīf.
 

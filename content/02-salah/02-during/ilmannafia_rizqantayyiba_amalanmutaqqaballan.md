@@ -23,8 +23,8 @@ It was narrated from Umm Salamah (رضي الله عنها) that when the Prophe
 
 [[وَعَمَلًا|and deeds|wa-ʿamalan]] [[مُتَقَبَّلًا|acceptable.|mutaqabbalan.]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ibn Majah 925 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Sunan Ibn Mājah 925**
 

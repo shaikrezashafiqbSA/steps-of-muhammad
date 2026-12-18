@@ -22,8 +22,8 @@
 (function (global) {
   'use strict';
 
-  const GRADE_MARK = { sahih: 'Ṣ', hasan: 'Ḥ', daif: 'Ḍ' };
-  const GRADE_NAME = { sahih: 'Ṣaḥīḥ', hasan: 'Ḥasan', daif: 'Ḍaʿīf' };
+  const GRADE_MARK = { quran: 'Q', sahih: 'Ṣ', hasan: 'Ḥ', daif: 'Ḍ', ijazah: 'I' };
+  const GRADE_NAME = { quran: 'Qurʾān', sahih: 'Ṣaḥīḥ', hasan: 'Ḥasan', daif: 'Ḍaʿīf', ijazah: 'Qobiltu Ijazah' };
 
   let root, ring, board, btn, petals = [], current = null, lastFocus = null, focusTimer = null;
 

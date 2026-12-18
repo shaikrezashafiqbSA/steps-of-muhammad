@@ -20,14 +20,8 @@ Narrated by Ibn ʿAbbās ؓ from the Messenger of Allah ﷺ: **"Whoever says"** 
 
 [[ جَزَى | may He reward | jazā ]] [[ اللَّهُ | Allah | llāhu ]] [[ عَنَّا | on our behalf | ʿannā ]] [[ مُحَمَّدًا ﷺ | Muḥammad | Muḥammadan ]] [[ مَا | what | mā ]] [[ هُوَ | he | huwa ]] [[ أَهْلُهُ | is worthy of | ahluhu ]]
 
-## {{ Hikmah | @hikmah }}
-
-It wears out seventy scribes for a thousand mornings.
-
-[[ أَتْعَبَ | wearies | atʿaba ]] [[ سَبْعِينَ | seventy | sabʿīna ]] [[ كَاتِبًا | scribes | kātiban ]] [[ أَلْفَ | a thousand | alfa ]] [[ صَبَاحٍ | mornings | ṣabāḥin ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Al-Muʿjam al-Kabīr 11509 (Ḍaʿīf)</summary>
 
 > ⚠️ **Note on authenticity:** This narration has a very weak chain (ḍaʿīf jiddan). Hāniʾ ibn al-Mutawakkil is its sole transmitter from Muʿāwiyah ibn Ṣāliḥ and is graded matrūk. Al-Albānī graded it munkar.
 
@@ -70,6 +64,10 @@ It wears out seventy scribes for a thousand mornings.
 *🔗 Verify on Hadith Unlocked — [al-Muʿjam al-Kabīr 11509](https://hadithunlocked.com/tabarani:11509)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ أَتْعَبَ | wearies | atʿaba ]] [[ سَبْعِينَ | seventy | sabʿīna ]] [[ كَاتِبًا | scribes | kātiban ]] [[ أَلْفَ | a thousand | alfa ]] [[ صَبَاحٍ | mornings | ṣabāḥin ]]
 
 <!-- DRAFT NOTE: Reciter and Habib Umar. No source found linking this ṣalawāt to Habib Umar bin Hafiz or to any named reciter. It circulates widely online (Malay, Indonesian, Urdu clips) as a hadith-based zikir, always citing Ibn ʿAbbās and aṭ-Ṭabarānī. Meta narrator is Ibn ʿAbbās, the narrator of the hadith, not a reciter. If you heard it recited by someone, tell me who and where. -->
 <!-- DRAFT NOTE: Du'a wording. The Du'a uses the order commonly recited (jazā Allāhu ʿannā Muḥammadan, as in al-Awsaṭ and al-Majmaʿ). The Kabīr 11509 text, shown in the matn, has "jazā Allāhu Muḥammadan ʿannā". Neither wording has "sayyidanā", "ṣallā Allāhu ʿalayhi wa sallam" or "bi-" as spoken in many recitals; the ﷺ glyph is added as the honorific, per the house rule. -->

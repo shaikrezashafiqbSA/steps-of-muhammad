@@ -32,8 +32,8 @@ When al-Barāʾ repeated it back and said *"wa rasūlika"* (and Your Messenger),
 
 [[وَبِنَبِيِّكَ|and in Your Prophet|wa binabiyyika]] [[الَّذِي|whom|lladhī]] [[أَرْسَلْتَ|You sent.|arsalta]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Bukhārī 247 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 247**
 
@@ -50,3 +50,7 @@ When al-Barāʾ repeated it back and said *"wa rasūlika"* (and Your Messenger),
 *🔗 Verify on sunnah.com 〜 [Ṣaḥīḥ al-Bukhārī 247](https://sunnah.com/bukhari:247)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[فَإِنْ|And if|fa in]] [[مُتَّ|you die|mutta]] [[ مِنْ | from | min ]] [[ لَيْلَتِكَ | that night of yours, | laylatika ]] [[فَأَنْتَ|then you are|fa anta]] [[عَلَى|upon|ʿalā]] [[الْفِطْرَةِ|the fiṭrah,|l-fiṭrati]]

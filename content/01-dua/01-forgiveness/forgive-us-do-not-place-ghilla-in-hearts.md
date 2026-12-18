@@ -19,7 +19,6 @@ Allah establishes this duʿāʾ as the defining speech of the Tābiʿūn and eve
 
 By reciting it, we plead for the forgiveness of every brother and sister who preceded us in faith, anchoring our hearts to the entire history of the Ummah.
 
-
 ## 📜✨ Du'a
 
 [[ رَبَّنَا | Our Lord | rabbanā ]]
@@ -44,15 +43,8 @@ By reciting it, we plead for the forgiveness of every brother and sister who pre
 [[ رَءُوفٌ | are Ever Kind | raʾūfun ]]
 [[ رَحِيمٌ | Most Merciful | raḥīmun ]]
 
-## {{ Hikmah | @hikmah }}
-
-
-This dua is applied by the man of paradise in [Hadith Musnad Ahmad 12697](?file=content/01-dua/01-forgiveness/man-from-jannah-pure-heart.md)
-
-[Man promised paradise 3 times in public](?file=content/01-dua/01-forgiveness/man-from-jannah-pure-heart.md "embed")
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Qur'an 59:10</summary>
 
 **Qurʾān ✦ Sūrat al-Ḥashr 59:10**
 
@@ -69,3 +61,9 @@ Ibn Kathīr further reports that Imām Mālik ؒ used this āyah to rule that th
 This āyah parallels 9:100 〜 "And the foremost of the Muhājirūn and the Anṣār and those who followed them with excellence 〜 Allah is pleased with them and they are pleased with Him".
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+This dua is applied by the man of paradise in [Hadith Musnad Ahmad 12697](?file=content/01-dua/01-forgiveness/man-from-jannah-pure-heart.md)
+
+[Man promised paradise 3 times in public](?file=content/01-dua/01-forgiveness/man-from-jannah-pure-heart.md "embed")

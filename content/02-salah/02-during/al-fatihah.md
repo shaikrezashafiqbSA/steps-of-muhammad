@@ -108,14 +108,8 @@ Sufyān said: al-ʿAlāʾ ibn ʿAbd al-Raḥmān ibn Yaʿqūb narrated it to me 
 [[ هَذَا | This is | hādhā ]]
 [[ لِعَبْدِي | for My servant. | li-ʿabdī ]]
 
-## {{ Hikmah | @hikmah }}
-
-[[ وَلِعَبْدِي | And for My servant is | wa-li-ʿabdī ]]
-[[ مَا | whatever | mā ]]
-[[ سَأَلَ | he has asked. | saʾal ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Sahih Muslim 395a (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ Muslim 395a**
 
@@ -215,3 +209,7 @@ Sufyān said: al-ʿAlāʾ ibn ʿAbd al-Raḥmān ibn Yaʿqūb narrated it to me 
 *🔗 Verify on sunnah.com 〜 [Sahih Muslim 395a](https://sunnah.com/muslim:395a)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ وَلِعَبْدِي | And for My servant is | wa-li-ʿabdī ]] [[ مَا | whatever | mā ]] [[ سَأَلَ | he has asked. | saʾal ]]

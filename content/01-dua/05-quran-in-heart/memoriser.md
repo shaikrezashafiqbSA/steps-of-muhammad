@@ -3,11 +3,11 @@ authority: Traditional Scholastic Supplication / Ijazah of Al-Habib Prof. Dr. K.
 context: Customary post-Asr litany for students and memorizers of the Qur'an
 regional-use: Widely practiced in Singapore, Malaysia, and Indonesia (Nusantara)
 status: Sound in meaning (Sahih al-Ma'na); Part 2 sourced from classical Hadith biographical literature
-
-left-orb: 📝 Ijazah
-left-orb-compact:꧂
-right-orb: Scholastic Athar
-right-orb-compact: ۞
+left-orb: K.H. Said Agil Husin Al Munawwar
+left-orb-compact: 🕌
+right-orb: Qobiltu Ijazah
+right-orb-compact: ✦
+grade: ijazah
 ::
 
 # The Memoriser's Dua - Clarity, retention, character
@@ -36,8 +36,8 @@ A scholastic supplication for students and memorisers of the Qur'an, transmitted
 
 [[بِرَحْمَتِكَ|By Your mercy,|bi-rahmatika]] [[يَا|O|yā]] [[أَرْحَمَ|Most Merciful of|arḥama]] [[الرَّاحِمِينَ|those who show mercy.|r-rāḥimīn.]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · K.H. Said Agil Husin Al Munawwar (Qobiltu Ijazah)</summary>
 
 This supplication is composed of two distinct historical segments seamlessly merged by classical scholars of Islamic pedagogy to form an ultimate student's formula:
 

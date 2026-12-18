@@ -37,8 +37,8 @@ And when Ibrāhīm was raising the foundations of the House, together with Ismā
 [[ التَّوَّابُ | the Oft-Returning, | at-tawwābu ]]
 [[ الرَّحِيمُ | the Most Merciful. | ar-raḥīmu ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Qur'an 2:127–128</summary>
 
 **Qurʾān ✦ Sūrat al-Baqarah 2:127–128**
 

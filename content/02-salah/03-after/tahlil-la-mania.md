@@ -29,8 +29,8 @@ Warrād, the freed slave of al-Mughīra ibn Shuʿba, said: "Al-Mughīra ibn Shu�
 
 [[وَلَا|nor|wa lā]] [[يَنْفَعُ|avails|yanfaʿu]] [[ذَا|the one of|dhā]] [[الْجَدِّ|riches|l-jaddi]] [[مِنْكَ|with You|minka]] [[الْجَدُّ|his riches|l-jaddu]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Sahih Muslim 593a (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ Muslim 593a**
 

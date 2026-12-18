@@ -28,8 +28,8 @@ It was narrated that Ibn 'Umar said: "The Messenger of Allah ﷺ never abandoned
 
 [[وَأَعُوذُ|and I seek refuge|wa-aʿūdhu]] [[بِكَ|in You|bika]] [[أَنْ|that|an]] [[أُغْتَالَ|I be taken unaware|ughtāla]] [[مِنْ|from|min]] [[تَحْتِي|beneath me.|taḥtī.]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Sunan Ibn Mājah 3871 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Sunan Ibn Mājah 3871**
 

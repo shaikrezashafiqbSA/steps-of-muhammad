@@ -24,8 +24,8 @@ So [Solomon] smiled, amused at her speech, and said: *"My Lord, enable me to be 
 
 [[وَأَدْخِلْنِي|and admit me|wa-adkhilnī]] [[بِرَحْمَتِكَ|by Your mercy|bi-raḥmatika]] [[فِي|among|fī]] [[عِبَادِكَ|Your servants|ʿibādika]] [[الصَّالِحِينَ|the righteous.|ṣ-ṣāliḥīn.]] [[﴿١٩﴾]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Surah An-Naml 27:19</summary>
 
 **Qurʾān ✦ Sūrat an-Naml 27:19**
 

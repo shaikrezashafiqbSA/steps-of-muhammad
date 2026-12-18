@@ -16,7 +16,6 @@ right-orb-compact: ۞۞۞
 Recite what Allah told the one deeply concerned for us: **7 x** during the morning (after Fajr) and during the evening (after ʿAsr or Maghrib):
 > *"Allah is sufficient for me. There is none worthy of worship but Him. I have placed my trust in Him, and He is Lord of the Majestic Throne."*
 
-
 ## 📜✨ Du'a
 
 [[ لَقَدۡ | Certainly | laqad ]] [[ جَآءَكُمۡ | (has) come to you | jāʾakum ]] [[ رَسُولٞ | a Messenger | rasūlun ]] [[ مِّنۡ | from | min ]] [[ أَنفُسِكُمۡ | yourselves | anfusikum ]]
@@ -24,8 +23,6 @@ Recite what Allah told the one deeply concerned for us: **7 x** during the morni
 [[ عَزِيزٌ | Grievous | ʿazīzun ]] [[ عَلَيۡهِ | to him | ʿalayhi ]] [[ مَا | (is) what | mā ]] [[ عَنِتُّمۡ | you suffer | ʿanittum ]]
 
 [[ حَرِيصٌ | (he is) concerned | ḥarīṣun ]] [[ عَلَيۡكُم | over you | ʿalaykum ]] [[ بِٱلۡمُؤۡمِنِينَ | to the believers | bil-muʾminīna ]] [[ رَءُوفٞ | (he is) kind | raʾūfun ]] [[ رَّحِيمٞ | (and) merciful | raḥīmun ]] [[﴿١٢٨﴾]]
-
-
 
 [[فَإِن|But if|fa-in]] [[تَوَلَّوْا|they turn away,|tawallaw]] [[فَقُلْ|say (O Muhammad):|fa-qul]]
 
@@ -39,18 +36,8 @@ Recite what Allah told the one deeply concerned for us: **7 x** during the morni
 
 [[وَهُوَ|and He|wa-huwa]] [[رَبُّ|is the Lord of|rabbu]] [[الْعَرْشِ|the Throne|l-ʿarshi]] [[الْعَظِيمِ|the Majestic.|l-ʿaẓīmi.]] [[﴿١٢٩﴾]]
 
-
-
-## {{ Hikmah | @hikmah }} 
-
-Allah will suffice them in whatever concerns them of the matters of this world and the Hereafter.
-
-[[كَفَاهُ|will suffice him|kafāhu]] [[اللَّهُ|Allah|llāhu]] [[عَزَّ|Mighty|ʿazza]] [[وَجَلَّ|and Majestic|wa-jalla]] [[مَا|in what|mā]] [[أَهَمَّهُ|concerns him|ahammahū]] 
-
-[[مِنْ|of|min]] [[أَمْرِ|the matters of|amri]] [[الدُّنْيَا|this world|d-dunyā]] [[وَالْآخِرَةِ|and the Hereafter.|wa-l-ākhirati.]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Hisn al-Muslim 83 (Ṣaḥīḥ)</summary>
 
 **Qurʾān ✦ Sūrat at-Tawbah 9:128–129**
 
@@ -77,3 +64,9 @@ Allah will suffice them in whatever concerns them of the matters of this world a
 *🔗 Verify on sunnah.com 〜 [Hisn al-Muslim 83](https://sunnah.com/hisn:83)*
 
 </details>
+
+## {{ Hikmah | @hikmah }} 
+
+[[كَفَاهُ|will suffice him|kafāhu]] [[اللَّهُ|Allah|llāhu]] [[عَزَّ|Mighty|ʿazza]] [[وَجَلَّ|and Majestic|wa-jalla]] [[مَا|in what|mā]] [[أَهَمَّهُ|concerns him|ahammahū]]
+
+[[مِنْ|of|min]] [[أَمْرِ|the matters of|amri]] [[الدُّنْيَا|this world|d-dunyā]] [[وَالْآخِرَةِ|and the Hereafter.|wa-l-ākhirati.]]

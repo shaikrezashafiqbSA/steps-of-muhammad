@@ -21,12 +21,8 @@ The Messenger of Allah ﷺ said: "Whoever recites blessings upon me ten times in
 
 [[عَلَى|upon|ʿalā]] [[نَبِيِّنَا|our Prophet|nabiyyinā]] [[مُحَمَّدٍ|Muhammad.|muḥammad.]]
 
-## {{ Hikmah | @hikmah }}
-
-" - will obtain my **intercession** on the Day of Resurrection."
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ḥiṣn al-Muslim 98 (Ḥasan)</summary>
 
 **Ḥadīth ✦ Ḥiṣn al-Muslim 98**
 
@@ -41,3 +37,9 @@ The Messenger of Allah ﷺ said: "Whoever recites blessings upon me ten times in
 *🔗 Verify on sunnah.com 〜 [Hisn al-Muslim 98](https://sunnah.com/hisn:98)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[مَنْ|Whoever|man]] [[صَلَّى|sends blessings|ṣallā]] [[عَلَيَّ|upon me|ʿalayya]] [[حِينَ|when|ḥīna]] [[يُصْبِحُ|he reaches morning|yuṣbiḥu]] [[عَشْرًا|ten times|ʿashran]] [[وَحِينَ|and when|wa-ḥīna]] [[يُمْسِي|he reaches evening|yumsī]] [[عَشْرًا|ten times,|ʿashran,]]
+
+[[أَدْرَكَتْهُ|will reach him|adrakathū]] [[شَفَاعَتِي|my intercession|shafāʿatī]] [[يَوْمَ|on the Day of|yawma]] [[الْقِيَامَةِ|Resurrection.|l-qiyāmah.]]

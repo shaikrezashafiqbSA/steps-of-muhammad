@@ -3,12 +3,12 @@ narrator: Transmitted in the majālis of the Ḥabāʾib of Ḥaḍramawt (Ba ʿ
 collection: Awrād of the Ba ʿAlawī Tradition (with phrases from Ṣaḥīḥ Muslim, Sunan Ibn Mājah & the Qur'an)
 book: Compiled Duʿāʾ · Recited in gatherings of dhikr & after Sūrat Yāsīn
 hadith: Composite 〜 Muslim 486 · Ibn Mājah 3801 · Qur'an 37:180–182
-grade: Compiled duʿāʾ (mixed: ṣaḥīḥ, ḍaʿīf & Qur'anic elements 〜 see Source & Authenticity)
-grade-comment: "Lā nuḥṣī thanāʾan ʿalayk" 〜 Ṣaḥīḥ (Muslim 486); "kamā yanbaghī li-jalāli wajhik" 〜 Ḍaʿīf isnād, Ibn Mājah 3801 (al-Albānī); "ḥamdan yuwāfī niʿamahu" 〜 no established Prophetic isnād (Ibn al-Qayyim, ʿUddat aṣ-Ṣābirīn)
+grade: ijazah
+grade-comment: Compiled duʿāʾ (mixed: ṣaḥīḥ, ḍaʿīf & Qur'anic elements 〜 see the Dalīl). "Lā nuḥṣī thanāʾan ʿalayk" 〜 Ṣaḥīḥ (Muslim 486); "kamā yanbaghī li-jalāli wajhik" 〜 Ḍaʿīf isnād, Ibn Mājah 3801 (al-Albānī); "ḥamdan yuwāfī niʿamahu" 〜 no established Prophetic isnād (Ibn al-Qayyim, ʿUddat aṣ-Ṣābirīn)
 left-orb: Duʿāʾ al-Ḥamd
 left-orb-compact: Rātib Al-‛Aṭṭās
-right-orb: Compiled Du'a
-right-orb-compact: 🟢
+right-orb: Qobiltu Ijazah
+right-orb-compact: ✦
 ::
 
 # Praise That Matches His Blessings - Compiled in the Bā ʿAlawī majālis
@@ -25,17 +25,59 @@ It is recited in gatherings of dhikr and most famously after the recitation *Rā
 
 [[ الْحَمْدُ | all praise | al-ḥamdu ]] [[ لِلهِ | is for Allah, | lillāh ]] [[ رَبِّ | Lord | Rabbi ]] [[ الْعَالَمِينَ | of the worlds. | l-ʿālamīn ]]
 
+<details data-dalil>
+<summary>📜 Dalīl · Part 1</summary>
+
+**Qurʾān ✦ Sūrat al-Fātiḥah 1:1–2**
+
+These two lines are the opening verses of the Qur'an verbatim.
+
+Sūrat al-Fātiḥah carries no reward clause within these two verses themselves. The promise attached to the Sūrah is stated in a separate ḥadīth qudsī (Ṣaḥīḥ Muslim 395), where Allah divides the prayer between Himself and His servant:
+
+[[ حَمِدَنِي | "My servant has praised Me." | ḥamidanī ]] [[ عَبْدِي | (lit. My servant) | ʿabdī ]]
+
+*🔗 Verify on sunnah.com 〜 [Ṣaḥīḥ Muslim 395a](https://sunnah.com/muslim:395a)*
+
+</details>
+
 ### Part 2 · Praise that Befits His Bounty
 
 [[ حَمْدًا | a praise | ḥamdan ]] [[ يُوَافِي | that fulfills | yuwāfī ]] [[ نِعَمَهُ | His favours | niʿamahu ]][[ وَ | and | wa ]] [[ يُكَافِئُ | is commensurate with | yukāfiʾu ]] [[ مَزِيدَهُ | His increase. | mazīdah ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Part 2</summary>
+
+**No Prophetic source.** This formula has no established marfūʿ isnād. Ibn al-Qayyim, in *ʿUddat aṣ-Ṣābirīn*, records it as an Isrāʾīlī report, transmitted via Abū Naṣr at-Tammār, describing words taught to Ādam (ʿalayhi-s-salām). As-Saffārīnī cites it similarly in *Ghidhāʾ al-Albāb*.
+
+There is no authenticated Prophetic narration containing. The Shāfiʿī school nonetheless treats it as among the highest formulas of ḥamd, which explains its place in the Ba ʿAlawī awrād. Ibn al-Qayyim and Bakr Abū Zayd objected to its use.
+
+</details>
 
 ### Part 3 · Praise Befitting His Majesty
 
 [[ يَا | O | yā ]] [[ رَبَّنَا | our Lord, | Rabbanā ]] [[ لَكَ | for You | laka ]] [[ الْحَمْدُ | is all praise | l-ḥamd ]] [[ كَمَا | as | kamā ]] [[ يَنْبَغِي | is befitting | yanbaghī ]] [[ لِ | to | li- ]] [[ جَلَالِ | the majesty | jalāli ]] [[ وَجْهِكَ | of Your Face | wajhik ]] [[ وَ | and | wa ]] [[ عَظِيمِ | the greatness | ʿaẓīmi ]] [[ سُلْطَانِكَ | of Your dominion. | sulṭānik ]]
 
+<details data-dalil>
+<summary>📜 Dalīl · Part 3</summary>
+
+If you say this then Allah will reply to the angels to write it down until you face Allah and... He will reward you for it.
+
+[Sunan Ibn Mājah 3801](?file=content/01-dua/04-gratitude/kama-yambaghi.md "embed")
+
+</details>
+
 ### Part 4 · Glory Beyond All Enumeration
 
 [[ سُبْحَانَكَ | glory be to You, | subḥānaka ]] [[ لَا | not | lā ]] [[ نُحْصِي | can we enumerate | nuḥṣī ]] [[ ثَنَاءً | praise | thanāʾan ]] [[ عَلَيْكَ | upon You; | ʿalayk ]] [[ أَنْتَ | You are | anta ]] [[ كَمَا | as | kamā ]] [[ أَثْنَيْتَ | You have praised | athnayta ]] [[ عَلَى | upon | ʿalā ]] [[ نَفْسِكَ | Yourself. | nafsik ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Part 4</summary>
+
+This is the last part of the dua in sujud that Āʾishah saw Messenger of Allah ﷺ made - when he was missed from bed. 
+
+[Muslim 486](?file=content/02-salah/02-during/sujud-subhanaka-la-nuhsi.md "embed")
+
+</details>
 
 ### Part 5 · Praise Until His Pleasure
 
@@ -44,6 +86,13 @@ It is recited in gatherings of dhikr and most famously after the recitation *Rā
 [[ وَ | and | wa ]] [[ لَكَ | for You | laka ]] [[ الْحَمْدُ | is praise | l-ḥamd ]] [[ إِذَا | when | idhā ]] [[ رَضِيتَ | You are pleased, | raḍīta ]]
 
 [[ وَ | and | wa ]] [[ لَكَ | for You | laka ]] [[ الْحَمْدُ | is praise | l-ḥamd ]] [[ بَعْدَ | after | baʿda ]] [[ الرَّضَى | the pleasure. | r-raḍā ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Part 5</summary>
+
+**No verified source.**
+
+</details>
 
 ### Part 6 · Ṣalawāt upon the Prophet ﷺ
 
@@ -57,90 +106,8 @@ It is recited in gatherings of dhikr and most famously after the recitation *Rā
 
 [[ وَ | and | wa ]] [[ صَلِّ | send blessings | ṣalli ]] [[ وَ | and | wa ]] [[ سَلِّمْ | peace | sallim ]] [[ عَلَى | upon | ʿalā ]] [[ سَيِّدِنَا | our master | Sayyidinā ]] [[ مُحَمَّدٍ | Muḥammad | Muḥammad ]] [[ حَتَّى | until | ḥattā ]] [[ تَرِثَ | You inherit | taritha ]] [[ الْأَرْضَ | the earth | l-arḍ ]] [[ وَ | and | wa ]] [[ مَنْ | whoever | man ]] [[ عَلَيْهَا | is upon it, | ʿalayhā ]] [[ وَ | and | wa ]] [[ أَنْتَ | You are | anta ]] [[ خَيْرُ | the best | khayru ]] [[ الْوَارِثِينَ | of the inheritors. | l-wārithīn ]]
 
-### Part 7 · Entrusting All Affairs to Allah
-
-[[ اللَّهُمَّ | O Allah, | Allāhumma ]] [[ إِنَّا | indeed we | innā ]] [[ نَسْتَحْفِظُكَ | ask You to safeguard | nastaḥfiẓuk ]] [[ وَ | and | wa ]] [[ نَسْتَوْدِعُكَ | we entrust to You | nastawdiʿuk ]]
-
-[[ أَدْيَانَنَا | our religion, | adyānanā ]] [[ وَ | and | wa ]] [[ أَنْفُسَنَا | our souls, | anfusanā ]] [[ وَ | and | wa ]] [[ أَمْوَالَنَا | our wealth, | amwālanā ]] [[ وَ | and | wa ]] [[ أَهْلَنَا | our families, | ahlanā ]]
-
-[[ وَ | and | wa ]] [[ كُلَّ | every | kulla ]] [[ شَيْءٍ | thing | shayʾ ]] [[ أَعْطَيْتَنَا | You have given us. | aʿṭaytanā ]]
-
-### Part 8 · Seeking Protection
-
-[[ اللَّهُمَّ | O Allah, | Allāhumma ]] [[ اجْعَلْنَا | place us | ijʿalnā ]] [[ وَ | and | wa ]] [[ إِيَّاهُمْ | them | iyyāhum ]] [[ فِي | in | fī ]] [[ كَنَفِكَ | Your shelter, | kanafik ]] [[ وَ | and | wa ]] [[ أَمَانِكَ | Your security, | amānik ]] 
-
-[[ وَ | and | wa ]] [[ عِيَاذِكَ | Your refuge, | ʿiyādhik ]] [[ مِنْ | from | min ]] [[ كُلِّ | every | kulli ]] [[ شَيْطَانٍ | devil | shayṭān ]] [[ مَرِيدٍ | rebellious, | marīd ]] [[ وَ | and | wa ]] [[ جَبَّارٍ | every tyrant | jabbārin ]] [[ عَنِيدٍ | obstinate, | ʿanīd ]]
-
-[[ وَ | and | wa ]] [[ ذِي | the possessor | dhī ]] [[ عَيْنٍ | of the eye, | ʿayn ]] [[ وَ | and | wa ]] [[ ذِي | the possessor | dhī ]] [[ بَغْيٍ | of wrongdoing, | baghī ]] [[ وَ | and | wa ]] [[ ذِي | the possessor | dhī ]] [[ حَسَدٍ | of envy, | ḥasad ]]
-
-[[ وَ | and | wa ]] [[ مِنْ | from | min ]] [[ شَرِّ | the evil | sharri ]] [[ كُلِّ | of every | kulli ]] [[ ذِي | possessor | dhī ]] [[ شَرٍّ | of evil. | sharr ]]
-
-[[ إِنَّكَ | Indeed You | innaka ]] [[ عَلَى | over | ʿalā ]] [[ كُلِّ | every | kulli ]] [[ شَيْءٍ | thing | shayʾ ]] [[ قَدِيرٌ | are Powerful. | Qadīr ]]
-
-### Part 9 · Well-Being & Steadfastness
-
-[[ اللَّهُمَّ | O Allah, | Allāhumma ]] [[ جَمِّلْنَا | adorn us | jammilnā ]] [[ بِ | with | bi- ]] [[ الْعَافِيَةِ | well-being | l-ʿāfiyah ]] [[ وَ | and | wa ]] [[ السَّلَامَةِ | safety, | s-salāmah ]]
-
-[[ وَ | and | wa ]] [[ حَقِّقْنَا | grant us realisation | ḥaqqiqnā ]] [[ بِ | through | bi- ]] [[ التَّقْوَى | piety | t-taqwā ]] [[ وَ | and | wa ]] [[ الِاسْتِقَامَةِ | steadfastness, | l-istiqāmah ]]
-
-[[ وَ | and | wa ]] [[ أَعِذْنَا | protect us | aʿidhnā ]] [[ مِنْ | from | min ]] [[ مُوجِبَاتِ | the causes | mūjibāti ]] [[ النَّدَامَةِ | of regret | n-nadāmah ]] [[ فِي | in | fi ]] [[ الْحَالِ | the present | l-ḥāl ]] [[ وَ | and | wa ]] [[ الْمَآلِ | the final outcome. | l-maʾāl ]]
-
-[[ إِنَّكَ | Indeed You | innaka ]] [[ سَمِيعُ | are the Hearer | Samīʿu ]] [[ الدُّعَاءِ | of supplication. | d-duʿāʾ ]]
-
-### Part 10 · Closing Ṣalawāt & Seal
-
-[[ وَ | and | wa ]] [[ صَلِّ | send blessings, | ṣalli ]] [[ اللَّهُمَّ | O Allah, | Allāhumma ]] [[ بِ | by | bi- ]] [[ جَلَالِكَ | Your majesty | jalālik ]] [[ وَ | and | wa ]] [[ جَمَالِكَ | Your beauty, | jamālik ]] [[ عَلَى | upon | ʿalā ]] [[ سَيِّدِنَا | our master | Sayyidinā ]] [[ مُحَمَّدٍ | Muḥammad, | Muḥammad ]]
-
-[[ وَ | and | wa ]] [[ عَلَى | upon | ʿalā ]] [[ آلِهِ | his family | ālih ]] [[ وَ | and | wa ]] [[ صَحْبِهِ | his companions | ṣaḥbihī ]] [[ أَجْمَعِينَ | all together, | ajmaʿīn ]]
-
-[[ وَ | and | wa ]] [[ ارْزُقْنَا | grant us | -rzuqnā ]] [[ كَمَالَ | the perfection | kamāla ]] [[ الْمُتَابَعَةِ | of following | l-mutābaʿah ]] [[ لَهُ | him, | lahu ]] [[ ظَاهِرًا | outwardly | ẓāhiran ]] [[ وَ | and | wa ]] [[ بَاطِنًا | inwardly, | bāṭinan ]]
-
-[[ يَا | O | yā ]] [[ أَرْحَمَ | Most Merciful | Arḥama ]] [[ الرَّاحِمِينَ | of those who show mercy. | r-Rāḥimīn ]]
-
-### Part 11 · Qur'ānic Seal
-
-[[ بِ | by | bi- ]] [[ فَضْلِ | the grace of: | faḍli ]] [[ سُبْحَانَ | Glory be to | subḥāna ]] [[ رَبِّكَ | your Lord, | Rabbika ]] [[ رَبِّ | Lord | Rabbi ]] [[ الْعِزَّةِ | of Honour, | l-ʿizzah ]] [[ عَمَّا | above what | ʿammā ]] [[ يَصِفُونَ | they describe, | yaṣifūn ]]
-
-[[ وَ | and | wa ]] [[ سَلَامٌ | peace | salāmun ]] [[ عَلَى | be upon | ʿala ]] [[ الْمُرْسَلِينَ | the Messengers, | l-mursalīn ]] [[ وَ | and | wa ]] [[ الْحَمْدُ | all praise | l-ḥamdu ]] [[ لِلَّهِ | is for Allah, | lillāhi ]] [[ رَبِّ | Lord | Rabbi ]] [[ الْعَالَمِينَ | of the worlds. | l-ʿālamīn ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
-
-**Part 1**
-
-**Qurʾān ✦ Sūrat al-Fātiḥah 1:1–2**
-
-These two lines are the opening verses of the Qur'an verbatim.
-
-Sūrat al-Fātiḥah carries no reward clause within these two verses themselves. The promise attached to the Sūrah is stated in a separate ḥadīth qudsī (Ṣaḥīḥ Muslim 395), where Allah divides the prayer between Himself and His servant:
-
-[[ حَمِدَنِي | "My servant has praised Me." | ḥamidanī ]] [[ عَبْدِي | (lit. My servant) | ʿabdī ]]
-
-*🔗 Verify on sunnah.com 〜 [Ṣaḥīḥ Muslim 395a](https://sunnah.com/muslim:395a)*
-
-**Part 2**
-
-**No Prophetic source.** This formula has no established marfūʿ isnād. Ibn al-Qayyim, in *ʿUddat aṣ-Ṣābirīn*, records it as an Isrāʾīlī report, transmitted via Abū Naṣr at-Tammār, describing words taught to Ādam (ʿalayhi-s-salām). As-Saffārīnī cites it similarly in *Ghidhāʾ al-Albāb*.
-
-There is no authenticated Prophetic narration containing. The Shāfiʿī school nonetheless treats it as among the highest formulas of ḥamd, which explains its place in the Ba ʿAlawī awrād. Ibn al-Qayyim and Bakr Abū Zayd objected to its use.
-
-**Part 3**
-
-If you say this then Allah will reply to the angels to write it down until you face Allah and... He will reward you for it.
-
-[Sunan Ibn Mājah 3801](?file=content/01-dua/04-gratitude/kama-yambaghi.md "embed")
-
-**Part 4**
-
-This is the last part of the dua in sujud that Āʾishah saw Messenger of Allah ﷺ made - when he was missed from bed. 
-
-[Muslim 486](?file=content/02-salah/02-during/sujud-subhanaka-la-nuhsi.md "embed")
-
-**Part 5**
-
-**No verified source.**
-
-**Part 6**
+<details data-dalil>
+<summary>📜 Dalīl · Part 6</summary>
 
 **The closing two lines are Qur'anic in origin.** The ṣalawāt formulas themselves ("fi-l-awwalīn wa-l-ākhirīn") are compositions of the awrād tradition, not a quoted hadith text. The inheritance wording draws on two verses:
 
@@ -166,7 +133,18 @@ This is the last part of the dua in sujud that Āʾishah saw Messenger of Allah 
 
 *Note:* the duʿāʾ adapts these phrases; it does not quote either verse verbatim.
 
-**Part 7**
+</details>
+
+### Part 7 · Entrusting All Affairs to Allah
+
+[[ اللَّهُمَّ | O Allah, | Allāhumma ]] [[ إِنَّا | indeed we | innā ]] [[ نَسْتَحْفِظُكَ | ask You to safeguard | nastaḥfiẓuk ]] [[ وَ | and | wa ]] [[ نَسْتَوْدِعُكَ | we entrust to You | nastawdiʿuk ]]
+
+[[ أَدْيَانَنَا | our religion, | adyānanā ]] [[ وَ | and | wa ]] [[ أَنْفُسَنَا | our souls, | anfusanā ]] [[ وَ | and | wa ]] [[ أَمْوَالَنَا | our wealth, | amwālanā ]] [[ وَ | and | wa ]] [[ أَهْلَنَا | our families, | ahlanā ]]
+
+[[ وَ | and | wa ]] [[ كُلَّ | every | kulla ]] [[ شَيْءٍ | thing | shayʾ ]] [[ أَعْطَيْتَنَا | You have given us. | aʿṭaytanā ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Part 7</summary>
 
 **Thematic basis, not a direct quotation.** This passage belongs to the duʿāʾ recited after Sūrat Yāsīn in the tradition of the Ḥabāʾib, commonly attributed to Ḥabīb ʿAbdullāh bin ʿAlawī al-Ḥaddād. Its theme derives from the authentic Prophetic farewell supplication:
 
@@ -174,7 +152,22 @@ This is the last part of the dua in sujud that Āʾishah saw Messenger of Allah 
 
 The duʿāʾ text above is not this hadith. It expands the same idea into a congregational plural and adds wealth and family to the list of entrusted things.
 
-**Part 8**
+</details>
+
+### Part 8 · Seeking Protection
+
+[[ اللَّهُمَّ | O Allah, | Allāhumma ]] [[ اجْعَلْنَا | place us | ijʿalnā ]] [[ وَ | and | wa ]] [[ إِيَّاهُمْ | them | iyyāhum ]] [[ فِي | in | fī ]] [[ كَنَفِكَ | Your shelter, | kanafik ]] [[ وَ | and | wa ]] [[ أَمَانِكَ | Your security, | amānik ]] 
+
+[[ وَ | and | wa ]] [[ عِيَاذِكَ | Your refuge, | ʿiyādhik ]] [[ مِنْ | from | min ]] [[ كُلِّ | every | kulli ]] [[ شَيْطَانٍ | devil | shayṭān ]] [[ مَرِيدٍ | rebellious, | marīd ]] [[ وَ | and | wa ]] [[ جَبَّارٍ | every tyrant | jabbārin ]] [[ عَنِيدٍ | obstinate, | ʿanīd ]]
+
+[[ وَ | and | wa ]] [[ ذِي | the possessor | dhī ]] [[ عَيْنٍ | of the eye, | ʿayn ]] [[ وَ | and | wa ]] [[ ذِي | the possessor | dhī ]] [[ بَغْيٍ | of wrongdoing, | baghī ]] [[ وَ | and | wa ]] [[ ذِي | the possessor | dhī ]] [[ حَسَدٍ | of envy, | ḥasad ]]
+
+[[ وَ | and | wa ]] [[ مِنْ | from | min ]] [[ شَرِّ | the evil | sharri ]] [[ كُلِّ | of every | kulli ]] [[ ذِي | possessor | dhī ]] [[ شَرٍّ | of evil. | sharr ]]
+
+[[ إِنَّكَ | Indeed You | innaka ]] [[ عَلَى | over | ʿalā ]] [[ كُلِّ | every | kulli ]] [[ شَيْءٍ | thing | shayʾ ]] [[ قَدِيرٌ | are Powerful. | Qadīr ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Part 8</summary>
 
 These are 3 lexical echoes of the Quran:
 - *innaka ʿalā kulli shayʾin Qadīr*
@@ -247,7 +240,20 @@ These are 3 lexical echoes of the Quran:
   style="border:none;">
 </iframe>
 
-**Part 9**
+</details>
+
+### Part 9 · Well-Being & Steadfastness
+
+[[ اللَّهُمَّ | O Allah, | Allāhumma ]] [[ جَمِّلْنَا | adorn us | jammilnā ]] [[ بِ | with | bi- ]] [[ الْعَافِيَةِ | well-being | l-ʿāfiyah ]] [[ وَ | and | wa ]] [[ السَّلَامَةِ | safety, | s-salāmah ]]
+
+[[ وَ | and | wa ]] [[ حَقِّقْنَا | grant us realisation | ḥaqqiqnā ]] [[ بِ | through | bi- ]] [[ التَّقْوَى | piety | t-taqwā ]] [[ وَ | and | wa ]] [[ الِاسْتِقَامَةِ | steadfastness, | l-istiqāmah ]]
+
+[[ وَ | and | wa ]] [[ أَعِذْنَا | protect us | aʿidhnā ]] [[ مِنْ | from | min ]] [[ مُوجِبَاتِ | the causes | mūjibāti ]] [[ النَّدَامَةِ | of regret | n-nadāmah ]] [[ فِي | in | fi ]] [[ الْحَالِ | the present | l-ḥāl ]] [[ وَ | and | wa ]] [[ الْمَآلِ | the final outcome. | l-maʾāl ]]
+
+[[ إِنَّكَ | Indeed You | innaka ]] [[ سَمِيعُ | are the Hearer | Samīʿu ]] [[ الدُّعَاءِ | of supplication. | d-duʿāʾ ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Part 9</summary>
 
 **The closing formula is Qur'anic**, taken from the duʿāʾ of Zakariyyā (ʿalayhi-s-salām).
 
@@ -261,7 +267,20 @@ These are 3 lexical echoes of the Quran:
   style="border:none;">
 </iframe>
 
-**Part 10**
+</details>
+
+### Part 10 · Closing Ṣalawāt & Seal
+
+[[ وَ | and | wa ]] [[ صَلِّ | send blessings, | ṣalli ]] [[ اللَّهُمَّ | O Allah, | Allāhumma ]] [[ بِ | by | bi- ]] [[ جَلَالِكَ | Your majesty | jalālik ]] [[ وَ | and | wa ]] [[ جَمَالِكَ | Your beauty, | jamālik ]] [[ عَلَى | upon | ʿalā ]] [[ سَيِّدِنَا | our master | Sayyidinā ]] [[ مُحَمَّدٍ | Muḥammad, | Muḥammad ]]
+
+[[ وَ | and | wa ]] [[ عَلَى | upon | ʿalā ]] [[ آلِهِ | his family | ālih ]] [[ وَ | and | wa ]] [[ صَحْبِهِ | his companions | ṣaḥbihī ]] [[ أَجْمَعِينَ | all together, | ajmaʿīn ]]
+
+[[ وَ | and | wa ]] [[ ارْزُقْنَا | grant us | -rzuqnā ]] [[ كَمَالَ | the perfection | kamāla ]] [[ الْمُتَابَعَةِ | of following | l-mutābaʿah ]] [[ لَهُ | him, | lahu ]] [[ ظَاهِرًا | outwardly | ẓāhiran ]] [[ وَ | and | wa ]] [[ بَاطِنًا | inwardly, | bāṭinan ]]
+
+[[ يَا | O | yā ]] [[ أَرْحَمَ | Most Merciful | Arḥama ]] [[ الرَّاحِمِينَ | of those who show mercy. | r-Rāḥimīn ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Part 10</summary>
 
 **The vocative closing** *Yā Arḥama-r-Rāḥimīn* appears 3 times in the Quran:
 
@@ -299,7 +318,16 @@ These are 3 lexical echoes of the Quran:
   style="border:none;">
 </iframe>
 
-**Part 11**
+</details>
+
+### Part 11 · Qur'ānic Seal
+
+[[ بِ | by | bi- ]] [[ فَضْلِ | the grace of: | faḍli ]] [[ سُبْحَانَ | Glory be to | subḥāna ]] [[ رَبِّكَ | your Lord, | Rabbika ]] [[ رَبِّ | Lord | Rabbi ]] [[ الْعِزَّةِ | of Honour, | l-ʿizzah ]] [[ عَمَّا | above what | ʿammā ]] [[ يَصِفُونَ | they describe, | yaṣifūn ]]
+
+[[ وَ | and | wa ]] [[ سَلَامٌ | peace | salāmun ]] [[ عَلَى | be upon | ʿala ]] [[ الْمُرْسَلِينَ | the Messengers, | l-mursalīn ]] [[ وَ | and | wa ]] [[ الْحَمْدُ | all praise | l-ḥamdu ]] [[ لِلَّهِ | is for Allah, | lillāhi ]] [[ رَبِّ | Lord | Rabbi ]] [[ الْعَالَمِينَ | of the worlds. | l-ʿālamīn ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Part 11</summary>
 
 **Qurʾān ✦ Sūrat aṣ-Ṣāffāt 37:180–182**
 

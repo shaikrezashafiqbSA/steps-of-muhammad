@@ -1,15 +1,16 @@
 ::meta
-narrator: Attributed in popular circulation to Abū al-Dardāʾ (raḍiyallāhu ʿanhu) 〜 Compiled in a wirid collection by Habib ʿUmar bin Hafiz, caretaker of Pondok Pesantren Darul Mustofa, Tarim, Hadhramaut
-book: Not confirmed (see note above)
-hadith: 
-grade: 
-grade-comment: Da'if (weak) per non-primary sources 〜 verify before citing as an authenticated narration
+narrator: Attributed to Abū al-Dardāʾ (raḍiyallāhu ʿanhu)
+collection: al-Khulāṣah, compiled by Ḥabīb ʿUmar bin Ḥafīẓ
+book: Wird al-Laṭīf of Imam al-Ḥaddād · p. 162 (morning), pp. 294–296 (before Maghrib)
+hadith:
+grade: ijazah
+grade-comment: The wording is confirmed in al-Khulāṣah. The ḥadīth report behind it is weak.
 hikmah-source: derived
 hikmah-citation:
-left-orb: Duʿāʾ Abū al-Dardāʾ / Wird 〜 Habib ʿUmar bin Hafiz (per user, unverified)
-left-orb-compact: ﷴﷺ📜
-right-orb: Unconfirmed
-right-orb-compact: ۞۞۞
+left-orb: al-Khulāṣah · Ḥabīb ʿUmar
+left-orb-compact: 🕌
+right-orb: Qobiltu Ijazah
+right-orb-compact: ✦
 ::
 
 # Abu al-Dardāʾ's Fire Insurance - Trust in Allah's decree
@@ -26,10 +27,14 @@ This is a du'ā' of tawḥīd, submission to divine decree, and seeking refuge. 
 
 [[ اللَّهُمَّ | O Allah | Allāhumma ]] [[ إِنِّي | indeed I | innī ]] [[ أَعُوذُ | seek refuge | aʿūdhu ]] [[ بِكَ | in You | bika ]] [[ مِنْ | from | min ]] [[ شَرِّ | the evil | sharri ]] [[ نَفْسِي | of myself | nafsī ]] [[ وَمِنْ | and from | wa-min ]] [[ شَرِّ | the evil | sharri ]] [[ كُلِّ | of every | kulli ]] [[ دَابَّةٍ | creature | dābbatin ]] [[ أَنْتَ | You | anta ]] [[ آخِذٌ | hold | ākhidhun ]] [[ بِنَاصِيَتِهَا | its forelock | bi-nāṣiyatihā ]] [[ إِنَّ | indeed | inna ]] [[ رَبِّي | my Lord | Rabbī ]] [[ عَلَى | is upon | ʿalā ]] [[ صِرَاطٍ | a path | ṣirāṭin ]] [[ مُسْتَقِيمٍ | straight | mustaqīmin ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · al-Khulāṣah, p. 162 (Qobiltu Ijazah)</summary>
 
-**No isnād (chain of narrators)**
+**Wird ✦ al-Khulāṣah, Ḥabīb ʿUmar bin Ḥafīẓ**
+
+- **Recorded in:** *al-Khulāṣah* (English edition, Ashnataar Publications, 2nd publication 2015), within the *Wird al-Laṭīf* of Imam al-Ḥaddād: p. 162 (morning) and pp. 294–296 (before Maghrib). The wording is the same as here.
+- **The report behind it:** as-Suyūṭī (*Jamʿ al-Jawāmiʿ*) gives it from Abū al-Dardāʾ ؓ, through ad-Daylamī and Ibn ʿAsākir. Told that his house had burned, he said it had not, because of words he heard from the Prophet ﷺ: whoever says them at the start of the day is not struck by calamity until evening, and whoever says them at its end, until morning.
+- **Grade of that report:** weak. Its chain has al-Aghlab ibn Tamīm, whom as-Suyūṭī notes as *munkar al-ḥadīth*. That version reads "Lord of the **Noble** Throne" (al-karīm).
 
 **The Text of the Supplication (المَتْن)**
 
@@ -41,6 +46,6 @@ This is a du'ā' of tawḥīd, submission to divine decree, and seeking refuge. 
 
 [[ اللَّهُمَّ | O Allah | Allāhumma ]] [[ إِنِّي | indeed I | innī ]] [[ أَعُوذُ | seek refuge | aʿūdhu ]] [[ بِكَ | in You | bika ]] [[ مِنْ | from | min ]] [[ شَرِّ | the evil | sharri ]] [[ نَفْسِي | of myself | nafsī ]] [[ وَمِنْ | and from | wa-min ]] [[ شَرِّ | the evil | sharri ]] [[ كُلِّ | of every | kulli ]] [[ دَابَّةٍ | creature | dābbatin ]] [[ أَنْتَ | You | anta ]] [[ آخِذٌ | hold | ākhidhun ]] [[ بِنَاصِيَتِهَا | its forelock | bi-nāṣiyatihā ]] [[ إِنَّ | indeed | inna ]] [[ رَبِّي | my Lord | Rabbī ]] [[ عَلَى | is upon | ʿalā ]] [[ صِرَاطٍ | a path | ṣirāṭin ]] [[ مُسْتَقِيمٍ | straight | mustaqīmin ]]
 
-*🔗 Secondary source (not a primary hadith database) for reference: [currentislam.com/dua-abu-darda](https://currentislam.com/dua-abu-darda/)*
+*🔗 Verify: [al-Khulāṣah (PDF)](https://muwasala.org/wp-content/uploads/2013/03/Al-Khulasa_Habib-Umr_29-01-2015.pdf) · [the report, as-Suyūṭī](https://hadithunlocked.com/suyuti:621-23b)*
 
 </details>

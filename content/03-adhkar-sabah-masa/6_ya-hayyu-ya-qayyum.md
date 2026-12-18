@@ -25,8 +25,8 @@ Anas ibn Mālik (raḍiyallāhu ʿanhu) reported that the Prophet ﷺ said to F�
 
 [[ وَلَا | and do not | wa-lā ]] [[ تَكِلْنِي | entrust me | takilnī ]] [[ إِلَى | to | ilā ]] [[ نَفْسِي | myself | nafsī ]] [[ طَرْفَةَ | for a blink of | ṭarfata ]] [[ عَيْنٍ | an eye. | ʿaynin ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Sunan al-Kubrā 10330 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Sunan al-Kubrā 10330 · Al-Mustadrak 2000 · Ḥiṣn al-Muslim 88**
 

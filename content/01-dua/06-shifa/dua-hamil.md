@@ -1,10 +1,10 @@
 ::meta
-right-orb: Living Tradition · Ustaz taught
-right-orb-compact:۞۞۞
+right-orb: Qobiltu Ijazah
+right-orb-compact: ✦
 left-orb: Ustaz Imam Nawawi Makki · Masjid Kampung Siglap
 left-orb-compact: 🕌
+grade: ijazah
 ::
-
 
 # Dua for Pregnancy - The compiled set said after each prayer
 

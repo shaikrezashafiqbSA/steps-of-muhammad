@@ -24,8 +24,8 @@ right-orb-compact: ۞۞۞
 
 [[ x 34 ]][[اللَّهُ|Allah is|allāhu]] [[أَكْبَرُ|the Greatest|akbar]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Bukhārī 3705 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 3705**
 
@@ -42,3 +42,7 @@ One hundred in total. The Bukhārī wording lists **takbīr 34 first**, then tas
 *🔗 Verify on sunnah.com 〜 [Ṣaḥīḥ al-Bukhārī 3705](https://sunnah.com/bukhari:3705)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[فَهْوَ|for that is|fa huwa]] [[خَيْرٌ|better|khayrun]] [[لَكُمَا|for you both|lakumā]] [[مِنْ|than|min]] [[خَادِمٍ|a servant.|khādimin]]

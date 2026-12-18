@@ -305,8 +305,8 @@ Just ordinary deeds, good speech, and a heart that held no malice and no envy to
 [[ لَا | we cannot | lā ]]
 [[ نُطِيقُ | bear / attain | nuṭīqu ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Musnad Aḥmad 12697 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Musnad Aḥmad 12697**
 

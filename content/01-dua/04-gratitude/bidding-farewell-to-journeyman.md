@@ -20,8 +20,8 @@ Sālim narrated that when Ibn ʿUmar ؓ intended to bid farewell to a man settin
 
 [[ أَسْتَوْدِعُ | I entrust | astawdiʿu ]] [[ اللَّهَ | to Allah | llāha ]] [[ دِينَكَ | your religion | dīnaka ]] [[ وَأَمَانَتَكَ | and your trusts | wa-amānataka ]] [[ وَخَوَاتِيمَ | and the last/conclusions | wa-khawātīma ]] [[ عَمَلِكَ | of your deeds | ʿamalika ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Jāmiʿ at-Tirmidhī 3443 (Ḥasan)</summary>
 
 **Ḥadīth ✦ Jāmiʿ at-Tirmidhī 3443**
 

@@ -18,7 +18,6 @@ After Allah tested Sulaymān ؑ with a body (jasad) on his throne and he turned 
 
 > And Allah answered: the wind was subjected to him, the devils were made to serve him, and he was told, "This is Our gift, so give or withhold as you wish, never to be called to account."
 
-
 ## 📜✨ Du'a
 
 [[ رَبِّ | O my Lord, | rabbi ]] [[ اغْفِرْ | forgive | ighfir ]] [[ لِي | for me, | lī ]] 
@@ -27,9 +26,8 @@ After Allah tested Sulaymān ؑ with a body (jasad) on his throne and he turned 
 
 [[ إِنَّكَ | indeed You | innaka ]] [[ أَنْتَ | are | anta ]] [[ الْوَهَّابُ | the Ever-Bestower. | al-Wahhāb ]]
 
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Qur'an 38:35</summary>
 
 **Qurʾān ✦ Sūrat Ṣād 38:34–40** (the duʿāʾ is 38:35)
 

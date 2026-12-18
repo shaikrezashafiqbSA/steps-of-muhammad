@@ -35,12 +35,8 @@ He said: "Say in the morning and evening:
 
 [[ وَأَعُوذُ | and I seek refuge | wa-aʿūdhu ]] [[ بِكَ | in You | bika ]] [[ مِنْ | from | min ]] [[ غَلَبَةِ | being overpowered by | ghalabati ]] [[ الدَّيْنِ | debt | d-dayni ]] [[ وَقَهْرِ | and subjugation by | wa-qahri ]] [[ الرِّجَالِ | men. | r-rijāl ]]
 
-## {{ Hikmah | @hikmah }}
-
-[[فَفَعَلْتُ|So I did|fa-faʿaltu]] [[ذَلِكَ|that,|dhālika,]] [[فَأَذْهَبَ|and Allah removed|fa-adhhaba]] [[اللَّهُ|Allah|llāhu]] [[عَزَّ|Mighty|ʿazza]] [[وَجَلَّ|and Majestic|wa-jalla]] [[هَمِّي|my worry|hammī]] [[وَقَضَى|and settled|wa-qaḍā]] [[عَنِّي|for me|ʿannī]] [[دَيْنِي|my debt.|daynī.]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Sunan Abī Dāwūd 1555 (Ḍaʿīf)</summary>
 
 **Ḥadīth ✦ Sunan Abī Dāwūd 1555**
 
@@ -59,3 +55,7 @@ He said: "Say in the morning and evening:
 *🔗 Verify on sunnah.com 〜 [Sunan Abī Dāwūd 1555](https://sunnah.com/abudawud:1555)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[فَفَعَلْتُ|So I did|fa-faʿaltu]] [[ذَلِكَ|that,|dhālika,]] [[فَأَذْهَبَ|and Allah removed|fa-adhhaba]] [[اللَّهُ|Allah|llāhu]] [[عَزَّ|Mighty|ʿazza]] [[وَجَلَّ|and Majestic|wa-jalla]] [[هَمِّي|my worry|hammī]] [[وَقَضَى|and settled|wa-qaḍā]] [[عَنِّي|for me|ʿannī]] [[دَيْنِي|my debt.|daynī.]]

@@ -35,26 +35,8 @@ Muʿādh ibn Anas ؓ reported: The Messenger of Allah ﷺ said, "Whoever eats fo
 [[ وَلَا | and no | wa-lā ]]
 [[ قُوَّةٍ | power | quwwatin ]]
 
-## {{ Hikmah | @hikmah }}
-
-The condition:
-
-[[ مَنْ | Whoever | man ]]
-[[ أَكَلَ | eats | akala ]]
-[[ طَعَامًا | food | ṭaʿāman ]]
-[[ فَقَالَ | then says | fa-qāla ]]
-
-The result:
-
-[[ غُفِرَ | will be forgiven | ghufira ]]
-[[ لَهُ | for him | lahu ]]
-[[ مَا | what | mā ]]
-[[ تَقَدَّمَ | preceded | taqaddama ]]
-[[ مِنْ | of | min ]]
-[[ ذَنْبِهِ | his sin | dhanbihi ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Riyāḍ aṣ-Ṣāliḥīn 734 (Ḥasan)</summary>
 
 **Ḥadīth ✦ Riyāḍ aṣ-Ṣāliḥīn 734**
 
@@ -104,3 +86,9 @@ The result:
 *🔗 Verify on sunnah.com 〜 [Riyāḍ aṣ-Ṣāliḥīn 734](https://sunnah.com/riyadussalihin:734)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ مَنْ | Whoever | man ]] [[ أَكَلَ | eats | akala ]] [[ طَعَامًا | food | ṭaʿāman ]] [[ فَقَالَ | then says | fa-qāla ]]
+
+[[ غُفِرَ | will be forgiven | ghufira ]] [[ لَهُ | for him | lahu ]] [[ مَا | what | mā ]] [[ تَقَدَّمَ | preceded | taqaddama ]] [[ مِنْ | of | min ]] [[ ذَنْبِهِ | his sin | dhanbihi ]]

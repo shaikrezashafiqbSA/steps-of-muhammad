@@ -24,16 +24,8 @@ The Messenger of Allah ﷺ said that the supplication of Dhun-Nun (Prophet Yūnu
 
 [[ إِنِّي | indeed (I) | innī ]] [[ كُنتُ | I am | kuntu ]] [[ مِنَ | of | mina ]] [[ ٱلظَّٰلِمِينَ | the wrongdoers | aẓ-ẓālimīn ]] [[﴿٨٧﴾]]
 
-## {{ Hikmah | @hikmah }}
-
-No Muslim man supplicates with it for anything, ever, except Allah responds to him.
-
-[[ فَإِنَّهُ | so indeed | fa-innahu ]] [[ لَمْ | not | lam ]] [[ يَدْعُ | supplicates | yadʿu ]] [[ بِهَا | with it | bihā ]] [[ رَجُلٌ | a man | rajulun ]] [[ مُسْلِمٌ | Muslim | muslimun ]] [[ فِي | for | fī ]] [[ شَيْءٍ | anything | shayʾin ]] [[ قَطُّ | ever | qaṭṭu ]]
-
-[[ إِلَّا | except | illā ]] [[ اسْتَجَابَ | responds | istajāba ]] [[ اللَّهُ | Allah | Allāhu ]] [[ لَهُ | to him | lahu ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Jāmiʿ at-Tirmidhī 3505 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Jāmiʿ at-Tirmidhī 3505**
 
@@ -69,7 +61,13 @@ No Muslim man supplicates with it for anything, ever, except Allah responds to h
 
 *🔗 Verify on sunnah.com 〜 [Jāmiʿ at-Tirmidhī 3505](https://sunnah.com/tirmidhi:3505)*
 
-
-
 **Qur'an, Sūrat Al Anbiyaa 21:87**
 <iframe src="https://quranwbw.com/21#87" width="100%" height="500px" title="QuranWBW Embed" style="border:none;"></iframe>
+
+</details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ فَإِنَّهُ | so indeed | fa-innahu ]] [[ لَمْ | not | lam ]] [[ يَدْعُ | supplicates | yadʿu ]] [[ بِهَا | with it | bihā ]] [[ رَجُلٌ | a man | rajulun ]] [[ مُسْلِمٌ | Muslim | muslimun ]] [[ فِي | for | fī ]] [[ شَيْءٍ | anything | shayʾin ]] [[ قَطُّ | ever | qaṭṭu ]]
+
+[[ إِلَّا | except | illā ]] [[ اسْتَجَابَ | responds | istajāba ]] [[ اللَّهُ | Allah | Allāhu ]] [[ لَهُ | to him | lahu ]]

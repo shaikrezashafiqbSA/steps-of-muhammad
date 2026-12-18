@@ -44,8 +44,8 @@ Another highly attested authentic wording changes the core action from steadfast
 
 [[اللَّهُمَّ|O Allah,|allāhumma]] [[مُصَرِّفَ|Director of|muṣarrifa]] [[الْقُلُوبِ|the hearts,|l-qulūbi,]] [[صَرِّفْ|direct|ṣarrif]] [[قُلُوبَنَا|our hearts|qulūbanā]] [[عَلَىٰ|towards|ʿalā]] [[طَاعَتِكَ|Your obedience.|ṭāʿatika.]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Tirmidhi 2140 (Ḥasan)</summary>
 
 **Ḥadīth ✦ Tirmidhī 2140**
 

@@ -20,8 +20,8 @@ Al-Ḥārith ibn Muslim al-Tamīmī quoted his father Muslim ibn al-Ḥārith al
 
 [[اللَّهُمَّ|O Allah|allāhumma]] [[أَجِرْنِي|protect me|ajirnī]] [[مِنَ|from|mina]] [[النَّارِ|the Fire|n-nāri]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Sunan Abī Dāwūd 5079 (Ḍaʿīf)</summary>
 
 **Ḥadīth ✦ Sunan Abī Dāwūd 5079**
 

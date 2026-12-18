@@ -173,8 +173,8 @@ right-orb-compact: ۞۞۞
 [[ رَبِّ | Lord | rabbi ]]
 [[ الْعَالَمِينَ | of the worlds | l-ʿālamīna ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Dua Selamat (Compilation)</summary>
 
 **Part 3 · Qurʾān ✦ Sūrat Āl ʿImrān 3:8**
 

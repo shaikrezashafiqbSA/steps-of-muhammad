@@ -36,8 +36,8 @@ Ibn ʿAbbās (raḍiyallāhu ʿanhumā) reported: **When the Prophet ﷺ rose in
 
 > **Narrated addition** (via ʿAbd al-Karīm Abū Umayyah, in the same chain): *wa lā ḥawla wa lā quwwata illā billāh* 〜 and there is no might nor power except by Allah.
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Bukhārī 1120 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 1120**
 

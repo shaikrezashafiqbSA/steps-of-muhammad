@@ -15,7 +15,6 @@ right-orb-compact: ۞
 
 Narrated Maʿqil ibn Yasār: that the Prophet ﷺ said: "Whoever says three times when he gets up in the morning: *Aʿūdhu billāhi-s-Samīʿi-l-ʿAlīm min ash-shayṭāni-r-rajīm*, and then recites three āyāt from the end of Sūrat Al-Ḥashr: 
 
-
 <div class="video-card">
 <iframe src="https://www.youtube.com/embed/ckeUnDhp-40?si=InRO8u27yP_QfRjk&amp;start=72&end=135" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <button class="video-pin-toggle" title="Pin video so it stays visible while you scroll">📌 Follow along</button>
@@ -41,16 +40,8 @@ Meet the Divine Names and count them
 
 [[هُوَ|He is|huwa]] [[ٱللَّهُ|Allah,|llāhu]] [[ٱلْخَـٰلِقُ|the Creator,|l-khāliqu]] [[ٱلْبَارِئُ|the Producer,|l-bāri'u]] [[ٱلْمُصَوِّرُۖ|the Fashioner;|l-muṣawwir;]] [[لَهُ|to Him belong|lahu]] [[ٱلْأَسْمَآءُ|the Names|l-asmā'u]] [[ٱلْحُسْنَىٰۚ|the Most Beautiful.|l-ḥusnā.]] [[يُسَبِّحُ|Exalts|yusabbiḥu]] [[لَهُۥ|Him|lahū]] [[مَا|whatever is|mā]] [[فِى|in|fī]] [[ٱالسَّمَـٰوَٰتِ|the heavens|s-samāwāti]] [[وَٱلْأَرْضِۖ|and the earth,|wa-l-arḍ;]] [[وَهُوَ|and He is|wa-huwa]] [[ٱلْعَزِيزُ|the All-Mighty,|l-ʿazīzu]] [[ٱلْحَكِيمُ|the All-Wise.|l-ḥakīm.]] [[﴿٢٤﴾]]
 
-## {{ Hikmah | @hikmah }}
-
-" - Allah appoints 70,000 angels who send ṣalāt upon him until the evening. 
-
-If he dies on that day, he dies a martyr. 
-
-And whoever recites it in the evening holds the same status."
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Jāmiʿ at-Tirmidhī 2922 (Ḍaʿīf)</summary>
 
 **Ḥadīth ✦ Jāmiʿ at-Tirmidhī 2922**
 
@@ -77,3 +68,13 @@ And whoever recites it in the evening holds the same status."
 *🔗 Verify on sunnah.com 〜 [Tirmidhi 2922](https://sunnah.com/tirmidhi:2922)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[وَكَّلَ|appoints|wakkala]] [[ٱللَّهُ|Allah|llāhu]] [[بِهِ|for him|bihī]] [[سَبْعِينَ|...seventy|sabʿīna]] [[أَلْفَ|thousand|alfa]] [[مَلَكٍ|angels|malakin]]
+
+[[يُصَلُّونَ|who send blessings|yuṣallūna]] [[عَلَيْهِ|upon him|ʿalayhi]] [[حَتَّىٰ|until|ḥattā]] [[يُمْسِيَ|he reaches evening;|yumsiya;]]
+
+[[وَإِن|and if|wa-in]] [[مَاتَ|he dies|māta]] [[فِي|in|fī]] [[ذَٰلِكَ|that|dhālika]] [[ٱلْيَوْمِ|day,|l-yawmi]] [[مَاتَ|he dies|māta]] [[شَهِيدًا|a martyr;|shahīdan;]]
+
+[[وَمَنْ|and whoever|wa-man]] [[قَالَهَا|says it|qālahā]] [[حِينَ|when|ḥīna]] [[يُمْسِي|he reaches evening,|yumsī]] [[كَانَ|he is|kāna]] [[بِتِلْكَ|at that|bitilka]] [[ٱلْمَنْزِلَةِ|status.|l-manzilati.]]

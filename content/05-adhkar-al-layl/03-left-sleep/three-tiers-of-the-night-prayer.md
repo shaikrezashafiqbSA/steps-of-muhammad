@@ -29,8 +29,8 @@ Just stand with 10 ayat and you will be written as a {{ ghāfilīn| الْغَا
 
 [[ وَمَنْ | and whoever | wa-man ]] [[ قَامَ | prays at night | qāma ]] [[ بِأَلْفِ | with a 1000| bi-alfi ]] [[ آيَةٍ | verses | āyatin ]] [[ كُتِبَ | he will be recorded | kutiba ]] [[ مِنَ | among | mina ]] [[ الْمُقَنْطَرِينَ | those who receive huge rewards | l-muqanṭarīna ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Sunan Abī Dāwūd 1398 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Sunan Abī Dāwūd 1398**
 
@@ -53,3 +53,11 @@ Just stand with 10 ayat and you will be written as a {{ ghāfilīn| الْغَا
 *🔗 Verify on sunnah.com 〜 [Sunan Abī Dāwūd 1398](https://sunnah.com/abudawud:1398)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ مَنْ | whoever | man ]] [[ قَامَ | prays at night | qāma ]] [[ بِعَشْرِ | with ten | bi-ʿashri ]] [[ آيَاتٍ | verses | āyātin ]] [[ لَمْ | not | lam ]] [[ يُكْتَبْ | he will be recorded | yuktab ]] [[ مِنَ | among | mina ]] [[ الْغَافِلِينَ | the negligent | l-ghāfilīna ]]
+
+[[ وَمَنْ | and whoever | wa-man ]] [[ قَامَ | prays at night | qāma ]] [[ بِمِائَةِ | with a hundred | bi-miʾati ]] [[ آيَةٍ | verses | āyatin ]] [[ كُتِبَ | he will be recorded | kutiba ]] [[ مِنَ | among | mina ]] [[ الْقَانِتِينَ | the obedient | l-qānitīna ]]
+
+[[ وَمَنْ | and whoever | wa-man ]] [[ قَامَ | prays at night | qāma ]] [[ بِأَلْفِ | with a thousand | bi-alfi ]] [[ آيَةٍ | verses | āyatin ]] [[ كُتِبَ | he will be recorded | kutiba ]] [[ مِنَ | among | mina ]] [[ الْمُقَنْطَرِينَ | those who receive huge rewards | l-muqanṭarīna ]]

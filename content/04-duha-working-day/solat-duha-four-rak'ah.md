@@ -22,8 +22,8 @@ Just 4 rak'ah.
 
 [[يَا|O|yā]] [[ابْنَ|son of|bna]] [[آدَمَ|Adam,|ādama]] [[لَا|do not|lā]] [[تُعْجِزْنِي|fail Me|tuʿjiznī]] [[مِنْ|in|min]] [[أَرْبَعِ|four|arbaʿi]] [[رَكَعَاتٍ|rakʿah|rakaʿātin]] [[فِي|at|fī]] [[أَوَّلِ|the beginning of|awwali]] [[نَهَارِكَ|your day 〜|nahārika]] [[أَكْفِكَ|I will suffice you|akfika]] [[آخِرَهُ|for its end.|ākhirah]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Abū Dāwūd 1289 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Sunan Abī Dāwūd 1289**
 

@@ -50,8 +50,8 @@ At the close of the passage on the clear (muḥkam) and ambiguous (mutashābih) 
 [[ أَنتَ | You are | anta ]]
 [[ الْوَهَّابُ | the Bestower | al-Wahhāb ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Qur'an 3:8</summary>
 
 **Qurʾān ✦ Sūrat Āl ʿImrān 3:8**
 
