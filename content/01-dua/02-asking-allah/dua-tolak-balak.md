@@ -3,11 +3,11 @@ narrator:
 collection: At-Tadhkīr al-Muṣṭafā li Awlād al-Muṣṭafā wa Ghayrihim
 book: Page 158
 hadith:
-grade: unknown
+grade: ijazah
 grade-comment: Ba'Alawī amal, no grade stated by the source
 left-orb: At-Tadhkīr al-Muṣṭafā p. 158
 left-orb-compact: 🕌
-right-orb: Living Tradition
+right-orb: Qobiltu Ijazah
 right-orb-compact: ✦
 ::
 
@@ -26,12 +26,8 @@ A supplication from the Ba'Alawī tradition of Ḥaḍramawt, recited on **Tuesd
 
 [[ x 7 ]][[ يَا | O | yā ]] [[ اللَّهُ | Allah | Allāh ]]
 
-## {{ Hikmah | @hikmah }}
-
-Whoever recites it three times on Tuesday is protected: no calamity will descend on them until the following Tuesday.
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · At-Tadhkīr al-Muṣṭafā p. 158 (Qobiltu Ijazah)</summary>
 
 > 🔍 **Source pending verification:** This supplication is recorded in a Ba'Alawī text and is attributed to a narration in Musnad al-Firdaus. The wording of that narration and its chain have not been traced.
 
@@ -42,6 +38,10 @@ Whoever recites it three times on Tuesday is protected: no calamity will descend
 - **Grade:** None stated by the source.
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+Whoever recites it three times on Tuesday is protected: no calamity will descend on them until the following Tuesday.
 
 <!-- DRAFT NOTE: The Arabic comes from the Facebook post's URL slug and matches jaringansantri.com/doa-hari-selasa. Tashkeel and the case endings (kāfiya l-balāʾi, ikfinā l-balāʾa) are mine, so please check them. The posts spell the first word as "Allāhumma ya kāfī", but I read "kāfiya" as the construct form before al-balāʾ. -->
 <!-- DRAFT NOTE: The Hikmah sentence comes from jaringansantri's Indonesian text only. No Arabic wording of the reward was supplied, so there are no stacks under it. -->

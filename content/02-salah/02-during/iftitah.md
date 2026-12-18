@@ -38,12 +38,8 @@ Its second section comes from the narration of ʿAlī ibn Abī Ṭālib (raḍiy
 
 [[وَأَنَا|and I am|wa-anā]] [[مِنَ|among|mina]] [[الْمُسْلِمِينَ|those who submit.|l-muslimīn.]]
 
-## {{ Hikmah | @hikmah }}
-
-[[عَجِبْتُ|I was amazed|ʿajibtu]] [[لَهَا،|at it,|lahā,]] [[فُتِحَتْ|were opened|futiḥat]] [[لَهَا|for it|lahā]] [[أَبْوَابُ|the gates of|abwābu]] [[السَّمَاءِ|the heaven.|s-samā'i.]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ṣaḥīḥ Muslim 601 / 771 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ Muslim 601 · 771**
 
@@ -76,3 +72,7 @@ Its second section comes from the narration of ʿAlī ibn Abī Ṭālib (raḍiy
 *🔗 Verify on sunnah.com 〜 [Ṣaḥīḥ Muslim 601](https://sunnah.com/muslim:601) · [Ṣaḥīḥ Muslim 771](https://sunnah.com/muslim:771)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[عَجِبْتُ|I was amazed|ʿajibtu]] [[لَهَا،|at it,|lahā,]] [[فُتِحَتْ|were opened|futiḥat]] [[لَهَا|for it|lahā]] [[أَبْوَابُ|the gates of|abwābu]] [[السَّمَاءِ|the heaven.|s-samā'i.]]

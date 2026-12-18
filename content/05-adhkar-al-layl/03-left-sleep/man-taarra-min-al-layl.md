@@ -27,8 +27,8 @@ right-orb-compact: ۞۞۞
 ### Then the ask
 [[اللَّهُمَّ|O Allah,|allāhumma]] [[اغْفِرْ|forgive|ghfir]] [[لِي|me.|lī]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Bukhārī 1154 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 1154**
 
@@ -43,3 +43,9 @@ This is the middle-of-the-night formula. You did not plan to be awake. The hadit
 *🔗 Verify on sunnah.com 〜 [Ṣaḥīḥ al-Bukhārī 1154](https://sunnah.com/bukhari:1154)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[اللَّهُمَّ|O Allah,|allāhumma]] [[ اغْفِرْ | forgive | ghfir ]] [[ لِي | me, | lī ]] [[أَوْ|or|aw]] [[دَعَا|he supplicates,|daʿā]] [[اسْتُجِيبَ|he is answered.|stujība]]
+
+[[فَإِنْ|And if|fa in]] [[تَوَضَّأَ|he performs wuḍūʾ|tawaḍḍaʾa]] [[وَصَلَّى|and prays,|wa ṣallā]] [[قُبِلَتْ|is accepted|qubilat]] [[صَلَاتُهُ|his prayer.|ṣalātuh]]

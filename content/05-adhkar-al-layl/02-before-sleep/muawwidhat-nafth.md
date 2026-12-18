@@ -25,8 +25,8 @@ right-orb-compact: ۞۞۞
 ### 114 · an-Nās
 [[قُلْ|Say:|qul]] [[أَعُوذُ|I seek refuge|aʿūdhu]] [[بِرَبِّ|in the Lord of|bi rabbi]] [[النَّاسِ|mankind,|n-nās]] [[مَلِكِ|the King of|maliki]] [[النَّاسِ|mankind,|n-nās]] [[إِلَهِ|the God of|ilāhi]] [[النَّاسِ|mankind,|n-nās]] [[مِنْ|from|min]] [[شَرِّ|the evil of|sharri]] [[الْوَسْوَاسِ|the whisperer|l-waswāsi]] [[الْخَنَّاسِ|who withdraws,|l-khannās]] [[الَّذِي|who|alladhī]] [[يُوَسْوِسُ|whispers|yuwaswisu]] [[فِي|into|fī]] [[صُدُورِ|the breasts of|ṣudūri]] [[النَّاسِ|mankind,|n-nās]] [[مِنَ|from among|mina]] [[الْجِنَّةِ|the jinn|l-jinnati]] [[وَالنَّاسِ|and mankind.|wa-n-nās]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Bukhārī 5017 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 5017**
 

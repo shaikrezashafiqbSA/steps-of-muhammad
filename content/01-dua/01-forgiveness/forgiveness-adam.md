@@ -17,7 +17,6 @@ right-orb-compact: ۞۞۞
 
 After they ate from the forbidden tree and their shame became manifest to them, Ādam and Ḥawwāʾ ؑ turned to Allah in the first repentance of humanity: 
 
-
 ## 📜✨ Du'a
 
 [[ رَبَّنَا | Our Lord | rabbanā ]]
@@ -34,11 +33,8 @@ After they ate from the forbidden tree and their shame became manifest to them, 
 [[ مِنَ | among | mina ]]
 [[ الْخَاسِرِينَ | the losers | al-khāsirīn ]]
 
-
-
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Qur'an 7:23</summary>
 
 **Qurʾān ✦ Sūrat al-Aʿrāf 7:23**
 

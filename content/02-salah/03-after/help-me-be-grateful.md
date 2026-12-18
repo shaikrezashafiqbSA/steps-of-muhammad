@@ -26,8 +26,8 @@ The Messenger of Allah (ﷺ) took hold of my hand and said, "O Muʿādh! By Alla
 
 [[وَحُسْنِ|and the excellence of|wa-ḥusni]] [[عِبَادَتِكَ|Your worship.|ʿibādatika]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Riyad as-Salihin 1422 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Riyāḍ aṣ-Ṣāliḥīn 1422**
 

@@ -30,26 +30,8 @@ right-orb-compact: ۞۞
 [[ عَمَّنْ | from all who are | ʿamman ]]
 [[ سِوَاكَ | besides You. | siwāka ]]
 
-## {{ Hikmah | @hikmah }}
-
-**Condition:**
-
-[[ لَوْ | if | law ]]
-[[ كَانَ | there were | kāna ]]
-[[ عَلَيْكَ | upon you | ʿalayka ]]
-[[ مِثْلُ | the like of | mithlu ]]
-[[ جَبَلِ | the mountain of | jabali ]]
-[[ صِيرٍ | Ṣīr | Ṣīrin ]]
-[[ دَيْنًا | in debt, | daynan ]]
-
-**Result:**
-
-[[ أَدَّاهُ | He would settle it | addāhu ]]
-[[ اللَّهُ | Allah | llāhu ]]
-[[ عَنْكَ | on your behalf. | ʿanka ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Jāmiʿ at-Tirmidhī 3563 (Ḥasan)</summary>
 
 **Ḥadīth ✦ Jāmiʿ at-Tirmidhī 3563**
 
@@ -152,3 +134,9 @@ right-orb-compact: ۞۞
 *🔗 Verify on sunnah.com 〜 [Jāmiʿ at-Tirmidhī 3563](https://sunnah.com/tirmidhi:3563)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ لَوْ | if | law ]] [[ كَانَ | there were | kāna ]] [[ عَلَيْكَ | upon you | ʿalayka ]] [[ مِثْلُ | the like of | mithlu ]] [[ جَبَلِ | the mountain of | jabali ]] [[ صِيرٍ | Ṣīr | Ṣīrin ]] [[ دَيْنًا | in debt, | daynan ]]
+
+[[ أَدَّاهُ | He would settle it | addāhu ]] [[ اللَّهُ | Allah | llāhu ]] [[ عَنْكَ | on your behalf. | ʿanka ]]

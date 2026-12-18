@@ -29,8 +29,8 @@ Juwayriyah bint al-Ḥārith (raḍiyallāhu ʿanhā), the Mother of the Believe
 [[وَزِنَةَ|and to the weight of|wa zinata]] [[عَرْشِهِ|His Throne|ʿarshihī]]
 [[وَمِدَادَ|and to the ink of|wa midāda]] [[كَلِمَاتِهِ|His words|kalimātihī]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Riyāḍ al-Ṣāliḥīn (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Riyāḍ aṣ-Ṣāliḥīn 1433**
 
@@ -39,3 +39,9 @@ Juwayriyah bint al-Ḥārith (raḍiyallāhu ʿanhā), the Mother of the Believe
 *🔗 Verify on sunnah.com 〜 [Riyāḍ al-Ṣāliḥīn 1433](https://sunnah.com/riyadussalihin:1433)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[لَقَدْ|indeed|laqad]] [[قُلْتُ|I said|qultu]] [[بَعْدَكِ|after leaving you|baʿdaki]] [[أَرْبَعَ|four|arbaʿa]] [[كَلِمَاتٍ|phrases|kalimātin]] [[ثَلَاثَ|three|thalātha]] [[مَرَّاتٍ|times|marrātin]]
+
+[[لَوْ|if|law]] [[وُزِنَتْ|they were weighed|wuzinnat]] [[بِمَا|against what|bi mā]] [[قُلْتِ|you said|qulti]] [[مُنْذُ|since|mundhu]] [[الْيَوْمِ|this morning|l-yawmi]] [[لَوَزَنَتْهُنَّ|they would outweigh them|la wazanat-hunna]]

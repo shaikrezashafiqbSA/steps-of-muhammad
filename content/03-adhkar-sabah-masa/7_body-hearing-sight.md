@@ -51,8 +51,8 @@ And the Messenger of Allah (ﷺ) said: *"The supplications of the distressed one
 
 [[لَا|There is no|lā]] [[إِلَٰهَ|deity|ilāha]] [[إِلَّا|except|illā]] [[أَنْتَ|You.|anta.]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Abi Dawud 5090 (Ḥasan)</summary>
 
 **Ḥadīth ✦ Sunan Abī Dāwūd 5090**
 

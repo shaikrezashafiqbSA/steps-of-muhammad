@@ -51,8 +51,8 @@ Kurayb said he had forgotten seven other words. A man from the offspring of al-�
 
 [[ عَصَبِي | my nerves | ʿaṣabī ]] [[ وَلَحْمِي | and my flesh | wa-laḥmī ]] [[ وَدَمِي | and my blood | wa-damī ]] [[ وَشَعَرِي | and my hair | wa-shaʿarī ]] [[ وَبَشَرِي | and my body | wa-basharī ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ṣaḥīḥ al-Bukhārī 6316 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 6316**
 

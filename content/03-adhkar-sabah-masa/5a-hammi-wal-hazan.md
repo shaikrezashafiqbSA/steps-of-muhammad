@@ -28,8 +28,8 @@ The Prophet ﷺ said to Abū Ṭalḥah, "Choose one of your boy servants to ser
 
 [[ وَضَلَعِ | and being overpowered by | wa-ḍalaʿi ]] [[ الدَّيْنِ | debt, | d-dayni ]] [[ وَغَلَبَةِ | and being overcome by | wa-ghalabati ]] [[ الرِّجَالِ | men. | r-rijāli ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ṣaḥīḥ al-Bukhārī 2893 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 2893**
 

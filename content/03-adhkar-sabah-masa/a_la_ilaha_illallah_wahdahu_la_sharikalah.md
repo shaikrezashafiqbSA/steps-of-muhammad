@@ -27,16 +27,8 @@ Whoever recites this, Allah will write ten good deeds for him, forgive him ten m
 
 [[وَهُوَ|and He is|wa-huwa]] [[ عَلَىٰ | over | ʿalā ]] [[ كُلِّ | every | kulli ]] [[شَيْءٍ|thing|shay'in]] [[قَدِيرٌ|All-Powerful.|qadīr.]]
 
-## {{ Hikmah | @hikmah }}
-
-[[عَشْرَ|Ten|ʿashra]] [[مَرَّاتٍ|times:|marrātin:]] [[كُتِبَتْ|written|kutibat]] [[لَهُ|for him|lahū]] [[عَشْرُ|ten|ʿashru]] [[حَسَنَاتٍ|good deeds,|ḥasanāt,]] [[وَمُحِيَتْ|and erased|wa-muḥiyat]] [[عَنْهُ|from him|ʿanhu]] [[عَشْرُ|ten|ʿashru]] [[سَيِّئَاتٍ|misdeeds,|sayyi'āt,]]
-
-[[وَرُفِعَ|and raised|wa-rufiʿa]] [[عَشْرَ|ten|ʿashra]] [[دَرَجَاتٍ|degrees,|darajāt,]] [[وَكَانَتْ|and it will be|wa-kānat]] [[لَهُ|for him|lahū]] [[عِدْلَ|equivalent to|ʿidla]] [[عَتَقِ|freeing|ʿatiqi]] [[رَقَبَةٍ|a slave,|raqabah,]]
-
-[[وَكُنَّ|and they will be|wa-kunna]] [[لَهُ|for him|lahū]] [[حِرْزًا|a protection|ḥirzan]] [[مِنَ|from|mina]] [[الشَّيْطَانِ|Satan|sh-shayṭān]] [[حَتَّى|until|ḥattā]] [[يُمْسِيَ|evening.|yumsiya.]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ḥiṣn al-Muslim 92 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ḥiṣn al-Muslim 92**
 
@@ -51,3 +43,11 @@ Whoever recites this, Allah will write ten good deeds for him, forgive him ten m
 *🔗 Verify on sunnah.com 〜 [Hisn al-Muslim 92](https://sunnah.com/hisn:92)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[عَشْرَ|Ten|ʿashra]] [[مَرَّاتٍ|times:|marrātin:]] [[كُتِبَتْ|written|kutibat]] [[لَهُ|for him|lahū]] [[عَشْرُ|ten|ʿashru]] [[حَسَنَاتٍ|good deeds,|ḥasanāt,]] [[وَمُحِيَتْ|and erased|wa-muḥiyat]] [[عَنْهُ|from him|ʿanhu]] [[عَشْرُ|ten|ʿashru]] [[سَيِّئَاتٍ|misdeeds,|sayyi'āt,]]
+
+[[وَرُفِعَ|and raised|wa-rufiʿa]] [[عَشْرَ|ten|ʿashra]] [[دَرَجَاتٍ|degrees,|darajāt,]] [[وَكَانَتْ|and it will be|wa-kānat]] [[لَهُ|for him|lahū]] [[عِدْلَ|equivalent to|ʿidla]] [[عَتَقِ|freeing|ʿatiqi]] [[رَقَبَةٍ|a slave,|raqabah,]]
+
+[[وَكُنَّ|and they will be|wa-kunna]] [[لَهُ|for him|lahū]] [[حِرْزًا|a protection|ḥirzan]] [[مِنَ|from|mina]] [[الشَّيْطَانِ|Satan|sh-shayṭān]] [[حَتَّى|until|ḥattā]] [[يُمْسِيَ|evening.|yumsiya.]]

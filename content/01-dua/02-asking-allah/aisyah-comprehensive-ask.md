@@ -32,8 +32,8 @@ It was narrated from ʿĀʾishah (رضي الله عنها) that the Messenger o
 
 [[وَأَسْأَلُكَ|And I ask You|wa-asʾaluka]] [[أَنْ|that|an]] [[تَجْعَلَ|You make|tajʿala]] [[كُلَّ|every|kulla]] [[قَضَاءٍ|decree|qaḍāʾin]] [[قَضَيْتَهُ|You have decreed|qaḍaytahū]] [[لِي|for me|lī]] [[خَيْرًا|good|khayran]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ibn Majah 3846 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ibn Mājah 3846**
 

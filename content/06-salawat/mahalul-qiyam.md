@@ -17,8 +17,6 @@ Maḥallul Qiyām is the part of a mawlid recital that is recited standing. This
 
 <iframe width="100%" height="200" src="https://www.youtube.com/embed/8pdWoSkbqtI?si=vA0V-5nNJx6C7PYD&amp;start=189" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-
-
 ## 📜✨ Du'a
 
 ### Salawat
@@ -41,7 +39,6 @@ Maḥallul Qiyām is the part of a mawlid recital that is recited standing. This
 [[ يَا | O | yā ]] [[ حَبِيبْ | Beloved | ḥabīb ]] [[ سَلَامْ | peace | salām ]] [[ عَلَيْكَ | upon you | ʿalayka ]]
 
 [[ صَلَوَاتُ | blessings of | ṣalawātu ]] [[ اللَّهِ | Allah | llāhi ]] [[ عَلَيْكَ | upon you | ʿalayka ]]
-
 
 ### Part 1
 [[ أَشْرَقَ | shone | ashraqa ]] [[ الْكَوْنُ | the universe | l-kawnu ]] [[ ابْتِهَاجًا | with joy | ibtihājan ]]
@@ -322,8 +319,8 @@ Maḥallul Qiyām is the part of a mawlid recital that is recited standing. This
 
 [[ اللَّهُمَّ | O Allah | Allāhumma ]] [[ صَلِّ | send blessings | ṣalli ]] [[ وَسَلِّمْ | and peace | wa-sallim ]] [[ وَبَارِكْ | and bless | wa-bārik ]] [[ عَلَيْهِ | upon him | ʿalayhi ]] [[ وَعَلَىٰ | and upon | wa-ʿalā ]] [[ آلِهِ | his family | ālihi ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Maḥallul Qiyām · masjid recital (Living Tradition)</summary>
 
 > 🔍 **Source pending verification:** This recital has been preserved as it was recited; its underlying text has not yet been traced to a printed source.
 

@@ -1,4 +1,3 @@
-
 ::meta
 narrator: Not applicable (anonymous devotional qaṣīdah, no isnād)
 collection: Traditional Ḥijāzī / Ḥaḍramī nashīd repertoire

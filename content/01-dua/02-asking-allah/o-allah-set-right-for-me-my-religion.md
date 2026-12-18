@@ -31,11 +31,10 @@ Abū Hurayrah ؓ reported: The Messenger of Allah ﷺ used to say: *"O Allah, se
 
 [[ وَاجْعَلِ | and make | wajʿali ]] [[ الْمَوْتَ | death | al-mawta ]] [[ رَاحَةً | a relief | rāḥatan ]] [[ لِي | for me | lī ]] [[ مِنْ | from | min ]] [[ كُلِّ | every | kulli ]] [[ شَرٍّ | evil. | sharrin ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ṣaḥīḥ Muslim 2720 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ Muslim 2720**
-
 
 **The Chain of Narrators (الإِسْنَاد)**
 
@@ -56,6 +55,5 @@ Abū Hurayrah ؓ reported: The Messenger of Allah ﷺ used to say: *"O Allah, se
 [[ وَاجْعَلِ | and make | wajʿal ]] [[ الْمَوْتَ | death | al-mawta ]] [[ رَاحَةً | a relief | rāḥatan ]] [[ لِي | for me | lī ]] [[ مِنْ | from | min ]] [[ كُلِّ | every | kulli ]] [[ شَرٍّ | evil | sharrin ]] [[ ‟ | ‟ | 〜 ]]
 
 *🔗 Verify on sunnah.com 〜  [Sahih Muslim 2720](https://sunnah.com/muslim:2720)*
-
 
 </details>

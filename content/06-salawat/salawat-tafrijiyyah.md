@@ -1,6 +1,9 @@
 ::meta
 left-orb: Ṣalāt al-Tafrijiyyah · Imam al-Qurtubī (d. 671 AH) · Khāzinat al-Asrār
-right-orb: Maʾthūr · Widely Transmitted
+right-orb: Qobiltu Ijazah
+grade: ijazah
+left-orb-compact: 🕌
+right-orb-compact: ✦
 ::
 
 # Ṣalawāt Tafrījiyyah - Relief when a knot will not loosen
@@ -19,8 +22,8 @@ A ṣalawāt on the Prophet ﷺ transmitted by Imam al-Qurṭubī (d. 671 AH) an
 
 [[فِي|in|fī]] [[كُلِّ|every|kulli]] [[لَمْحَةٍ|glance|lamḥatin]] [[وَنَفَسٍ|and breath|wa nafasin]] [[بِعَدَدِ|in the number of|bi-ʿadadi]] [[كُلِّ|every|kulli]] [[مَعْلُومٍ|known thing|maʿlūmin]] [[لَكَ|to You|laka]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Khāzinat al-Asrār (Qobiltu Ijazah)</summary>
 
 **Background and who composed this salawat**
 

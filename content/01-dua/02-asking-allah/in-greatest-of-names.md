@@ -15,9 +15,6 @@ right-orb-compact: ۞۞۞
 
 He (ﷺ) said: “By the One in Whose Hand is my soul, he has asked Allah by His Greatest Name: 
 
-
-
-
 ## 📜✨ Du'a
 
 [[اللَّهُمَّ|O Allah,|allāhumma]] [[إِنِّي|indeed I|innī]] [[أَسْأَلُكَ|ask You|asʾaluka]] [[بِأَنِّي|by (the fact) that I|bi-annī]] [[أَشْهَدُ|testify|ashhadu]] [[أَنَّكَ|that You|annaka]] [[أَنْتَ|You|anta]] [[اللَّهُ|are Allah,|llāhu]]
@@ -28,12 +25,8 @@ He (ﷺ) said: “By the One in Whose Hand is my soul, he has asked Allah by His
 
 [[وَلَمْ|and not|wa-lam]] [[يَكُنْ|there is|yakun]] [[لَهُۥ|for Him|lahū]] [[كُفُوًا|any equal|kufuwan]] [[أَحَدٌ|anyone.|aḥadun]]
 
-## {{ Hikmah | @hikmah }}
-
-" - if He is *called upon* by it, He **responds**, and when He is *asked* by it, He **gives**.”
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Tirmidhi 3475 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Tirmidhī 3475**
 
@@ -58,3 +51,11 @@ He (ﷺ) said: “By the One in Whose Hand is my soul, he has asked Allah by His
 *🔗 Verify on sunnah.com 〜 [Tirmidhi 3475](https://sunnah.com/tirmidhi:3475)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[لَقَدْ|certainly|laqad]] [[سَأَلَ|he has asked|saʾala]] [[ٱللَّهَ|Allah|llāha]] [[بِاسْمِهِ|by His Name|bi-ismihi]] [[ٱلْأَعْظَمِ|the Greatest,|l-aʿẓami]]
+
+[[ٱلَّذِي|which|lladhī]] [[إِذَا|when|idhā]] [[دُعِيَ|He is called|duʿiya]] [[بِهِۦ|by it,|bihī]] [[أَجَابَ|He responds,|ajāba]]
+
+[[وَإِذَا|and when|wa-idhā]] [[سُئِلَ|He is asked|suʾila]] [[بِهِۦ|by it,|bihī]] [[أَعْطَىٰ|He gives.|aʿṭā]]

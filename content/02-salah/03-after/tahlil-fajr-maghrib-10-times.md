@@ -27,28 +27,8 @@ Abū Dharr narrated that the Messenger of Allah (ﷺ) said: **“Whoever says at
 
 [[وَهُوَ|and He|wa-huwa]] [[عَلَىٰ|over|ʿalā]] [[كُلِّ|every|kulli]] [[شَيْءٍ|thing|shayʾin]] [[قَدِيرٌ|is All-Powerful,|qadīrun]]
 
-## {{ Hikmah | @hikmah }}
-
-"then ten good deeds shall be written for him,
-
-ten evil deeds shall be wiped away from him,
-
-ten degrees shall be raised up for him,
-
-and he shall be in security all that day from every disliked thing,
-
-and he shall be in protection from Shaitan,
-
-and no sin will meet him or destroy him that day, except for associating partners with Allah.”
-
-[[عَشْرَ|ten|ʿashra]] [[مَرَّاتٍ|times,|marrātin,]] [[كُتِبَ|there shall be written|kutiba]] [[لَهُۥ|for him|lahū]] [[عَشْرُ|ten|ʿashru]] [[حَسَنَاتٍ|good deeds,|ḥasanātin,]] [[وَمُحِيَ|and there shall be wiped away|wa-muḥiya]] [[عَنْهُ|from him|ʿanhu]] [[عَشْرُ|ten|ʿashru]] [[سَيِّئَاتٍ|evil deeds,|sayyiʾātin,]]
-
-[[وَرُفِعَ|and there shall be raised|wa-rufiʿa]] [[لَهُۥ|for him|lahū]] [[عَشْرُ|ten|ʿashru]] [[دَرَجَاتٍ|degrees,|darajātin,]] [[وَكَانَ|and he shall be|wa-kāna]] [[يَوْمَهُۥ|all his day|yawmahū]] [[ذَٰلِكَ|that|dhālika]] [[فِي|in|fī]] [[حِرْزٍ|a security|ḥirzin]] [[مِنْ|from|min]] [[كُلِّ|every|kulli]] [[مَكْرُوهٍ|disliked thing,|makrūhin,]]
-
-[[وَحَرْسٍ|and a protection|wa-ḥarsin]] [[مِنَ|from|mina]] [[ٱلشَّيْطَانِ|Satan,|sh-shayṭāni]] [[وَلَمْ|and it is not|wa-lam]] [[يَنْبَغِ|possible|yanbaghi]] [[لِذَنْۢبٍ|for a sin|li-dhambin]] [[أَنْ|that|an]] [[يُدْرِكَهُۥ|it overtakes him|yudrikahū]] [[فِي|in|fī]] [[ذَٰلِكَ|that|dhālika]] [[ٱلْيَوْمِ|day,|l-yawmi]] [[إِلَّا|except|illā]] [[ٱلشِّرْكَ|associating partners|sh-shirka]] [[بِٱللَّهِ|with Allah.|billāhi]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Tirmidhi 3474 (Ḥasan)</summary>
 
 **Ḥadīth ✦ Jāmiʿ at-Tirmidhī 3474**
 
@@ -83,3 +63,11 @@ and no sin will meet him or destroy him that day, except for associating partner
 *🔗 Verify on sunnah.com 〜 [Tirmidhi 3474](https://sunnah.com/tirmidhi:3474)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[عَشْرَ|ten|ʿashra]] [[مَرَّاتٍ|times,|marrātin,]] [[كُتِبَ|there shall be written|kutiba]] [[لَهُۥ|for him|lahū]] [[عَشْرُ|ten|ʿashru]] [[حَسَنَاتٍ|good deeds,|ḥasanātin,]] [[وَمُحِيَ|and there shall be wiped away|wa-muḥiya]] [[عَنْهُ|from him|ʿanhu]] [[عَشْرُ|ten|ʿashru]] [[سَيِّئَاتٍ|evil deeds,|sayyiʾātin,]]
+
+[[وَرُفِعَ|and there shall be raised|wa-rufiʿa]] [[لَهُۥ|for him|lahū]] [[عَشْرُ|ten|ʿashru]] [[دَرَجَاتٍ|degrees,|darajātin,]] [[وَكَانَ|and he shall be|wa-kāna]] [[يَوْمَهُۥ|all his day|yawmahū]] [[ذَٰلِكَ|that|dhālika]] [[فِي|in|fī]] [[حِرْزٍ|a security|ḥirzin]] [[مِنْ|from|min]] [[كُلِّ|every|kulli]] [[مَكْرُوهٍ|disliked thing,|makrūhin,]]
+
+[[وَحَرْسٍ|and a protection|wa-ḥarsin]] [[مِنَ|from|mina]] [[ٱلشَّيْطَانِ|Satan,|sh-shayṭāni]] [[وَلَمْ|and it is not|wa-lam]] [[يَنْبَغِ|possible|yanbaghi]] [[لِذَنْۢبٍ|for a sin|li-dhambin]] [[أَنْ|that|an]] [[يُدْرِكَهُۥ|it overtakes him|yudrikahū]] [[فِي|in|fī]] [[ذَٰلِكَ|that|dhālika]] [[ٱلْيَوْمِ|day,|l-yawmi]] [[إِلَّا|except|illā]] [[ٱلشِّرْكَ|associating partners|sh-shirka]] [[بِٱللَّهِ|with Allah.|billāhi]]

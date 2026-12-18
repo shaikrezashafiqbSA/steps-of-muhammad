@@ -60,7 +60,7 @@
       --orb-font-size: 0.72rem;
       --orb-padding-y: 0.4rem;
       --orb-padding-x: 0.85rem;
-      --orb-radius: 999px;
+      --orb-radius: 14px;
     }
 
     html, body {
@@ -171,68 +171,63 @@
     }
 
     /* ════════════════════════════════════════════════
-       FLOATING CORNER ORBS (v4.4)
-       Sticky floating pills in top-left and top-right corners.
-       Initial view: full text (📖 Musnad Aḥmad 3712)
-       After scroll:  compact form (📖 only)
+       TOP BAR (v5)
+       Always there, never collapses: source bubble on the left,
+       the card's title in the centre, authenticity on the right.
+       Long bubbles wrap to two lines, then trim with an ellipsis.
        Author controls colors via ::meta color fields.
        ════════════════════════════════════════════════ */
 
+    html { scroll-padding-top: calc(4rem + env(safe-area-inset-top, 0px)); }
+
     .orb-corner-wrap {
       position: fixed;
-      top: 1rem;
-      left: 1rem;
-      right: 1rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      pointer-events: none;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
+      align-items: center;
+      gap: 0.6rem;
+      min-height: calc(3.1rem + env(safe-area-inset-top, 0px));
+      padding: calc(0.4rem + env(safe-area-inset-top, 0px)) 1rem 0.4rem;
+      background: rgba(255, 251, 241, 0.96);
+      border-bottom: 1px solid var(--divider-sand);
+      box-shadow: 0 2px 10px rgba(125, 82, 67, 0.08);
       z-index: 90;
     }
-
-    .orb-corner-wrap .orb {
-      pointer-events: auto;
+    .orb-title {
+      grid-column: 2;
+      text-align: center;
+      font-size: 0.86rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--structural);
+    }
+    .orb-title, .orb .orb-label {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+      overflow-wrap: anywhere;
     }
 
     .orb {
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
+      min-width: 0;
+      max-width: 100%;
       font-size: var(--orb-font-size);
       font-weight: 600;
+      line-height: 1.25;
       letter-spacing: 0.02em;
       padding: var(--orb-padding-y) var(--orb-padding-x);
       border-radius: var(--orb-radius);
-      box-shadow:
-        0 2px 8px rgba(125, 82, 67, 0.12),
-        0 1px 3px rgba(125, 82, 67, 0.08);
-      white-space: nowrap;
-      max-width: 100%;
-      transition:
-        max-width 0.35s cubic-bezier(0.4, 0, 0.2, 1),
-        padding 0.3s ease,
-        opacity 0.3s ease;
-      overflow: hidden;
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
     }
-
-    .orb .orb-label {
-      transition: opacity 0.25s ease, max-width 0.35s ease;
-      display: inline-block;
-      white-space: nowrap;
-    }
-
-    body.orbs-compact .orb .orb-label {
-      opacity: 0;
-      max-width: 0;
-      margin-left: 0;
-      overflow: hidden;
-    }
-
-    body.orbs-compact .orb {
-      padding: var(--orb-padding-y) calc(var(--orb-padding-y) + 0.1rem);
-    }
+    .orb .orb-icon { flex-shrink: 0; }
+    .orb-left { grid-column: 1; justify-self: start; }
+    .orb-right { grid-column: 3; justify-self: end; }
 
     .orb-left {
       background: rgba(255, 251, 241, 0.92);
@@ -250,6 +245,8 @@
     .orb-right-daif      { background: #B08A4B; }
     .orb-right-mawdu     { background: #A94442; }
     .orb-right-mutawatir { background: #2D5F2D; }
+    .orb-right-quran     { background: #1F6F78; }
+    .orb-right-ijazah    { background: #7A5C8E; }
     .orb-right-neutral   {
       background: rgba(255, 251, 241, 0.92);
       color: var(--text-espresso);
@@ -262,17 +259,10 @@
         --orb-padding-y: 0.32rem;
         --orb-padding-x: 0.65rem;
       }
-      .orb-corner-wrap {
-        top: 0.6rem;
-        left: 0.6rem;
-        right: 0.6rem;
-      }
-      .orb {
-        gap: 0.25rem;
-        box-shadow:
-          0 1px 4px rgba(125, 82, 67, 0.15),
-          0 1px 2px rgba(125, 82, 67, 0.1);
-      }
+      .orb-corner-wrap { gap: 0.4rem; padding-left: 0.5rem; padding-right: 0.5rem; }
+      .orb-title { font-size: 0.74rem; }
+      .orb { letter-spacing: 0; }
+      .orb .orb-icon:not(:last-child) { display: none; }   /* the words matter more than the icon here */
     }
 
     /* ════════════════════════════════════════════════
@@ -745,8 +735,9 @@
       justify-content: flex-start;   /* bottom-left: where an Arabic line ends */
       align-items: flex-start;
       gap: 0.3rem;
-      margin: -1.35rem 0.6rem 1.5rem;
+      margin: 0.4rem 0.6rem 1.5rem;
     }
+    .markdown-body .dalil-row.under-ayah { margin-top: -1.35rem; }
     .markdown-body .dalil-row[hidden] { display: none; }
     .markdown-body details.dalil-note {
       direction: ltr;
@@ -910,6 +901,8 @@
     .embed-badge.g-daif      { background: #B08A4B; }
     .embed-badge.g-mawdu     { background: #A94442; }
     .embed-badge.g-mutawatir { background: #2D5F2D; }
+    .embed-badge.g-quran     { background: #1F6F78; }
+    .embed-badge.g-ijazah    { background: #7A5C8E; }
     .embed-footer {
       margin-top: 1rem; padding-top: 0.7rem; border-top: 1px dashed var(--divider-sand);
       font-size: 0.74rem; color: var(--text-taupe);
@@ -1234,7 +1227,7 @@
   <!-- Transient confirmation after copying a share link (Web Share API unavailable) -->
   <div id="shareToast" class="share-toast" hidden></div>
 
-  <!-- ────────── Floating corner orbs (rendered by parser) ────────── -->
+  <!-- ────────── Top bar: source · title · authenticity (rendered by renderCard) ────────── -->
   <div class="orb-corner-wrap" id="orb-corner-wrap" style="display:none;"></div>
 
   <footer class="text-center text-[10px] font-semibold tracking-widest uppercase pt-2" style="color: var(--text-taupe); padding-bottom: 8rem;">
@@ -1508,7 +1501,7 @@
 
       if (!leftFull && !rightFull) return '';
 
-      // Compact forms 〜 explicit override wins, else auto-extract leading icon
+      // Leading icon forms 〜 explicit override wins, else auto-extract leading icon
       const leftCompact  = meta['left-orb-compact']  || extractLeadingIcon(leftFull)  || leftFull;
       const rightCompact = meta['right-orb-compact'] || extractLeadingIcon(rightFull) || rightFull;
 
@@ -1520,6 +1513,8 @@
       else if (rightLower.includes('ḍaʿīf') || rightLower.includes('daif')) rightColorClass = 'orb-right-daif';
       else if (rightLower.includes('mawḍūʿ') || rightLower.includes('mawdu')) rightColorClass = 'orb-right-mawdu';
       else if (rightLower.includes('mutawātir') || rightLower.includes('mutawatir')) rightColorClass = 'orb-right-mutawatir';
+      else if (/^qur/.test(rightLower)) rightColorClass = 'orb-right-quran';
+      else if (/ijazah/.test(rightLower)) rightColorClass = 'orb-right-ijazah';
 
       // Inline style overrides if author specified colors
       const leftStyle  = buildOrbStyle(meta['left-orb-color'],  meta['left-orb-text']);
@@ -1531,35 +1526,13 @@
 
       const leftHTML = leftFull
         ? `<span class="orb orb-left" ${leftStyle}><span class="orb-icon">${leftCompact}</span>${leftLabel ? `<span class="orb-label">${leftLabel}</span>` : ''}</span>`
-        : '<span></span>';
+        : '';
 
       const rightHTML = rightFull
         ? `<span class="orb orb-right ${rightColorClass}" ${rightStyle}><span class="orb-icon">${rightCompact}</span>${rightLabel ? `<span class="orb-label">${rightLabel}</span>` : ''}</span>`
         : '';
 
       return `${leftHTML}${rightHTML}`;
-    }
-
-    // ════════════════════════════════════════════
-    // Orb scroll watcher 〜 triggers compact mode
-    // when user scrolls past threshold
-    // ════════════════════════════════════════════
-    function initOrbScrollWatcher() {
-      const SCROLL_THRESHOLD = 100;
-
-      let ticking = false;
-      function onScroll() {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(() => {
-          const scrolled = window.scrollY > SCROLL_THRESHOLD;
-          document.body.classList.toggle('orbs-compact', scrolled);
-          ticking = false;
-        });
-      }
-
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
     }
 
     // ════════════════════════════════════════════
@@ -1650,8 +1623,9 @@
     // words; tags after the same line share one row. It opens to the full
     // width. Its narrations are the ones it documents, so the readings switch
     // hides it when another narration is chosen.
+    //   <details data-dalil> is the same footnote for a card without readings.
     function attachDalilNotes(rootEl) {
-      rootEl.querySelectorAll('details[data-reading]').forEach(det => {
+      rootEl.querySelectorAll('details[data-reading], details[data-dalil]').forEach(det => {
         det.classList.add('dalil-note');
         const prev = det.previousElementSibling;
         if (prev && prev.classList.contains('dalil-row')) { prev.appendChild(det); return; }
@@ -1660,6 +1634,8 @@
         if (det.dataset.rset) row.dataset.rset = det.dataset.rset;
         det.before(row);
         row.appendChild(det);
+        // tucked up against a du'a box; after anything else it keeps a normal gap
+        if (row.previousElementSibling && row.previousElementSibling.classList.contains('ayah')) row.classList.add('under-ayah');
       });
     }
 
@@ -2233,6 +2209,8 @@
       if (/daif|ḍaʿīf/.test(probe)) return 'g-daif';
       if (/mawdu|mawḍūʿ/.test(probe)) return 'g-mawdu';
       if (/mutawatir|mutawātir/.test(probe)) return 'g-mutawatir';
+      if (/^qur/.test(probe)) return 'g-quran';
+      if (/^ijazah/.test(probe)) return 'g-ijazah';
       return '';
     }
 
@@ -2249,7 +2227,8 @@
     function fillEmbed(card, md, path, label) {
       const { meta, stripped } = parseMetaBlock(md);
       const m = meta || {};
-      const badgeText = m.grade ? m.grade.toUpperCase()
+      const badgeText = /^ijazah$/i.test(m.grade || '') ? 'QOBILTU IJAZAH'
+        : m.grade ? m.grade.toUpperCase()
         : (m['right-orb-compact'] || (m['right-orb'] || '').replace(LEADING_ICON_RE, ''));
       const summary = card.querySelector('summary');
       summary.innerHTML = '';
@@ -2457,14 +2436,6 @@
       const metaCardHTML = renderMetaCard(meta);
 
       const orbTarget = document.getElementById('orb-corner-wrap');
-      if (orbTarget) {
-        orbTarget.innerHTML = metaCardHTML;
-        orbTarget.style.display = metaCardHTML ? 'flex' : 'none';
-        if (metaCardHTML && !window._orbWatcher) {
-          window._orbWatcher = true;
-          initOrbScrollWatcher();
-        }
-      }
 
       if (withLines) {
         // live preview: build off-screen, then patch only what changed (videos and open drawers survive)
@@ -2482,6 +2453,18 @@
 
       const h1 = target.querySelector('h1');
       if (h1) document.title = h1.textContent + ' · ' + APP_META.short;
+      if (orbTarget) {
+        orbTarget.innerHTML = metaCardHTML;
+        if (h1) {
+          // the bar takes the name only: "Name - what it gives" → "Name"
+          const t = document.createElement('span');
+          t.className = 'orb-title';
+          t.textContent = h1.textContent.split(/\s+[-–—〜]\s+/)[0].trim();
+          t.title = h1.textContent.trim();
+          orbTarget.appendChild(t);
+        }
+        orbTarget.style.display = orbTarget.children.length ? '' : 'none';
+      }
       window._cardMeta = meta || null;
       revealShareButton();
     }

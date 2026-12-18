@@ -208,7 +208,7 @@ narrator: [Companion name with honorific (raḍiyallāhu ʿanhu)]
 collection: [Canonical collection name with macrons]
 book: Book [N] · [Book title]
 hadith: [Hadith number]
-grade: [sahih | hasan | daif | mawdu | mutawatir | unknown]
+grade: [Quranic Scripture | sahih | hasan | daif | mawdu | mutawatir | ijazah | unknown]
 left-orb: [📖 Display text for left pill]
 right-orb: [🟢✦✦✦ Display text for right pill]
 right-orb-color: #28a745 (optional hex color override)
@@ -224,12 +224,12 @@ verify: https://sunnah.com/...
 | `collection` | Stored as `data-collection` attr 〜 also used as fallback if `left-orb` missing | Hidden by default |
 | `book` | Stored as `data-book` attr | Hidden 〜 future search |
 | `hadith` | Stored as `data-hadith` attr | Hidden 〜 future search |
-| `grade` | Stored as `data-grade` attr 〜 must be one of the 6 keywords above | Hidden 〜 future filter/search |
+| `grade` | Stored as `data-grade` attr 〜 must be one of the keywords above | Hidden 〜 future filter/search |
 | `left-orb` | **Renders as left pill at top of page** | ✅ Visible |
 | `right-orb` | **Renders as right pill at top of page** | ✅ Visible |
 | `verify` | Stored as `data-verify` attr | Hidden 〜 semantic data only |
 
-**Auto behavior:** on load the pill shows full text; after scroll it compacts, auto-extracting the leading emoji (e.g. 📖 and 🟢).
+**Top bar:** both pills stay in the bar at the top of the page, always with their full text, with the card's title between them (the part of the `# H1` before ` - `, ` — ` or ` 〜 `). Keep `left-orb` short: it wraps to two lines, then trims.
 
 **Right-orb color auto-detection** 〜 if `right-orb` contains one of these keywords, it auto-colors (no CSS edit needed):
 
@@ -240,6 +240,8 @@ verify: https://sunnah.com/...
 | `daif` or `ḍaʿīf` | 🟠 Amber |
 | `mawdu` or `mawḍūʿ` | 🔴 Crimson |
 | `mutawatir` or `mutawātir` | 🟢 Deep green |
+| starts with `Qur` | 🔷 Teal |
+| `ijazah` (written `Qobiltu Ijazah`: a scholar's work, not Qurʾān or ḥadīth) | 🟣 Plum |
 | (none match) | ⚪ Neutral cream |
 
 **Advanced overrides** 〜 custom colors, explicit compact form, and rank-pips, for when the defaults don't fit:
@@ -796,7 +798,7 @@ Use for: Practices from kitab kuning, Ḥaḍramī midwifery, Malay/Indonesian f
 
 Same structure as W2 (inline drawers) but with critical additions:
 
-- **Honest meta-card** 〜 `grade: unknown`, `collection: Kitab kuning compilation` or `Ḥaḍramī Yemeni tradition`
+- **Honest meta-card** 〜 `grade: ijazah` with `right-orb: Qobiltu Ijazah` when it comes from a named scholar or teacher, otherwise `grade: unknown`; `collection: Kitab kuning compilation` or `Ḥaḍramī Yemeni tradition`
 - **Preserved original-language instructions** (italic + em-dash translation): `**Instruction:** *Setiap lepas sholat sambil memegang pusar baca do'a ini.* 〜 After every prayer, while gently touching the navel, recite this duʿā.`
 - **Contestation flags where needed:**
   > ⚠️ **Note on authenticity:** The phrase "Yā Ḥannā waladat Maryam..." is a folk supplication popular in Yemeni traditions but is not from authentic ḥadīth. Direct address to deceased persons for assistance is contested by reputable scholars; the safer practice is to address all petitions to Allah alone, omitting this line.
@@ -1189,7 +1191,7 @@ Run through this list before committing any new `.md` file.
 
 **Meta-card**
 - [ ] `::meta` block at the very top, before `# Title`
-- [ ] `grade` field is one of the 6 valid keywords
+- [ ] `grade` field is one of the valid keywords
 - [ ] `left-orb` and `right-orb` set explicitly
 - [ ] `verify` URL resolves to the canonical source
 - [ ] Narrator name uses proper honorific (`raḍiyallāhu ʿanhu`/`ʿanhā`)

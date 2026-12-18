@@ -3,11 +3,11 @@ narrator: al-Ḥabīb Ḥasan ibn ʿAbdullāh al-Ḥaddād (compiler)
 collection: Istighfār Rajab (compiled wird)
 book: 9 parts · Istighfār, Qurʾānic supplications, ṣalawāt
 hadith:
-grade: unknown
+grade: ijazah
 grade-comment: A compiled wird. It contains Qurʾānic verses and wording that echoes ḥadīth; each sourced passage carries its own Dalīl.
 left-orb: Istighfār Rajab
 left-orb-compact: 🕌
-right-orb: Living Tradition
+right-orb: Qobiltu Ijazah
 right-orb-compact: ✦
 ::
 

@@ -22,14 +22,8 @@ Abū Hurayrah reported that a person came to Allah's Messenger ﷺ and said: "O 
 
 [[مِنْ|from|min]] [[شَرِّ|the evil of|sharri]] [[مَا|what|mā]] [[خَلَقَ|He created.|khalaq.]]
 
-## {{ Hikmah | @hikmah }}
-
-[[فَإِنَّهُ|For indeed|fa-innahū]] [[ لاَ | does not | lā ]] [[ يَضُرُّهُ | harm him | yaḍurruhū ]] [[شَىْءٌ|anything|shay'un]] [[حَتَّى|until|ḥattā]] [[يَرْتَحِلَ|he departs|yartaḥila]] [[مِنْهُ|from it.|minh.]]
-
-[[ أَمَا | Ah | amā ]] [[ لَوْ | if | law ]] [[ قُلْتَ | you had said | qulta ]] [[ حِينَ | when | ḥīna ]] [[ أَمْسَيْتَ | you reached evening, | amsayta ]] [[ لَمْ | it would not | lam ]] [[ تَضُرُّكَ | have harmed you. | taḍurruk ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ṣaḥīḥ Muslim 2708b (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ Muslim 2708b · 2709a**
 
@@ -54,3 +48,9 @@ Abū Hurayrah reported that a person came to Allah's Messenger ﷺ and said: "O 
 *🔗 Verify on sunnah.com 〜 [Sahih Muslim 2708b](https://sunnah.com/muslim:2708b)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[فَإِنَّهُ|For indeed|fa-innahū]] [[ لاَ | does not | lā ]] [[ يَضُرُّهُ | harm him | yaḍurruhū ]] [[شَىْءٌ|anything|shay'un]] [[حَتَّى|until|ḥattā]] [[يَرْتَحِلَ|he departs|yartaḥila]] [[مِنْهُ|from it.|minh.]]
+
+[[ أَمَا | Ah | amā ]] [[ لَوْ | if | law ]] [[ قُلْتَ | you had said | qulta ]] [[ حِينَ | when | ḥīna ]] [[ أَمْسَيْتَ | you reached evening, | amsayta ]] [[ لَمْ | it would not | lam ]] [[ تَضُرُّكَ | have harmed you. | taḍurruk ]]

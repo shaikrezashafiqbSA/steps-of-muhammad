@@ -41,7 +41,10 @@
 //     num    step badge on the row (Library sequences only)
 //     ref    citation (above)
 //     reps   recitation count, if the narration fixes one
-//     grade  sahih | hasan | daif 〜 row tint; omitted = ungraded wird
+//     grade  quran | sahih | hasan | daif | ijazah 〜 row tint.
+//            sahih/hasan/daif are ḥadīth. ijazah = Qobiltu Ijazah:
+//            a scholar's work (Ḥabīb ʿUmar, …), not Qurʾān or
+//            ḥadīth. Omitted = no source or scholar traced.
 //     time   (below)
 //
 //   Key order on every row: label, gloss, path, then the rest 〜
@@ -69,9 +72,9 @@ const VAULT_NAVIGATION_TREE = [
       //forgiveness family
       { type: "family", label: "Ya Allah, forgive me - tear out the inner darknesses before asking", icon: "🖤⛓️🤍" },
       { label: "100 Daily Forgiveness - When a cloud comes over my heart", gloss: "Allāhumma innī astaghfiruka ...", path: "web/render.html?file=content/01-dua/01-forgiveness/forgiveness-100-times.md", ref: "Riyāḍ aṣ-Ṣāliḥīn 1869", reps: "daily", grade: "sahih" },
-      { label: "Adam's Forgiveness - The First Repentance", gloss: "Rabbana Zalamna anfusana...", path: "web/render.html?file=content/01-dua/01-forgiveness/forgiveness-adam.md", ref: "Qurʾān 2:37", grade: "sahih", time: ["night-presleep", "night-last-third"] },
-      { label: "Sulaymān's Forgiveness - The Unmatched Kingdom", gloss: "Rabbighfirli ...", path: "web/render.html?file=content/01-dua/01-forgiveness/forgiveness-sulaiman.md", ref: "Jāmiʿ at-Tirmidhī 3505", grade: "sahih", time: ["night-last-third"] },
-      { label: "Forgiveness for Predecessors and a Heart Free of Rancor", gloss: ".. wa la taj'al fi qulubina Ghilla..", path: "web/render.html?file=content/01-dua/01-forgiveness/forgive-us-do-not-place-ghilla-in-hearts.md", ref: "Qurʾān 59:10", grade: "sahih", time: ["*salah"] },
+      { label: "Adam's Forgiveness - The First Repentance", gloss: "Rabbana Zalamna anfusana...", path: "web/render.html?file=content/01-dua/01-forgiveness/forgiveness-adam.md", ref: "Qurʾān 2:37", grade: "quran", time: ["night-presleep", "night-last-third"] },
+      { label: "Sulaymān's Forgiveness - The Unmatched Kingdom", gloss: "Rabbighfirli ...", path: "web/render.html?file=content/01-dua/01-forgiveness/forgiveness-sulaiman.md", ref: "Jāmiʿ at-Tirmidhī 3505", grade: "quran", time: ["night-last-third"] },
+      { label: "Forgiveness for Predecessors and a Heart Free of Rancor", gloss: ".. wa la taj'al fi qulubina Ghilla..", path: "web/render.html?file=content/01-dua/01-forgiveness/forgive-us-do-not-place-ghilla-in-hearts.md", ref: "Qurʾān 59:10", grade: "quran", time: ["*salah"] },
       { label: "Forgiveness for Parents and All Believers", gloss: "Rabbighfir li-walidayhi ..", path: "web/render.html?file=content/01-dua/01-forgiveness/forgiveness-parents-all-believers.md", ref: "Musnad al-Shāmiyīn lil-Ṭabarānī 2118", grade: "hasan", time: ["*salah"] },
 
       // General Dua family
@@ -79,34 +82,34 @@ const VAULT_NAVIGATION_TREE = [
       { label: "Allah's Greatest Name - When He is asked by it, He gives", gloss: "Bi-Annī Ashhadu Annaka Anta-llāh", path: "web/render.html?file=content/01-dua/02-asking-allah/in-greatest-of-names.md", ref: "Tirmidhī 3475", grade: "sahih", time: ["night-last-third", "*adhan"] },
       { label: "Allah's Greatest Name - When He is asked by it, He gives", gloss: "al-Mannan", path: "web/render.html?file=content/01-dua/02-asking-allah/in-greatest-of-names-al-hayyum.md", ref: "Tirmidhī 3544", grade: "sahih", time: ["night-last-third", "*adhan"] },
       { label: "Yunus' Dua in the Whale - When there is no way out", gloss: "Lā Ilāha Illā Anta Subḥānaka ...", path: "web/render.html?file=content/01-dua/02-asking-allah/yunus-in-whale.md", ref: "Qurʾān 21:87", grade: "sahih", time: ["*salah"] },
-      { label: "Good in This World and the Next - The dua he ﷺ said most often", gloss: "Rabbana atina fid dunya...", path: "web/render.html?file=content/01-dua/02-asking-allah/rabbana-atina-fid-dunya.md", ref: "Qurʾān 2:201", grade: "sahih", time: ["*salah"] },
+      { label: "Good in This World and the Next - The dua he ﷺ said most often", gloss: "Rabbana atina fid dunya...", path: "web/render.html?file=content/01-dua/02-asking-allah/rabbana-atina-fid-dunya.md", ref: "Qurʾān 2:201", grade: "quran", time: ["*salah"] },
       { label: "ʿĀʾishah's Comprehensive Ask - All good, known and unknown", gloss: "Asʾaluka min al-Khayri Kullih", path: "web/render.html?file=content/01-dua/02-asking-allah/aisyah-comprehensive-ask.md", ref: "Ibn Mājah 3846", grade: "sahih", time: ["night-last-third"] },
       { label: "Rectification of Religion, World and Hereafter - O Allah, set right for me my religion", gloss: "Allahuma aṣliḥ lī dīniya ...  ", path: "web/render.html?file=content/01-dua/02-asking-allah/o-allah-set-right-for-me-my-religion.md", ref: "Muslim 2720", grade: "sahih", time: ["day-fajr-post", "day-asr-post"] },
-      { label: "Duas of the Servants of the Most Gracious - ʿIbād ar-Raḥmān", gloss: "Rabbana habla min azwajina ...", path: "web/render.html?file=content/01-dua/02-asking-allah/dua-ibadurrahman.md", ref: "Qurʾān 25:63-77", grade: "sahih", time: ["night-last-third"] },
-      { label: "Dua Selamat - Safety in religion, death and the reckoning", gloss: "Allāhumma innā nasʾaluka salāmatan fi din...", path: "web/render.html?file=content/01-dua/02-asking-allah/dua-selamat.md", grade: "sahih" },
-      { label: "Dua Tolak Balak - Calamity Averted Before it Descends", gloss: "Allāhumma ya kafiya'a bala' ...", path: "web/render.html?file=content/01-dua/02-asking-allah/dua-tolak-balak.md" },
+      { label: "Duas of the Servants of the Most Gracious - ʿIbād ar-Raḥmān", gloss: "Rabbana habla min azwajina ...", path: "web/render.html?file=content/01-dua/02-asking-allah/dua-ibadurrahman.md", ref: "Qurʾān 25:63-77", grade: "quran", time: ["night-last-third"] },
+      { label: "Dua Selamat - Safety in religion, death and the reckoning", gloss: "Allāhumma innā nasʾaluka salāmatan fi din...", path: "web/render.html?file=content/01-dua/02-asking-allah/dua-selamat.md" },
+      { label: "Dua Tolak Balak - Calamity Averted Before it Descends", gloss: "Allāhumma ya kafiya'a bala' ...", path: "web/render.html?file=content/01-dua/02-asking-allah/dua-tolak-balak.md", grade: "ijazah" },
 
       // Steadfastness of heart and Din
       { type: "family", label: "Ya Allah, Make me follow you", icon: "🫀" },
       { label: "A Heart Held Firm on His Dīn - The dua he ﷺ said most often", gloss: "Yā Muqallibal-Qulūb...", path: "web/render.html?file=content/01-dua/03-steadfastness/ya-muqallibal-qulub.md", ref: "Tirmidhī 2140", grade: "hasan", time: ["*salah"] },
-      { label: "Do Not Let Our Hearts Deviate - The ayah he ﷺ would follow up with", gloss: "Rabbana la tuzigh qulubbana...", path: "web/render.html?file=content/01-dua/03-steadfastness/la-tuzigh-qulubana.md", ref: "Qurʾān 3:8", grade: "sahih", time: ["*salah"] },
-      { label: "Ibrahim's Submission - Make us muslim, show us our rites", gloss: "Rabbanā wajʿalnā muslimayni laka", path: "web/render.html?file=content/01-dua/03-steadfastness/make-us-muslim-show-us-nusuk.md", ref: "Qurʾān 26:84-85", grade: "sahih", time: ["night-last-third"] },
+      { label: "Do Not Let Our Hearts Deviate - The ayah he ﷺ would follow up with", gloss: "Rabbana la tuzigh qulubbana...", path: "web/render.html?file=content/01-dua/03-steadfastness/la-tuzigh-qulubana.md", ref: "Qurʾān 3:8", grade: "quran", time: ["*salah"] },
+      { label: "Ibrahim's Submission - Make us muslim, show us our rites", gloss: "Rabbanā wajʿalnā muslimayni laka", path: "web/render.html?file=content/01-dua/03-steadfastness/make-us-muslim-show-us-nusuk.md", ref: "Qurʾān 26:84-85", grade: "quran", time: ["night-last-third"] },
       
       // Gratitude
       { type: "family", label: "Gratitude & Praise", icon: "🌼" },
-      { label: "Sulaymān's Gratitude - Increase my capacity to be thankful", gloss: "Rabbi Awziʿnī an Ashkura Niʿmatak", path: "web/render.html?file=content/01-dua/04-gratitude/sulaiman-thankfulness.md", ref: "Qurʾān 27:19", grade: "sahih", time: ["day-duha", "day-dhuhr"] },
-      { label: "Praise That Matches His Blessings - Compiled in the Bā ʿAlawī majālis", gloss: "Duʿāʾ al-Ḥamd 〜 Ḥamdan Yuwāfī", path: "web/render.html?file=content/01-dua/04-gratitude/dua-hamdan-yuwafi.md", ref: "Compiled wird", time: ["day-fajr-post", "day-asr-post"] },
+      { label: "Sulaymān's Gratitude - Increase my capacity to be thankful", gloss: "Rabbi Awziʿnī an Ashkura Niʿmatak", path: "web/render.html?file=content/01-dua/04-gratitude/sulaiman-thankfulness.md", ref: "Qurʾān 27:19", grade: "quran", time: ["day-duha", "day-dhuhr"] },
+      { label: "Praise That Matches His Blessings - Compiled in the Bā ʿAlawī majālis", gloss: "Duʿāʾ al-Ḥamd 〜 Ḥamdan Yuwāfī", path: "web/render.html?file=content/01-dua/04-gratitude/dua-hamdan-yuwafi.md", ref: "Compiled wird", grade: "ijazah", time: ["day-fajr-post", "day-asr-post"] },
       { label: "Praise After Eating - Past sins forgiven", gloss: "Al-ḥamdu lillāhi-lladhī aṭʿamanī hādhā ...", path: "web/render.html?file=content/01-dua/04-gratitude/eating-alhamdulillah-forgiveness.md", ref: "Riyāḍ aṣ-Ṣāliḥīn 734", grade: "hasan" },
      
       // Quran in heart
       { type: "family", label: "Qurʾān in Heart" },
       { label: "The Qurʾān, Spring of My Heart - Light of my chest, relief from grief", gloss: "Ijʿali-l-Qurʾāna Rabīʿa Qalbī", path: "web/render.html?file=content/01-dua/05-quran-in-heart/quran_spring_heart.md", ref: "Musnad Aḥmad 3712", grade: "sahih", time: ["day-duha"] },
-      { label: "The Memoriser's Dua - Clarity, retention, character", gloss: "Duʿāʾ Ḥifẓ al-Mursalīn", path: "web/render.html?file=content/01-dua/05-quran-in-heart/memoriser.md", ref: "Compiled wird", time: ["day-duha"] },
+      { label: "Ijazah - Understanding of the Prophets", gloss: "Fahman nabiyyin wa Ḥifẓ al-Mursalīn", path: "web/render.html?file=content/01-dua/05-quran-in-heart/memoriser.md", ref: "Compiled wird", grade: "ijazah", time: ["day-duha"] },
       
       // Shifa
       { type: "family", label: "Shifā / Healing" },
-      { label: "Healing for the Sick - Seven times at their side, and Allah heals them", gloss: "Asʾalu-llāha-l-ʿAẓīm 〜 ×7", path: "web/render.html?file=content/01-dua/06-shifa/yashfiyaka.md", ref: "Riyāḍ 906 · Tirmidhī 2083", reps: "×7", grade: "hasan" },
-      { label: "Dua for Pregnancy - The compiled set said after each prayer", gloss: "Duʿāʾ al-Ḥāmil", path: "web/render.html?file=content/01-dua/06-shifa/dua-hamil.md", ref: "Compiled wird", time: ["*salah"] },
+      { label: "Healing for the Sick - Seven times at their side, and Allah heals them", gloss: "Asʾalu-llāha-l-ʿAẓīm 〜 ×7", path: "web/render.html?file=content/01-dua/06-shifa/yashfiyaka.md", ref: "Riyāḍ 906 · Tirmidhī 2083", reps: "×7", grade: "sahih" },
+      { label: "Dua for Pregnancy - The compiled set said after each prayer", gloss: "Duʿāʾ al-Ḥāmil", path: "web/render.html?file=content/01-dua/06-shifa/dua-hamil.md", ref: "Compiled wird", grade: "ijazah", time: ["*salah"] },
       { label: "Seeking Refuge for Children - The Prophet's ﷺ dua for Ḥasan and Ḥusayn", gloss: "Aʿūdhu bi-Kalimāti-llāhi-t-Tāmmāt", path: "web/render.html?file=content/01-dua/06-shifa/evil-eye.md", ref: "Sunan Ibn Mājah 3525", grade: "sahih" },
     ]
   },
@@ -152,7 +155,7 @@ const VAULT_NAVIGATION_TREE = [
       { label: "Body, Hearing, Sight - Refuge from disbelief and destitution", gloss: "Allāhumma ʿĀfinī fī Badanī", path: "web/render.html?file=content/03-adhkar-sabah-masa/7_body-hearing-sight.md", num: "11", ref: "Abū Dāwūd 5090", reps: "×3", grade: "hasan", time: ["day-fajr-post", "day-asr-post"] },
       { label: "Contentment with Allah, Islam and the Prophet ﷺ - Jannah made binding", gloss: "Raḍītu billāhi Rabbā", path: "web/render.html?file=content/03-adhkar-sabah-masa/8_raditdubillahirabban.md", num: "12", ref: "Tirmidhī 3389", reps: "×3", grade: "hasan", time: ["day-fajr-post", "day-asr-post"] },
       { label: "Daily Protection and Tawḥīd - The tahlīl said ten times", gloss: "Lā Ilāha Illallāh Waḥdahū 〜 ×10", path: "web/render.html?file=content/03-adhkar-sabah-masa/a_la_ilaha_illallah_wahdahu_la_sharikalah.md", num: "13", ref: "Ḥiṣn 92 · Bukhārī 6403", reps: "×10", grade: "sahih", time: ["day-fajr-post", "day-asr-post"] },
-      { label: "Abu al-Dardāʾ's Fire Insurance - Trust in Allah's decree", gloss: "Dua Abu Darda", path: "web/render.html?file=content/03-adhkar-sabah-masa/dua-abu-darda-fire-insurance.md", num: "14", ref: "Habeeb Umar bin Hafidz", grade: "sahih", time: ["day-fajr-post"] },
+      { label: "Abu al-Dardāʾ's Fire Insurance - Trust in Allah's decree", gloss: "Dua Abu Darda", path: "web/render.html?file=content/03-adhkar-sabah-masa/dua-abu-darda-fire-insurance.md", num: "14", ref: "Habeeb Umar bin Hafidz", grade: "ijazah", time: ["day-fajr-post"] },
       { label: "Four Phrases Heavier Than a Morning's Dhikr - Subḥāna Allāhi wa biḥamdihī", gloss: "Subḥāna Allāhi wa Biḥamdihī", path: "web/render.html?file=content/03-adhkar-sabah-masa/0_subhana_allahi_wa_bihamdihi.md", num: "1", ref: "Riyāḍ 1433 · Muslim 2726", reps: "×3", grade: "sahih", time: ["day-fajr-post", "day-asr-post"] },
     ]
   },
@@ -166,8 +169,8 @@ const VAULT_NAVIGATION_TREE = [
       { label: "Travel and Return - When about to travel or transit", gloss: "Duʿāʾ as-Safar", path: "web/render.html?file=content/04-duha-working-day/dua-safar.md", ref: "Tirmidhī 3447", grade: "sahih", time: ["day-duha"] },
       { label: "Making the Difficult Easy - When facing a difficult affair", gloss: "Allāhumma Lā Sahla Illā Mā Jaʿaltahu Sahlā", path: "web/render.html?file=content/04-duha-working-day/allahumma-la-sahla.md", ref: "Ḥiṣn 139 · Ibn Ḥibbān 974", grade: "sahih", time: ["day-duha", "day-dhuhr"] },
       { label: "Sufficiency and Freedom from Debt - When burdened by debts", gloss: "Allāhumma-kfinī bi-Ḥalālika ʿan Ḥarāmik", path: "web/render.html?file=content/04-duha-working-day/remove-debt-mountain.md", ref: "Tirmidhī 3563", grade: "hasan", time: ["day-duha", "day-dhuhr"] },
-      { label: "Mūsā's Utter Dependence - When exhausted, vulnerable and absolutely reliant", gloss: "Rabbi inni lima anzalta ...", path: "web/render.html?file=content/04-duha-working-day/musa-rabbi-inni-lima-anzalta.md", ref: "Qurʾān 28:24", grade: "sahih", time: ["day-duha", "day-dhuhr"] },
-      { label: "Mūsā's Expansion - When about to face Firʿawn: expand my chest", gloss: "Rabbi shrahli sadri ...", path: "web/render.html?file=content/04-duha-working-day/musa-rabbishrahlisadri.md", ref: "Qurʾān 20:25-28", grade: "sahih" },
+      { label: "Mūsā's Utter Dependence - When exhausted, vulnerable and absolutely reliant", gloss: "Rabbi inni lima anzalta ...", path: "web/render.html?file=content/04-duha-working-day/musa-rabbi-inni-lima-anzalta.md", ref: "Qurʾān 28:24", grade: "quran", time: ["day-duha", "day-dhuhr"] },
+      { label: "Mūsā's Expansion - When about to face Firʿawn: expand my chest", gloss: "Rabbi shrahli sadri ...", path: "web/render.html?file=content/04-duha-working-day/musa-rabbishrahlisadri.md", ref: "Qurʾān 20:25-28", grade: "quran" },
       ]
   },
     {
@@ -204,7 +207,8 @@ const VAULT_NAVIGATION_TREE = [
     desc: "Send ṣalawāt upon the Prophet ﷺ",
     items: [
       { label: "Maḥallul Qiyām - The standing recital", gloss: "Ṣalawāt al-Maḥallul Qiyām", path: "web/render.html?file=content/06-salawat/mahalul-qiyam.md", ref: "Compiled wird" },
-      { label: "Ṣalawāt Tafrījiyyah - Relief when a knot will not loosen", gloss: "Ṣalawāt Tafrījiyyah", path: "web/render.html?file=content/06-salawat/salawat-tafrijiyyah.md", ref: "Compiled wird" },
+      { label: "Ṣalawāt Tafrījiyyah - Relief when a knot will not loosen", gloss: "Ṣalawāt Tafrījiyyah", path: "web/render.html?file=content/06-salawat/salawat-tafrijiyyah.md", ref: "Compiled wird", grade: "ijazah" },
+      { label: "Ṣalawāt Upon the Soul, Body and Grave - From Dalāʾil al-Khayrāt", gloss: "Ṣalli ʿalā Rūḥi Sayyidinā Muḥammad", path: "web/render.html?file=content/06-salawat/salat-alruhwaaljasad.md", ref: "Dalāʾil al-Khayrāt · Ḥizb 3", grade: "ijazah" },
       { label: "JazaAllahu anna Muhammadan", path: "web/render.html?file=content/06-salawat/jazaallahu-anna-muhammad.md", ref: "Al-Muʿjam al-Kabīr 11509", grade: "daif" },
     ]
   },
@@ -231,7 +235,7 @@ const VAULT_NAVIGATION_TREE = [
       // { label: "What the two of them said standing on ʿArafah", gloss: "ʿArafah 〜 ʿAlī and Ibn ʿUmar", path: "Dua Haj/dua-sahabah-made-on-arafah.html", ref: "Athar" },
       // { label: "The collected amal of the ten best days", gloss: "Dhū al-Ḥijjah 〜 First Ten Days", path: "Dua Haj/Amalan Haj.html", ref: "Compiled wird" },
       // { label: "The Rajab istighfār set", gloss: "Istighfār Rajab", path: "Wird/istighfar-rajab.html", ref: "Compiled wird" }
-      { label: "Istighfār Rajab", gloss: "Istighfār Rajab", path: "web/render.html?file=content/08-holy-months/istighfar-rajab.md", ref: "Compiled wird" },
+      { label: "Istighfār Rajab", gloss: "Istighfār Rajab", path: "web/render.html?file=content/08-holy-months/istighfar-rajab.md", ref: "Compiled wird", grade: "ijazah" },
       { label: "Dua Rajab", gloss: "Dua Rajab", path: "web/render.html?file=content/08-holy-months/dua-rajab.md", ref: "Compiled wird" },
     ]
   },
@@ -284,8 +288,8 @@ const VAULT_NAVIGATION_TREE = [
 
 const PRESET_COLLECTIONS = [
   {
-    id: "sabah-sandwich",
-    name: "Adhkār aṣ-Ṣabāḥ wal-Masāʾ 〜 the Duʿā Sandwich",
+    id: "sabah-set",
+    name: "Adhkār aṣ-Ṣabāḥ",
     // Short caption shown in the panel itself (no more hover tooltip).
     summary: "Praise → Ṣalawāt → Istighfār → Asks → Istighfār → Salawat",
     // "Read more" link 〜 atomic content path, same convention as item.path.
@@ -314,11 +318,9 @@ const PRESET_COLLECTIONS = [
       { label: "Duas of the Servants of the Most Gracious - ʿIbād ar-Raḥmān", path: "content/01-dua/02-asking-allah/dua-ibadurrahman.md" },
       { label: "Sulaymān's Gratitude - Increase my capacity to be thankful", path: "content/01-dua/04-gratitude/sulaiman-thankfulness.md" },
       { label: "Ibrahim's Submission - Make us muslim, show us our rites", path: "content/01-dua/03-steadfastness/make-us-muslim-show-us-nusuk.md" },
-      { label: "Rectification of Religion, World and Hereafter - O Allah, set right for me my religion", path: "content/01-dua/02-asking-allah/o-allah-set-right-for-me-my-religion.md" },
       { label: "Do Not Let Our Hearts Deviate - The ayah he ﷺ would follow up with", path: "content/01-dua/03-steadfastness/la-tuzigh-qulubana.md" },
       { label: "Good in This World and the Next - The dua he ﷺ said most often", path: "content/01-dua/02-asking-allah/rabbana-atina-fid-dunya.md" },
       { label: "Duʿāʾ of Fāṭimah - Entrust every affair to the Ever-Living", path: "content/03-adhkar-sabah-masa/6_ya-hayyu-ya-qayyum.md" },
-      { label: "Refuge from Anxiety, Grief and Debt - And the domination of men", path: "content/03-adhkar-sabah-masa/5-hammi-wal-hazan.md" },
       { label: "Untangle from Debts and remove anxiety", path: "content/03-adhkar-sabah-masa/5b-hammi-wal-hazan.md" },
       { label: "Body, Hearing, Sight - Refuge from disbelief and destitution", path: "content/03-adhkar-sabah-masa/7_body-hearing-sight.md" },
       { label: "Contentment with Allah, Islam and the Prophet ﷺ - Jannah made binding", path: "content/03-adhkar-sabah-masa/8_raditdubillahirabban.md" },
@@ -326,6 +328,49 @@ const PRESET_COLLECTIONS = [
       { type: "family", label: "Closing Tahlīl", icon: "🌙" },
       { label: "Abu al-Dardāʾ's Fire Insurance - Trust in Allah's decree", path: "content/03-adhkar-sabah-masa/dua-abu-darda-fire-insurance.md" },
       { label: "Four Phrases Heavier Than a Morning's Dhikr - Subḥāna Allāhi wa biḥamdihī", path: "content/03-adhkar-sabah-masa/0_subhana_allahi_wa_bihamdihi.md" },
+    ]
+  },
+  {
+    id: "masa-set",
+    name: "Adhkar al-Masā",
+    // Short caption shown in the panel itself (no more hover tooltip).
+    summary: "Praise → Ṣalawāt → Istighfār → Asks → Istighfār → Salawat",
+    // "Read more" link 〜 atomic content path, same convention as item.path.
+    // Point this at any card/overview file; currently the etiquette-of-duʿā draft.
+    moreHref: "content/adab-dua.md",
+    items: [
+      { type: "family", label: "Praise & Tahlīl", icon: "🌸" },
+      { label: "Refuge in His Perfect Words - From the evil of what He made", path: "content/03-adhkar-sabah-masa/1_audhubikatillah.md" },
+      { label: "Comprehensive Protection Against All Harm - Say it three times and nothing will harm you", path: "content/03-adhkar-sabah-masa/2_bismillahiladhi_layadurru.md" },
+      { label: "Ḥasbiyallāh Seven Times - Allah suffices you in every concern of this world and the next", path: "content/03-adhkar-sabah-masa/3_hasbiyallahu_7.md" },
+      { label: "The Close of al-Ḥashr - Seventy thousand angels sent to pray for you", path: "content/03-adhkar-sabah-masa/c_law_anzalna.md" },
+      { label: "Allah's Greatest Name - When He is asked by it, He gives", path: "content/01-dua/02-asking-allah/in-greatest-of-names.md" },
+      
+
+      { type: "family", label: "Ṣalawāt", icon: "🕊️" },
+      { label: "Ten Ṣalawāt Upon the Prophet ﷺ - His intercession is yours", path: "content/03-adhkar-sabah-masa/b_salawat_10.md" },
+
+      { type: "family", label: "Istighfār", icon: "🤲" },
+      { label: "Forgiveness for Parents and All Believers", path: "content/01-dua/01-forgiveness/forgiveness-parents-all-believers.md" },
+      { label: "The Chief of Seeking Forgiveness - Say it with certainty and you are of Jannah", path: "content/03-adhkar-sabah-masa/4_sayyidul-istighfar.md" },
+
+      { type: "family", label: "The Asks", icon: "✦" },
+      { label: "The Words He ﷺ Never Abandoned - Complete well-being, morning and evening", path: "content/03-adhkar-sabah-masa/never-abandoned.md" },
+      { label: "Salaam of Fajr - Useful knowledge, good provision, accepted deeds", path: "content/02-salah/02-during/ilmannafia_rizqantayyiba_amalanmutaqqaballan.md" },
+      { label: "Sufficiency and Freedom from Debt - When burdened by debts", path: "content/04-duha-working-day/remove-debt-mountain.md" },
+      { label: "Duas of the Servants of the Most Gracious - ʿIbād ar-Raḥmān", path: "content/01-dua/02-asking-allah/dua-ibadurrahman.md" },
+      { label: "Sulaymān's Gratitude - Increase my capacity to be thankful", path: "content/01-dua/04-gratitude/sulaiman-thankfulness.md" },
+      { label: "Ibrahim's Submission - Make us muslim, show us our rites", path: "content/01-dua/03-steadfastness/make-us-muslim-show-us-nusuk.md" },
+      { label: "Do Not Let Our Hearts Deviate - The ayah he ﷺ would follow up with", path: "content/01-dua/03-steadfastness/la-tuzigh-qulubana.md" },
+      { label: "Good in This World and the Next - The dua he ﷺ said most often", path: "content/01-dua/02-asking-allah/rabbana-atina-fid-dunya.md" },
+      { label: "Duʿāʾ of Fāṭimah - Entrust every affair to the Ever-Living", path: "content/03-adhkar-sabah-masa/6_ya-hayyu-ya-qayyum.md" },
+      { label: "Untangle from Debts and remove anxiety", path: "content/03-adhkar-sabah-masa/5b-hammi-wal-hazan.md" },
+      { label: "Body, Hearing, Sight - Refuge from disbelief and destitution", path: "content/03-adhkar-sabah-masa/7_body-hearing-sight.md" },
+      { label: "Contentment with Allah, Islam and the Prophet ﷺ - Jannah made binding", path: "content/03-adhkar-sabah-masa/8_raditdubillahirabban.md" },
+
+      { type: "family", label: "Closing Tahlīl", icon: "🌙" },
+      { label: "Ijazah - Understanding of the Prophets", path: "content/01-dua/05-quran-in-heart/memoriser.md"},
+      { label: "Abu al-Dardāʾ's Fire Insurance - Trust in Allah's decree", path: "content/03-adhkar-sabah-masa/dua-abu-darda-fire-insurance.md" },
     ]
   }
 ];

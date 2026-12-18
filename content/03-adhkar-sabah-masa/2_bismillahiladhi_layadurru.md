@@ -23,12 +23,8 @@ right-orb-compact: ۞۞۞
 
 [[وَهُوَ|and He is|wa-huwa]] [[السَّمِيعُ|the All-Hearing,|s-samīʿu]] [[الْعَلِيمُ|the All-Knowing.|l-ʿalīm.]]
 
-## {{ Hikmah | @hikmah }}
-
-[[ثَلاَثَ|three|thalātha]] [[مَرَّاتٍ|times,|marrātin,]] [[إِلاَّ|except that|illā]] [[لَمْ|not|lam]] [[يَضُرَّهُ|will harm him|yaḍurrahū]] [[شَيْءٌ|anything.|shay'.]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Riyāḍ aṣ-Ṣāliḥīn 1457 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Riyāḍ aṣ-Ṣāliḥīn 1457**
 
@@ -53,3 +49,7 @@ right-orb-compact: ۞۞۞
 *🔗 Verify on sunnah.com 〜 [Riyad as-Salihin 1457](https://sunnah.com/riyadussalihin:1457)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ثَلاَثَ|three|thalātha]] [[مَرَّاتٍ|times,|marrātin,]] [[إِلاَّ|except that|illā]] [[لَمْ|not|lam]] [[يَضُرَّهُ|will harm him|yaḍurrahū]] [[شَيْءٌ|anything.|shay'.]]

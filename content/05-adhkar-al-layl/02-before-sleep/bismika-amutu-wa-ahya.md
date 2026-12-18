@@ -22,8 +22,8 @@ right-orb-compact: ۞۞۞
 ### 2 · On waking (Al-Fajr / any waking)
 [[الْحَمْدُ|All praise|al-ḥamdu]] [[لِلَّهِ|is for Allah|lillāhi]] [[الَّذِي|who|lladhī]] [[أَحْيَانَا|gave us life|aḥyānā]] [[بَعْدَ|after|baʿda]] [[مَا|that which|mā]] [[أَمَاتَنَا|He caused us to die|amātanā]] [[وَإِلَيْهِ|and to Him|wa ilayhi]] [[النُّشُورُ|is the resurrection|n-nushūr]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Bukhārī 6312 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 6312**
 

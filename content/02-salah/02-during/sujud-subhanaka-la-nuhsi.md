@@ -45,8 +45,8 @@ right-orb-compact: ۞۞۞
 [[ عَلَى | upon | ʿalā ]]
 [[ نَفْسِكَ | Yourself | nafsika ]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ṣaḥīḥ Muslim 486 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ Muslim 486**
 

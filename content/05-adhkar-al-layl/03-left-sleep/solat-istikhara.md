@@ -60,8 +60,8 @@ right-orb-compact: ۞۞۞
 
 [[ثُمَّ|then|thumma]] [[أَرْضِنِي|make me content|arḍinī]] [[بِهِ|with it.|bihī]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Bukhari 1166 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 1166**
 

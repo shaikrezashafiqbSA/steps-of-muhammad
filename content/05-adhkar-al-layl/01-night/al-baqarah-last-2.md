@@ -85,14 +85,8 @@ The Prophet ﷺ did not say what they suffice for. Imam al-Nawawi recorded three
 [[ أَنتَ | You | anta ]] [[ مَوۡلَىٰنَا | are our Protector | mawlānā ]]
 [[ فَٱنصُرۡنَا | so grant us victory | fa-nṣurnā ]] [[ عَلَى | over | ʿalā ]] [[ ٱلۡقَوۡمِ | the people | al-qawmi ]] [[ ٱلۡكَٰفِرِينَ | who disbelieve | al-kāfirīna ]] [[﴿٢٨٦﴾]]
 
-## {{ Hikmah | @hikmah }}
-
-[[ مَنْ | whoever | man ]] [[ قَرَأَ | recites | qaraʾa ]] [[ بِالآيَتَيْنِ | the two verses | bi-l-āyatayni ]] [[ مِنْ | from | min ]] [[ آخِرِ | the end of | ākhiri ]] [[ سُورَةِ | Surah | sūrati ]] [[ الْبَقَرَةِ | al-Baqarah | al-baqarati ]][[ فِي | during | fī ]] [[ لَيْلَةٍ | a night | laylatin ]]
-
-[[ كَفَتَاهُ | they will suffice him | kafatāhu ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Riyāḍ aṣ-Ṣāliḥīn 1017 (Ṣaḥīḥ)</summary>
 
 **Qurʾān ✦ Sūrat al-Baqarah 2:284–286**
 
@@ -153,3 +147,9 @@ Ibn Kathīr says Allah teaches His servants to ask and promises to answer. He ci
 *🔗 Verify on sunnah.com 〜 [Ṣaḥīḥ Muslim 807a](https://sunnah.com/muslim:807a)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ مَنْ | whoever | man ]] [[ قَرَأَ | recites | qaraʾa ]] [[ بِالآيَتَيْنِ | the two verses | bi-l-āyatayni ]] [[ مِنْ | from | min ]] [[ آخِرِ | the end of | ākhiri ]] [[ سُورَةِ | Surah | sūrati ]] [[ الْبَقَرَةِ | al-Baqarah | al-baqarati ]][[ فِي | during | fī ]] [[ لَيْلَةٍ | a night | laylatin ]]
+
+[[ كَفَتَاهُ | they will suffice him | kafatāhu ]]

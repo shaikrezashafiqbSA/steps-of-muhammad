@@ -36,8 +36,8 @@ The Prophet ﷺ confirmed it the next day and told him who the visitor had been:
 
 [[وَهُوَ|And He is|wa huwa]] [[الْعَلِيُّ|the Most High,|l-ʿaliyyu]] [[الْعَظِيمُ|the Most Great.|l-ʿaẓīm]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Bukhārī 2311 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 2311**
 
@@ -48,3 +48,9 @@ The Prophet ﷺ confirmed it the next day and told him who the visitor had been:
 *🔗 Verify on sunnah.com 〜 [Ṣaḥīḥ al-Bukhārī 2311](https://sunnah.com/bukhari:2311)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[لَنْ|there will not|lan]] [[يَزَالَ|cease to be|yazāla]] [[عَلَيْكَ|over you|ʿalayka]] [[مِنَ|from|mina]] [[اللَّهِ|Allah|llāhi]] [[حَافِظٌ|a guardian,|ḥāfiẓun]]
+
+[[وَلَا|and not|wa lā]] [[يَقْرَبُكَ|will come near you|yaqrabuka]] [[شَيْطَانٌ|any devil|shayṭānun]] [[حَتَّى|until|ḥattā]] [[تُصْبِحَ|you reach morning.|tuṣbiḥa]]

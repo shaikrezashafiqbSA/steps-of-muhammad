@@ -37,6 +37,45 @@ This is the closing du'a recited at the end of a tahlil gathering compiled by Ha
 
 [[ وَتَقْضِي | and You fulfil | wa-taqḍī ]] [[ لَنَا | for us | lanā ]] [[ بِهَا | through it | bihā ]] [[ مِنْ | of | min ]] [[ جَمِيعِ | all | jamīʿi ]] [[ الْحَاجَاتِ، | needs, | al-ḥājāti ]]
 
+<details data-dalil>
+<summary>📜 Dalīl · Page 1</summary>
+
+> ⚠️ **Note on authenticity:** Not every line rests on a sound text. Sunan Ibn Mājah 3801 is graded ḍaʿīf by al-Albānī, Jāmiʿ at-Tirmidhī 2460 is graded very ḍaʿīf by al-Albānī, and the Ṣalāt Tunjīnā wording has no ḥadīth source (the account attached to it is a dream). Grades are given with each block.
+
+**How to read this:** Sources are grouped by page, in the same order as the Du'a above. Each page starts with a map: the recited line, then an arrow to its source. Lines not listed have no source recorded here.
+
+---
+
+- "Ḥamdan yuwāfī niʿamahu wa-yukāfiʾu mazīdah" → Athar of Ādam ؑ (not a ḥadīth)
+- "Yā rabbanā lakal-ḥamdu kamā yanbaghī li-jalāli wajhika…" → Ibn Mājah 3801 (ḍaʿīf)
+- "Allāhumma ṣalli ʿalā sayyidinā Muḥammadin ṣalātan tunjīnā…" (runs into page 2) → Ṣalāt Tunjīnā (no ḥadīth source)
+
+**Ḥadīth ✦ Sunan Ibn Mājah 3801**
+
+- **Recorded:** Book of Etiquette, chapter "The Virtue of Those Who Praise Allah", narrated by ʿAbdullāh ibn ʿUmar ؓ.
+- **Differs:** The ḥadīth reads "yā rabbi" and "li-ʿaẓīmi sulṭānika".
+- **Grade:** Ḍaʿīf per al-Albānī and Darussalam. Zubair ʿAlī Zaʾī: isnād ḥasan.
+
+*🔗 Verify on sunnah.com 〜 [Sunan Ibn Mājah 3801](https://sunnah.com/ibnmajah:3801)*
+
+**Athar ✦ Ādam ؑ, via Abū Naṣr at-Tammār**
+
+*Pointer only: the wording is not verified 〜 a place to consult, not a quotation.*
+
+- **Cited in:** al-Nawawī, al-Adhkār (p. 208, Dār al-Minhāj edition), and discussed by Ibn al-Qayyim, ʿUddat aṣ-Ṣābirīn (p. 117), as given on HadithAnswers.
+- **What it says:** A report from Abū Naṣr at-Tammār, from Muḥammad ibn an-Naḍr al-Ḥārithī, that Ādam asked for a comprehensive praise and was told to say "al-ḥamdu li-llāhi rabbi l-ʿālamīna, ḥamdan yuwāfī niʿamahu wa-yukāfiʾu mazīdah" three times in the morning and three times in the evening.
+- **Grade:** Not a ḥadīth of the Prophet ﷺ. No grade was found in the pages consulted.
+
+*🔗 [HadithAnswers: Reciting "Alhamdulillahi Rabbil ʿalamin hamdan yuwafi niʿamahu" thrice](https://hadithanswers.com/?p=30543)*
+
+**Note ✦ Ṣalāt Tunjīnā**
+
+*Pointer only: the wording is not verified 〜 a place to consult, not a quotation.*
+
+- **IslamQA, no. 128801 (Arabic):** Discusses this ṣalawāt formula. The benefit attached to it comes from a dream account, and dreams do not establish rulings or the virtue of a wording. [Read on IslamQA](https://islamqa.info/ar/answers/128801).
+
+</details>
+
 ### Page 2
 
 [[ وَتُطَهِّرُنَا | and You purify us | wa-tuṭahhirunā ]] [[ بِهَا | through it | bihā ]] [[ مِنْ | from | min ]] [[ جَمِيعِ | all | jamīʿi ]] [[ السَّيِّئَاتِ، | evil deeds, | as-sayyiʾāti ]]
@@ -57,8 +96,15 @@ This is the closing du'a recited at the end of a tahlil gathering compiled by Ha
 
 [[ بِفَضْلِكَ | by Your bounty | bi-faḍlika ]] [[ يَا | O | yā ]] [[ أَكْرَمَ | Most Generous | akrama ]] [[ الْأَكْرَمِينَ. | of the generous. | al-akramīna ]]
 
-### Page 3
+<details data-dalil>
+<summary>📜 Dalīl · Page 2</summary>
 
+- "Wa-taqḍī lanā bihā min jamīʿi l-ḥājāt … wa-baʿda l-mamāt" → continues Ṣalāt Tunjīnā (see Page 1)
+- "Wa yā kāfiya l-muhimmāt" → reconstructed from the typed sounds, no source found
+
+</details>
+
+### Page 3
 
 [[ سُبْحَانَكَ | glory be to You | subḥānaka ]] [[ لَا | we cannot | lā ]] [[ نُحْصِي | count | nuḥṣī ]] [[ ثَنَاءً | praise | thanāʾan ]] [[ عَلَيْكَ | of You | ʿalayka ]] [[ كَمَا | as | kamā ]] [[ أَثْنَيْتَ | You have praised | athnayta ]] [[ عَلَىٰ | upon | ʿalā ]] [[ نَفْسِكَ، | Yourself, | nafsika ]]
 
@@ -81,6 +127,42 @@ This is the closing du'a recited at the end of a tahlil gathering compiled by Ha
 [[ وَصَلِّ | and send blessings | wa-ṣalli ]] [[ وَسَلِّمْ | and peace | wa-sallim ]] [[ عَلَىٰ | upon | ʿalā ]] [[ سَيِّدِنَا | our master | sayyidinā ]] [[ مُحَمَّدٍ | Muḥammad | Muḥammadin ]] [[ حَتَّىٰ | until | ḥattā ]] [[ تَرِثَ | You inherit | tarithā ]] [[ الْأَرْضَ، | the earth, | al-arḍa ]]
 
 [[ وَمَنْ | and whoever is | wa-man ]] [[ عَلَيْهَا | upon it, | ʿalayhā ]] [[ وَأَنْتَ | and You are | wa-anta ]] [[ خَيْرُ | the best | khayru ]] [[ الْوَارِثِينَ. | of inheritors. | al-wārithīna ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Page 3</summary>
+
+- "Subḥānaka lā nuḥṣī thanāʾan ʿalayka kamā athnayta ʿalā nafsika" → Ṣaḥīḥ Muslim 486
+- "Falaka l-ḥamdu ḥattā tarḍā … wa-lakal-ḥamdu baʿda r-riḍā" → pointers only
+- "Wa-ṣalli wa-sallim ʿalā sayyidinā Muḥammadin fī l-awwalīna … fī l-malaʾi l-aʿlā ilā yawmi d-dīn" → no source found
+- "Ḥattā tarithā l-arḍa wa-man ʿalayhā wa-anta khayru l-wārithīn" → Qurʾān 19:40 and 21:89
+
+**Qurʾān ✦ Sūrah Maryam 19:40**
+
+<iframe src="https://quranwbw.com/19/40" width="100%" height="500px" title="QuranWBW Embed" style="border:none;"></iframe>
+
+**Qurʾān ✦ Sūrat al-Anbiyāʾ 21:89**
+
+<iframe src="https://quranwbw.com/21/89" width="100%" height="500px" title="QuranWBW Embed" style="border:none;"></iframe>
+
+---
+
+**Ḥadīth ✦ Ṣaḥīḥ Muslim 486**
+
+- **Recorded:** Book of Prayer, chapter "What is said in bowing and prostration", narrated by ʿĀʾishah ؓ. The Prophet ﷺ, in prostration, says that he cannot count praise of Allah and that Allah is as He has praised Himself.
+- **Parallels:** Jāmiʿ at-Tirmidhī 3493, Sunan Abī Dāwūd 879, Muwaṭṭaʾ Mālik (sunnah.com Book 15, Ḥadīth 33).
+- **Differs:** The ḥadīth is in the first person singular and has no "Subḥānaka".
+
+*🔗 Verify on sunnah.com 〜 [Sahih Muslim 486](https://sunnah.com/muslim:486)*
+
+**Note ✦ Falaka l-ḥamdu ḥattā tarḍā**
+
+*Pointer only: the wording is not verified 〜 a place to consult, not a quotation.*
+
+- **al-Nawawī, al-Adhkār (chapter on praising Allah):** Notes that some add "falaka l-ḥamdu ḥattā tarḍā" at the end of the Ādam formula. [Text seen on kalemtayeb.com](https://kalemtayeb.com/azkar/sub/2475).
+- **Ibn Abī ad-Dunyā, Kitāb ash-Shukr:** A longer praise du'a containing "lakal-ḥamdu ḥattā tarḍā, wa-lakal-ḥamdu idhā raḍīta" appears in a scanned copy, and is quoted with a footnote in an IslamHouse compilation on the wording of ḥamd. [IslamHouse document](https://d1.islamhouse.com/data/ar/ih_books/single-03/ar-sighat-alhamd.doc).
+- **Not found:** The third clause, "wa-lakal-ḥamdu baʿda r-riḍā", was not found in these pages.
+
+</details>
 
 ### Page 4
 
@@ -140,181 +222,8 @@ This is the closing du'a recited at the end of a tahlil gathering compiled by Ha
 
 [[ وَضَاعِفِ | and multiply | wa-ḍāʿifi ]] [[ اللَّهُمَّ | O Allah | allāhumma ]] [[ رَحْمَتَكَ، | Your mercy, | raḥmataka ]] [[ وَرِضْوَانَكَ | and Your pleasure | wa-riḍwānaka ]] [[ عَلَيْنَا | upon us | ʿalaynā ]] [[ وَعَلَيْهِمْ. | and upon them. | wa-ʿalayhim ]]
 
-### Page 8
-
-[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ أَنْزِلْ | send down | anzil ]] [[ فِي | into | fī ]] [[ قَبْرِهِ | his grave | qabrihi ]] [[ نُورًا، | light, | nūran ]] [[ وَرَحْمَةً، | and mercy, | wa-raḥmatan ]] [[ وَمَغْفِرَةً، | and forgiveness, | wa-maghfiratan ]]
-
-[[ دَائِمَةً، | lasting, | dāʾimatan ]] [[ إِلَىٰ | until | ilā ]] [[ يَوْمِ | the Day | yawmi ]] [[ الْقِيَامَةِ، | of Resurrection, | al-qiyāmati ]]
-
-[[ وَاجْعَلْ | and make | wa-ijʿal ]] [[ قُبُورَهُمْ | their graves | qubūrahum ]] [[ رَوْضَةً | a garden | rawḍatan ]] [[ مِنْ | from | min ]] [[ رِيَاضِ | the gardens of | riyāḍi ]] [[ الْجِنَانِ، | Paradise, | al-jināni ]]
-
-
-[[ وَلَا | and do not | wa-lā ]] [[ تَجْعَلْ | make | tajʿal ]] [[ قُبُورَهُمْ | their graves | qubūrahum ]] [[ حُفْرَةً | a pit | ḥufratan ]] [[ مِنْ | from | min ]] [[ حُفَرِ | the pits of | ḥufari ]] [[ النِّيرَانِ | the Fires | an-nīrāni ]]
-
----
-
-[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ اجْعَلْهُ | make it | ijʿalhu ]] [[ فَكَاكًا | a release | fakākan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]] [[ وَنَجَاةً | and a deliverance | wa-najātan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]]
-
-[[ وَسِتْرًا | and a covering | wa-sitran ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]] [[ وَفِدَاءً | and a ransom | wa-fidāʾan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]]
-
-[[ وَعِتْقًا | and a freeing | wa-ʿitqan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]] [[ وَشِرَاءً | and a purchase of freedom | wa-shirāʾan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]] [[ وَحِجَابًا | and a barrier | wa-ḥijāban ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ | the Fire | an-nāri ]]
-
-### Page 9
-
-[[ x 3 ]][[ اللَّهُمَّ | O Allah | allāhumma ]] [[ اغْفِرْ | forgive | ighfir ]] [[ لَهُمْ | them | lahum ]] [[ وَارْحَمْهُمْ | and have mercy on them | wa-irḥamhum ]] [[ وَعَافِهِمْ | and grant them well-being | wa-ʿāfihim ]] [[ وَاعْفُ | and pardon | wa-ʿfu ]] [[ عَنْهُمْ | them | ʿanhum ]]
-
-[[ وَأَكْرِمْ | and honour | wa-akrim ]] [[ نُزُلَهُمْ، | their place of arrival, | nuzulahum ]] [[ وَوَسِّعْ | and widen | wa-wassiʿ ]] [[ مُدْخَلَهُمْ، | their entrance, | mudkhalahum ]]
-
-[[ وَاغْسِلْهُمْ | and wash them | wa-ghsilhum ]] [[ بِالْمَاءِ | with water | bi-l-māʾi ]] [[ وَالثَّلْجِ | and snow | wa-th-thalji ]] [[ وَالْبَرَدِ، | and hail, | wa-l-baradi ]]
-
-[[ وَنَقِّهِمْ | and cleanse them | wa-naqqihim ]] [[ مِنَ | from | mina ]] [[ الذُّنُوبِ | sins | adh-dhunūbi ]] [[ وَالْخَطَايَا، | and mistakes, | wa-l-khaṭāyā ]]
-
-[[ كَمَا | as | kamā ]] [[ يُنَقَّى | is cleansed | yunaqqā ]] [[ الثَّوْبُ | the garment | ath-thawbu ]] [[ الْأَبْيَضُ | white | al-abyaḍu ]] [[ مِنَ | of | mina ]] [[ الدَّنَسِ، | dirt, | ad-danasi ]]
-
-### Page 10
-
-[[ ثُمَّ | then | thumma ]] [[ ثَوَابًا | a reward | thawāban ]] [[ مِثْلَ | like | mithla ]] [[ ثَوَابِ | the reward of | thawābi ]] [[ ذَلِكَ | that | dhālika ]] [[ إِلَىٰ | to | ilā ]] [[ أَرْوَاحِ | the souls of | arwāḥi ]] [[ وَالِدِينَا، | our parents, | wālidīnā ]]
-
-[[ وَمَشَائِخِنَا، | and our teachers, | wa-mashāʾikhinā ]] [[ وَوَالِدِيهِمْ، | and their parents, | wa-wālidīhim ]] [[ وَمَشَائِخِهِمْ، | and their teachers, | wa-mashāʾikhihim ]]
-
-[[ وَجَمِيعِ | and all | wa-jamīʿi ]] [[ الْمُسْلِمِينَ | the Muslims | al-muslimīna ]] [[ مِنْ | from | min ]] [[ مَشَارِقِ | the easts of | mashāriqi ]] [[ الْأَرْضِ | the earth | al-arḍi ]] [[ وَمَغَارِبِهَا. | and its wests. | wa-maghāribihā ]]
-
-[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ اجْعَلْ | place | ijʿal ]] [[ فِي | in | fī ]] [[ صَحَائِفِنَا | our record-sheets | ṣaḥāʾifinā ]] [[ وَصَحَائِفِ، | and the record-sheets of | wa-ṣaḥāʾifi ]]
-
-[[ وَالِدِينَا | our parents | wālidīnā ]] [[ وَالسَّادَاتِ | and the honoured ones | wa-s-sādāti ]] [[ الْحَاضِرِينَ، | who are present, | al-ḥāḍirīna ]]
-
-[[ وَوَالِدِيهِمْ | and their parents | wa-wālidīhim ]] [[ عُمَّ | encompass | ʿumma ]] [[ الْجَمِيعُ | everyone | al-jamīʿu ]] [[ بِالرَّحْمَةِ | with mercy | bi-r-raḥmati ]] [[ وَالرِّضْوَانِ، | and pleasure, | wa-r-riḍwāni ]]
-
-[[ وَأَدْخِلْنَا | and admit us | wa-adkhilnā ]] [[ وَإِيَّاهُمْ | and them | wa-iyyāhum ]] [[ فِي | into | fī ]] [[ فَسِيحِ | the spacious | fasīḥi ]] [[ الْجِنَانِ، | Gardens, | al-jināni ]]
-
-[[ يَا | O | yā ]] [[ حَنَّانُ | Most Compassionate | ḥannānu ]] [[ يَا | O | yā ]] [[ مَنَّانُ، | Bestower, | mannānu ]] [[ يَا | O | yā ]] [[ بَدِيعَ | Originator of | badīʿa ]] [[ السَّمَوَاتِ | the heavens | as-samāwāti ]] [[ وَالْأَرْضِ، | and the earth, | wa-l-arḍi ]]
-
-[[ يَا | O | yā ]] [[ ذَا | Possessor | dhā ]] [[ الْجَلَالِ | of Majesty | al-jalāli ]] [[ وَالْإِكْرَامِ. | and Honour. | wa-l-ikrāmi ]]
-
-### Page 11
-
-[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ انْقُلْهُمْ | move them | inqulhum ]] [[ مِنْ | from | min ]] [[ ضِيقِ | the narrowness of | ḍīqi ]] [[ الْقَبْرِ | the grave | al-qabri ]] [[ وَاللُّحُودِ، | and the burial niches, | wa-l-luḥūdi ]]
-
-[[ إِلَىٰ | to | ilā ]] [[ جَنَّتِكَ | Your Paradise, | jannatika ]] [[ جَنَّاتِ | the gardens of | jannāti ]] [[ الْخُلُودِ، | eternity, | al-khulūdi ]]
-
-[[ إِلَىٰ | to | ilā ]] [[ ظِلٍّ | a shade | ẓillin ]] [[ مَمْدُودٍ، | extended, | mamdūdin ]] [[ وَمَاءٍ | and water | wa-māʾin ]] [[ مَسْكُوبٍ، | poured out, | maskūbin ]]
-
-[[ وَفَاكِهَةٍ | and fruit | wa-fākihatin ]] [[ كَثِيرَةٍ، | abundant, | kathīratin ]] [[ لَا | not | lā ]] [[ مَقْطُوعَةٍ | cut off | maqṭūʿatin ]] [[ وَلَا | and not | wa-lā ]] [[ مَمْنُوعَةٍ، | forbidden, | mamnūʿatin ]]
-
-[[ وَفُرُشٍ | and couches | wa-furushin ]] [[ مَرْفُوعَةٍ، | raised high, | marfūʿatin ]] [[ مَعَ | with | maʿa ]] [[ الَّذِينَ | those | alladhīna ]] [[ أَنْعَمْتَ | You have favoured, | anʿamta ]] [[ عَلَيْهِمْ، | upon them, | ʿalayhim ]]
-
-[[ مِنَ | from among | mina ]] [[ النَّبِيِّينَ | the prophets | an-nabiyyīna ]] [[ وَالصِّدِّيقِينَ | and the truthful | wa-ṣ-ṣiddīqīna ]] [[ وَالشُّهَدَاءِ | and the martyrs | wa-sh-shuhadāʾi ]] [[ وَالصَّالِحِينَ، | and the righteous, | wa-ṣ-ṣāliḥīna ]]
-
-[[ وَحَسُنَ | and how excellent | wa-ḥasuna ]] [[ أُولَئِكَ | those | ulāʾika ]] [[ رَفِيقًا، | as companions, | rafīqan ]] [[ يَا | O | yā ]] [[ أَرْحَمَ | Most Merciful | arḥama ]] [[ الرَّاحِمِينَ. | of the merciful. | ar-rāḥimīna ]]
-
-### Page 12
-
-[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ أَنْزِلِ | send down | anzili ]] [[ الرَّحْمَةَ | mercy | ar-raḥmata ]] [[ وَالْمَغْفِرَةَ | and forgiveness | wa-l-maghfirata ]] [[ وَالشَّفَاعَةَ | and intercession | wa-sh-shafāʿata ]] [[ عَلَىٰ | upon | ʿalā ]] [[ أَهْلِ | the people of | ahli ]] [[ الْقُبُورِ، | the graves, | al-qubūri ]]
-
-[[ مِنَ | among | mina ]] [[ الْمُسْلِمِينَ | the Muslim men | al-muslimīna ]] [[ وَالْمُسْلِمَاتِ | and Muslim women | wa-l-muslimāti ]] [[ وَالْمُؤْمِنِينَ | and believing men | wa-l-muʾminīna ]] [[ وَالْمُؤْمِنَاتِ، | and believing women, | wa-l-muʾmināti ]]
-
-[[ ارْفَعْ | raise | irfaʿ ]] [[ لَهُمُ | for them | lahumu ]] [[ الدَّرَجَاتِ، | the ranks, | ad-darajāti ]] [[ وَكَفِّرْ | and expiate | wa-kaffir ]] [[ عَنْهُمُ | from them | ʿanhumu ]] [[ السَّيِّئَاتِ، | the evil deeds, | as-sayyiʾāti ]] [[ وَضَاعِفْ | and multiply | wa-ḍāʿif ]] [[ لَهُمُ | for them | lahumu ]] [[ الْحَسَنَاتِ، | the good deeds, | al-ḥasanāti ]]
-
-[[ وَأَدْخِلْهُمُ | and admit them | wa-adkhilhumu ]] [[ الْجَنَّةَ | into Paradise | al-jannata ]] [[ مَعَ | with | maʿa ]] [[ الْآبَاءِ | the fathers | al-ābāʾi ]] [[ وَالْأُمَّهَاتِ | and the mothers | wa-l-ummahāti ]]
-
----
-
-[[ يَا | O | yā ]] [[ أَيَّتُهَا | you | ayyatuhā ]] [[ النَّفْسُ | soul | an-nafsu ]] [[ الْمُطْمَئِنَّةُ، | at peace, | al-muṭmaʾinnatu ]] [[ ارْجِعِي | return | irjiʿī ]] [[ إِلَىٰ | to | ilā ]] [[ رَبِّكِ | your Lord | rabbiki ]] [[ رَاضِيَةً | well-pleased | rāḍiyatan ]] [[ مَرْضِيَّةً، | and pleasing to Him, | marḍiyyatan ]]
-
-[[ فَادْخُلِي | so enter | fa-dkhulī ]] [[ فِي | among | fī ]] [[ عِبَادِي، | My servants, | ʿibādī ]] [[ وَادْخُلِي | and enter | wa-dkhulī ]] [[ جَنَّتِي | My Paradise | jannatī ]] [[﴿٣٠﴾]]
-
-[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ لَا | do not | lā ]] [[ تَحْرِمْنَا | deprive us of | taḥrimnā ]] [[ أَجْرَهُمْ، | their reward, | ajrahum ]] [[ وَلَا | and do not | wa-lā ]] [[ تَفْتِنَّا | put us to trial | taftinnā ]] [[ بَعْدَهُمْ، | after them, | baʿdahum ]] [[ وَاغْفِرْ | and forgive | wa-ghfir ]] [[ لَنَا | us | lanā ]] [[ وَلَهُمْ | and them | wa-lahum ]]
-
----
-
-[[ رَبَّنَا | our Lord | rabbanā ]] [[ اغْفِرْ | forgive | ighfir ]] [[ لَنَا | us | lanā ]] [[ وَلِإِخْوَانِنَا | and our brothers | wa-li-ikhwāninā ]] [[ الَّذِينَ | who | alladhīna ]] [[ سَبَقُونَا | preceded us | sabaqūnā ]] [[ بِالْإِيمَانِ، | in faith, | bi-l-īmāni ]]
-
-[[ وَلَا | and do not | wa-lā ]] [[ تَجْعَلْ | put | tajʿal ]] [[ فِي | in | fī ]] [[ قُلُوبِنَا | our hearts | qulūbinā ]] [[ غِلًّا | any resentment | ghillan ]] [[ لِلَّذِينَ | toward those who | lilladhīna ]] [[ آمَنُوا | believe, | āmanū ]] [[ رَبَّنَا | our Lord, | rabbanā ]] [[ إِنَّكَ | You | innaka ]] [[ رَءُوفٌ | are Kind | raʾūfun ]] [[ رَحِيمٌ | and Merciful | raḥīmun ]] [[﴿١٠﴾]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | @dalil }}? </summary>
-
-> ⚠️ **Note on authenticity:** Not every line rests on a sound text. Sunan Ibn Mājah 3801 is graded ḍaʿīf by al-Albānī, Jāmiʿ at-Tirmidhī 2460 is graded very ḍaʿīf by al-Albānī, and the Ṣalāt Tunjīnā wording has no ḥadīth source (the account attached to it is a dream). Grades are given with each block.
-
-**How to read this:** Sources are grouped by page, in the same order as the Du'a above. Each page starts with a map: the recited line, then an arrow to its source. Lines not listed have no source recorded here.
-
----
-
-**📄 Page 1**
-
-- "Ḥamdan yuwāfī niʿamahu wa-yukāfiʾu mazīdah" → Athar of Ādam ؑ (not a ḥadīth)
-- "Yā rabbanā lakal-ḥamdu kamā yanbaghī li-jalāli wajhika…" → Ibn Mājah 3801 (ḍaʿīf)
-- "Allāhumma ṣalli ʿalā sayyidinā Muḥammadin ṣalātan tunjīnā…" (runs into page 2) → Ṣalāt Tunjīnā (no ḥadīth source)
-
-**Ḥadīth ✦ Sunan Ibn Mājah 3801**
-
-- **Recorded:** Book of Etiquette, chapter "The Virtue of Those Who Praise Allah", narrated by ʿAbdullāh ibn ʿUmar ؓ.
-- **Differs:** The ḥadīth reads "yā rabbi" and "li-ʿaẓīmi sulṭānika".
-- **Grade:** Ḍaʿīf per al-Albānī and Darussalam. Zubair ʿAlī Zaʾī: isnād ḥasan.
-
-*🔗 Verify on sunnah.com 〜 [Sunan Ibn Mājah 3801](https://sunnah.com/ibnmajah:3801)*
-
-**Athar ✦ Ādam ؑ, via Abū Naṣr at-Tammār**
-
-*Pointer only: the wording is not verified 〜 a place to consult, not a quotation.*
-
-- **Cited in:** al-Nawawī, al-Adhkār (p. 208, Dār al-Minhāj edition), and discussed by Ibn al-Qayyim, ʿUddat aṣ-Ṣābirīn (p. 117), as given on HadithAnswers.
-- **What it says:** A report from Abū Naṣr at-Tammār, from Muḥammad ibn an-Naḍr al-Ḥārithī, that Ādam asked for a comprehensive praise and was told to say "al-ḥamdu li-llāhi rabbi l-ʿālamīna, ḥamdan yuwāfī niʿamahu wa-yukāfiʾu mazīdah" three times in the morning and three times in the evening.
-- **Grade:** Not a ḥadīth of the Prophet ﷺ. No grade was found in the pages consulted.
-
-*🔗 [HadithAnswers: Reciting "Alhamdulillahi Rabbil ʿalamin hamdan yuwafi niʿamahu" thrice](https://hadithanswers.com/?p=30543)*
-
-**Note ✦ Ṣalāt Tunjīnā**
-
-*Pointer only: the wording is not verified 〜 a place to consult, not a quotation.*
-
-- **IslamQA, no. 128801 (Arabic):** Discusses this ṣalawāt formula. The benefit attached to it comes from a dream account, and dreams do not establish rulings or the virtue of a wording. [Read on IslamQA](https://islamqa.info/ar/answers/128801).
-
----
-
-**📄 Page 2**
-
-- "Wa-taqḍī lanā bihā min jamīʿi l-ḥājāt … wa-baʿda l-mamāt" → continues Ṣalāt Tunjīnā (see Page 1)
-- "Wa yā kāfiya l-muhimmāt" → reconstructed from the typed sounds, no source found
-
----
-
-**📄 Page 3**
-
-- "Subḥānaka lā nuḥṣī thanāʾan ʿalayka kamā athnayta ʿalā nafsika" → Ṣaḥīḥ Muslim 486
-- "Falaka l-ḥamdu ḥattā tarḍā … wa-lakal-ḥamdu baʿda r-riḍā" → pointers only
-- "Wa-ṣalli wa-sallim ʿalā sayyidinā Muḥammadin fī l-awwalīna … fī l-malaʾi l-aʿlā ilā yawmi d-dīn" → no source found
-- "Ḥattā tarithā l-arḍa wa-man ʿalayhā wa-anta khayru l-wārithīn" → Qurʾān 19:40 and 21:89
-
-**Qurʾān ✦ Sūrah Maryam 19:40**
-
-<iframe src="https://quranwbw.com/19/40" width="100%" height="500px" title="QuranWBW Embed" style="border:none;"></iframe>
-
-**Qurʾān ✦ Sūrat al-Anbiyāʾ 21:89**
-
-<iframe src="https://quranwbw.com/21/89" width="100%" height="500px" title="QuranWBW Embed" style="border:none;"></iframe>
-
----
-
-**Ḥadīth ✦ Ṣaḥīḥ Muslim 486**
-
-- **Recorded:** Book of Prayer, chapter "What is said in bowing and prostration", narrated by ʿĀʾishah ؓ. The Prophet ﷺ, in prostration, says that he cannot count praise of Allah and that Allah is as He has praised Himself.
-- **Parallels:** Jāmiʿ at-Tirmidhī 3493, Sunan Abī Dāwūd 879, Muwaṭṭaʾ Mālik (sunnah.com Book 15, Ḥadīth 33).
-- **Differs:** The ḥadīth is in the first person singular and has no "Subḥānaka".
-
-*🔗 Verify on sunnah.com 〜 [Sahih Muslim 486](https://sunnah.com/muslim:486)*
-
-**Note ✦ Falaka l-ḥamdu ḥattā tarḍā**
-
-*Pointer only: the wording is not verified 〜 a place to consult, not a quotation.*
-
-- **al-Nawawī, al-Adhkār (chapter on praising Allah):** Notes that some add "falaka l-ḥamdu ḥattā tarḍā" at the end of the Ādam formula. [Text seen on kalemtayeb.com](https://kalemtayeb.com/azkar/sub/2475).
-- **Ibn Abī ad-Dunyā, Kitāb ash-Shukr:** A longer praise du'a containing "lakal-ḥamdu ḥattā tarḍā, wa-lakal-ḥamdu idhā raḍīta" appears in a scanned copy, and is quoted with a footnote in an IslamHouse compilation on the wording of ḥamd. [IslamHouse document](https://d1.islamhouse.com/data/ar/ih_books/single-03/ar-sighat-alhamd.doc).
-- **Not found:** The third clause, "wa-lakal-ḥamdu baʿda r-riḍā", was not found in these pages.
-
----
-
-**📄 Pages 4 to 7**
+<details data-dalil>
+<summary>📜 Dalīl · Pages 4 to 7</summary>
 
 > 🔍 **Source pending verification:** No Qurʾān or ḥadīth text was found for the dedication wording in these pages. The blocks below point to where the practice and the tahlil order are discussed.
 
@@ -340,9 +249,28 @@ This is the closing du'a recited at the end of a tahlil gathering compiled by Ha
 
 - **Al-Risalah (UIN Alauddin Makassar, 2025):** Compares the Muhammadiyah and Nahdlatul Ulama positions on gifting the reward of worship to the deceased. [Read the article](https://journal.uin-alauddin.ac.id/index.php/al_risalah/article/download/55225/22692/182879).
 
+</details>
+
+### Page 8
+
+[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ أَنْزِلْ | send down | anzil ]] [[ فِي | into | fī ]] [[ قَبْرِهِ | his grave | qabrihi ]] [[ نُورًا، | light, | nūran ]] [[ وَرَحْمَةً، | and mercy, | wa-raḥmatan ]] [[ وَمَغْفِرَةً، | and forgiveness, | wa-maghfiratan ]]
+
+[[ دَائِمَةً، | lasting, | dāʾimatan ]] [[ إِلَىٰ | until | ilā ]] [[ يَوْمِ | the Day | yawmi ]] [[ الْقِيَامَةِ، | of Resurrection, | al-qiyāmati ]]
+
+[[ وَاجْعَلْ | and make | wa-ijʿal ]] [[ قُبُورَهُمْ | their graves | qubūrahum ]] [[ رَوْضَةً | a garden | rawḍatan ]] [[ مِنْ | from | min ]] [[ رِيَاضِ | the gardens of | riyāḍi ]] [[ الْجِنَانِ، | Paradise, | al-jināni ]]
+
+[[ وَلَا | and do not | wa-lā ]] [[ تَجْعَلْ | make | tajʿal ]] [[ قُبُورَهُمْ | their graves | qubūrahum ]] [[ حُفْرَةً | a pit | ḥufratan ]] [[ مِنْ | from | min ]] [[ حُفَرِ | the pits of | ḥufari ]] [[ النِّيرَانِ | the Fires | an-nīrāni ]]
+
 ---
 
-**📄 Page 8**
+[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ اجْعَلْهُ | make it | ijʿalhu ]] [[ فَكَاكًا | a release | fakākan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]] [[ وَنَجَاةً | and a deliverance | wa-najātan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]]
+
+[[ وَسِتْرًا | and a covering | wa-sitran ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]] [[ وَفِدَاءً | and a ransom | wa-fidāʾan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]]
+
+[[ وَعِتْقًا | and a freeing | wa-ʿitqan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]] [[ وَشِرَاءً | and a purchase of freedom | wa-shirāʾan ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ، | the Fire, | an-nāri ]] [[ وَحِجَابًا | and a barrier | wa-ḥijāban ]] [[ لَهُمْ | for them | lahum ]] [[ مِنَ | from | mina ]] [[ النَّارِ | the Fire | an-nāri ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Page 8</summary>
 
 - "Allāhumma anzil fī qabrihi nūran wa-raḥmatan wa-maghfiratan, dāʾimatan ilā yawmi l-qiyāmah" → no source found
 - "Wa-ijʿal qubūrahum rawḍatan min riyāḍi l-jināni, wa-lā tajʿal qubūrahum ḥufratan min ḥufari n-nīrān" → Jāmiʿ at-Tirmidhī 2460 (very ḍaʿīf)
@@ -355,9 +283,22 @@ This is the closing du'a recited at the end of a tahlil gathering compiled by Ha
 
 *🔗 Verify on sunnah.com 〜 [Jami` at-Tirmidhi 2460](https://sunnah.com/tirmidhi:2460)*
 
----
+</details>
 
-**📄 Page 9**
+### Page 9
+
+[[ x 3 ]][[ اللَّهُمَّ | O Allah | allāhumma ]] [[ اغْفِرْ | forgive | ighfir ]] [[ لَهُمْ | them | lahum ]] [[ وَارْحَمْهُمْ | and have mercy on them | wa-irḥamhum ]] [[ وَعَافِهِمْ | and grant them well-being | wa-ʿāfihim ]] [[ وَاعْفُ | and pardon | wa-ʿfu ]] [[ عَنْهُمْ | them | ʿanhum ]]
+
+[[ وَأَكْرِمْ | and honour | wa-akrim ]] [[ نُزُلَهُمْ، | their place of arrival, | nuzulahum ]] [[ وَوَسِّعْ | and widen | wa-wassiʿ ]] [[ مُدْخَلَهُمْ، | their entrance, | mudkhalahum ]]
+
+[[ وَاغْسِلْهُمْ | and wash them | wa-ghsilhum ]] [[ بِالْمَاءِ | with water | bi-l-māʾi ]] [[ وَالثَّلْجِ | and snow | wa-th-thalji ]] [[ وَالْبَرَدِ، | and hail, | wa-l-baradi ]]
+
+[[ وَنَقِّهِمْ | and cleanse them | wa-naqqihim ]] [[ مِنَ | from | mina ]] [[ الذُّنُوبِ | sins | adh-dhunūbi ]] [[ وَالْخَطَايَا، | and mistakes, | wa-l-khaṭāyā ]]
+
+[[ كَمَا | as | kamā ]] [[ يُنَقَّى | is cleansed | yunaqqā ]] [[ الثَّوْبُ | the garment | ath-thawbu ]] [[ الْأَبْيَضُ | white | al-abyaḍu ]] [[ مِنَ | of | mina ]] [[ الدَّنَسِ، | dirt, | ad-danasi ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Page 9</summary>
 
 - "Allāhumma ighfir lahum wa-irḥamhum wa-ʿāfihim wa-ʿfu ʿanhum … kamā yunaqqā th-thawbu l-abyaḍu mina d-danas" → Ṣaḥīḥ Muslim 963
 
@@ -369,9 +310,30 @@ This is the closing du'a recited at the end of a tahlil gathering compiled by Ha
 
 *🔗 Verify on sunnah.com 〜 [Sahih Muslim 963](https://sunnah.com/muslim:963a)*
 
----
+</details>
 
-**📄 Page 10**
+### Page 10
+
+[[ ثُمَّ | then | thumma ]] [[ ثَوَابًا | a reward | thawāban ]] [[ مِثْلَ | like | mithla ]] [[ ثَوَابِ | the reward of | thawābi ]] [[ ذَلِكَ | that | dhālika ]] [[ إِلَىٰ | to | ilā ]] [[ أَرْوَاحِ | the souls of | arwāḥi ]] [[ وَالِدِينَا، | our parents, | wālidīnā ]]
+
+[[ وَمَشَائِخِنَا، | and our teachers, | wa-mashāʾikhinā ]] [[ وَوَالِدِيهِمْ، | and their parents, | wa-wālidīhim ]] [[ وَمَشَائِخِهِمْ، | and their teachers, | wa-mashāʾikhihim ]]
+
+[[ وَجَمِيعِ | and all | wa-jamīʿi ]] [[ الْمُسْلِمِينَ | the Muslims | al-muslimīna ]] [[ مِنْ | from | min ]] [[ مَشَارِقِ | the easts of | mashāriqi ]] [[ الْأَرْضِ | the earth | al-arḍi ]] [[ وَمَغَارِبِهَا. | and its wests. | wa-maghāribihā ]]
+
+[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ اجْعَلْ | place | ijʿal ]] [[ فِي | in | fī ]] [[ صَحَائِفِنَا | our record-sheets | ṣaḥāʾifinā ]] [[ وَصَحَائِفِ، | and the record-sheets of | wa-ṣaḥāʾifi ]]
+
+[[ وَالِدِينَا | our parents | wālidīnā ]] [[ وَالسَّادَاتِ | and the honoured ones | wa-s-sādāti ]] [[ الْحَاضِرِينَ، | who are present, | al-ḥāḍirīna ]]
+
+[[ وَوَالِدِيهِمْ | and their parents | wa-wālidīhim ]] [[ عُمَّ | encompass | ʿumma ]] [[ الْجَمِيعُ | everyone | al-jamīʿu ]] [[ بِالرَّحْمَةِ | with mercy | bi-r-raḥmati ]] [[ وَالرِّضْوَانِ، | and pleasure, | wa-r-riḍwāni ]]
+
+[[ وَأَدْخِلْنَا | and admit us | wa-adkhilnā ]] [[ وَإِيَّاهُمْ | and them | wa-iyyāhum ]] [[ فِي | into | fī ]] [[ فَسِيحِ | the spacious | fasīḥi ]] [[ الْجِنَانِ، | Gardens, | al-jināni ]]
+
+[[ يَا | O | yā ]] [[ حَنَّانُ | Most Compassionate | ḥannānu ]] [[ يَا | O | yā ]] [[ مَنَّانُ، | Bestower, | mannānu ]] [[ يَا | O | yā ]] [[ بَدِيعَ | Originator of | badīʿa ]] [[ السَّمَوَاتِ | the heavens | as-samāwāti ]] [[ وَالْأَرْضِ، | and the earth, | wa-l-arḍi ]]
+
+[[ يَا | O | yā ]] [[ ذَا | Possessor | dhā ]] [[ الْجَلَالِ | of Majesty | al-jalāli ]] [[ وَالْإِكْرَامِ. | and Honour. | wa-l-ikrāmi ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Page 10</summary>
 
 - "Allāhumma ijʿal fī ṣaḥāʾifinā wa-ṣaḥāʾifi wālidīnā…" → no source found
 - "Yā mannānu, yā badīʿa s-samāwāti wa-l-arḍ, yā dhā l-jalāli wa-l-ikrām" → Sunan Abī Dāwūd 1495 (ṣaḥīḥ)
@@ -385,9 +347,26 @@ This is the closing du'a recited at the end of a tahlil gathering compiled by Ha
 
 *🔗 Verify on sunnah.com 〜 [Sunan Abi Dawud 1495](https://sunnah.com/abudawud:1495)*
 
----
+</details>
 
-**📄 Page 11**
+### Page 11
+
+[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ انْقُلْهُمْ | move them | inqulhum ]] [[ مِنْ | from | min ]] [[ ضِيقِ | the narrowness of | ḍīqi ]] [[ الْقَبْرِ | the grave | al-qabri ]] [[ وَاللُّحُودِ، | and the burial niches, | wa-l-luḥūdi ]]
+
+[[ إِلَىٰ | to | ilā ]] [[ جَنَّتِكَ | Your Paradise, | jannatika ]] [[ جَنَّاتِ | the gardens of | jannāti ]] [[ الْخُلُودِ، | eternity, | al-khulūdi ]]
+
+[[ إِلَىٰ | to | ilā ]] [[ ظِلٍّ | a shade | ẓillin ]] [[ مَمْدُودٍ، | extended, | mamdūdin ]] [[ وَمَاءٍ | and water | wa-māʾin ]] [[ مَسْكُوبٍ، | poured out, | maskūbin ]]
+
+[[ وَفَاكِهَةٍ | and fruit | wa-fākihatin ]] [[ كَثِيرَةٍ، | abundant, | kathīratin ]] [[ لَا | not | lā ]] [[ مَقْطُوعَةٍ | cut off | maqṭūʿatin ]] [[ وَلَا | and not | wa-lā ]] [[ مَمْنُوعَةٍ، | forbidden, | mamnūʿatin ]]
+
+[[ وَفُرُشٍ | and couches | wa-furushin ]] [[ مَرْفُوعَةٍ، | raised high, | marfūʿatin ]] [[ مَعَ | with | maʿa ]] [[ الَّذِينَ | those | alladhīna ]] [[ أَنْعَمْتَ | You have favoured, | anʿamta ]] [[ عَلَيْهِمْ، | upon them, | ʿalayhim ]]
+
+[[ مِنَ | from among | mina ]] [[ النَّبِيِّينَ | the prophets | an-nabiyyīna ]] [[ وَالصِّدِّيقِينَ | and the truthful | wa-ṣ-ṣiddīqīna ]] [[ وَالشُّهَدَاءِ | and the martyrs | wa-sh-shuhadāʾi ]] [[ وَالصَّالِحِينَ، | and the righteous, | wa-ṣ-ṣāliḥīna ]]
+
+[[ وَحَسُنَ | and how excellent | wa-ḥasuna ]] [[ أُولَئِكَ | those | ulāʾika ]] [[ رَفِيقًا، | as companions, | rafīqan ]] [[ يَا | O | yā ]] [[ أَرْحَمَ | Most Merciful | arḥama ]] [[ الرَّاحِمِينَ. | of the merciful. | ar-rāḥimīna ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Page 11</summary>
 
 - "Allāhumma inqulhum min ḍīqi l-qabri wa-l-luḥūd, ilā jannatika jannāti l-khulūd" → wording not matched to a source
 - "Ilā ẓillin mamdūdin, wa-māʾin maskūbin, wa-fākihatin kathīratin … wa-furushin marfūʿah" → Qurʾān 56:30-34
@@ -401,9 +380,34 @@ This is the closing du'a recited at the end of a tahlil gathering compiled by Ha
 
 <iframe src="https://quranwbw.com/4/69" width="100%" height="500px" title="QuranWBW Embed" style="border:none;"></iframe>
 
+</details>
+
+### Page 12
+
+[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ أَنْزِلِ | send down | anzili ]] [[ الرَّحْمَةَ | mercy | ar-raḥmata ]] [[ وَالْمَغْفِرَةَ | and forgiveness | wa-l-maghfirata ]] [[ وَالشَّفَاعَةَ | and intercession | wa-sh-shafāʿata ]] [[ عَلَىٰ | upon | ʿalā ]] [[ أَهْلِ | the people of | ahli ]] [[ الْقُبُورِ، | the graves, | al-qubūri ]]
+
+[[ مِنَ | among | mina ]] [[ الْمُسْلِمِينَ | the Muslim men | al-muslimīna ]] [[ وَالْمُسْلِمَاتِ | and Muslim women | wa-l-muslimāti ]] [[ وَالْمُؤْمِنِينَ | and believing men | wa-l-muʾminīna ]] [[ وَالْمُؤْمِنَاتِ، | and believing women, | wa-l-muʾmināti ]]
+
+[[ ارْفَعْ | raise | irfaʿ ]] [[ لَهُمُ | for them | lahumu ]] [[ الدَّرَجَاتِ، | the ranks, | ad-darajāti ]] [[ وَكَفِّرْ | and expiate | wa-kaffir ]] [[ عَنْهُمُ | from them | ʿanhumu ]] [[ السَّيِّئَاتِ، | the evil deeds, | as-sayyiʾāti ]] [[ وَضَاعِفْ | and multiply | wa-ḍāʿif ]] [[ لَهُمُ | for them | lahumu ]] [[ الْحَسَنَاتِ، | the good deeds, | al-ḥasanāti ]]
+
+[[ وَأَدْخِلْهُمُ | and admit them | wa-adkhilhumu ]] [[ الْجَنَّةَ | into Paradise | al-jannata ]] [[ مَعَ | with | maʿa ]] [[ الْآبَاءِ | the fathers | al-ābāʾi ]] [[ وَالْأُمَّهَاتِ | and the mothers | wa-l-ummahāti ]]
+
 ---
 
-**📄 Page 12**
+[[ يَا | O | yā ]] [[ أَيَّتُهَا | you | ayyatuhā ]] [[ النَّفْسُ | soul | an-nafsu ]] [[ الْمُطْمَئِنَّةُ، | at peace, | al-muṭmaʾinnatu ]] [[ ارْجِعِي | return | irjiʿī ]] [[ إِلَىٰ | to | ilā ]] [[ رَبِّكِ | your Lord | rabbiki ]] [[ رَاضِيَةً | well-pleased | rāḍiyatan ]] [[ مَرْضِيَّةً، | and pleasing to Him, | marḍiyyatan ]]
+
+[[ فَادْخُلِي | so enter | fa-dkhulī ]] [[ فِي | among | fī ]] [[ عِبَادِي، | My servants, | ʿibādī ]] [[ وَادْخُلِي | and enter | wa-dkhulī ]] [[ جَنَّتِي | My Paradise | jannatī ]] [[﴿٣٠﴾]]
+
+[[ اللَّهُمَّ | O Allah | allāhumma ]] [[ لَا | do not | lā ]] [[ تَحْرِمْنَا | deprive us of | taḥrimnā ]] [[ أَجْرَهُمْ، | their reward, | ajrahum ]] [[ وَلَا | and do not | wa-lā ]] [[ تَفْتِنَّا | put us to trial | taftinnā ]] [[ بَعْدَهُمْ، | after them, | baʿdahum ]] [[ وَاغْفِرْ | and forgive | wa-ghfir ]] [[ لَنَا | us | lanā ]] [[ وَلَهُمْ | and them | wa-lahum ]]
+
+---
+
+[[ رَبَّنَا | our Lord | rabbanā ]] [[ اغْفِرْ | forgive | ighfir ]] [[ لَنَا | us | lanā ]] [[ وَلِإِخْوَانِنَا | and our brothers | wa-li-ikhwāninā ]] [[ الَّذِينَ | who | alladhīna ]] [[ سَبَقُونَا | preceded us | sabaqūnā ]] [[ بِالْإِيمَانِ، | in faith, | bi-l-īmāni ]]
+
+[[ وَلَا | and do not | wa-lā ]] [[ تَجْعَلْ | put | tajʿal ]] [[ فِي | in | fī ]] [[ قُلُوبِنَا | our hearts | qulūbinā ]] [[ غِلًّا | any resentment | ghillan ]] [[ لِلَّذِينَ | toward those who | lilladhīna ]] [[ آمَنُوا | believe, | āmanū ]] [[ رَبَّنَا | our Lord, | rabbanā ]] [[ إِنَّكَ | You | innaka ]] [[ رَءُوفٌ | are Kind | raʾūfun ]] [[ رَحِيمٌ | and Merciful | raḥīmun ]] [[﴿١٠﴾]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Page 12</summary>
 
 - "Allāhumma anzili r-raḥmata wa-l-maghfirata wa-sh-shafāʿata ʿalā ahli l-qubūr" → no source found
 - "Irfaʿ lahumu d-darajāt … wa-adkhilhumu l-jannata maʿa l-ābāʾi wa-l-ummahāt" → no source found

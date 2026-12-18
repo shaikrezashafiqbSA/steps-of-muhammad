@@ -23,8 +23,8 @@ right-orb-compact: ۞۞۞
 
 [[وَأَنْتَ|and You|wa-anta]] [[تَجْعَلُ|make|tajʿalu]] [[الْحَزْنَ|the difficulty / sorrow|l-ḥazna]] [[إِذَا|when|idhā]] [[شِئْتَ|You will|shiʾta]] [[سَهْلًا|easy.|sahlan.]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Hisn al-Muslim 139 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ḥiṣn al-Muslim 139**
 

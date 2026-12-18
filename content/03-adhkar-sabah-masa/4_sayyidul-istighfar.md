@@ -14,7 +14,6 @@ right-orb-compact: ۞۞۞
 
 The Prophet ﷺ said: "The most superior way of asking for forgiveness from Allah is to say:
 
-
 ## 📜✨ Du'a
 
 [[اللَّهُمَّ|O Allah,|allāhumma]] [[أَنْتَ|You are|anta]] [[رَبِّي|my Lord,|rabbī]]
@@ -33,14 +32,8 @@ The Prophet ﷺ said: "The most superior way of asking for forgiveness from Alla
 
 [[فَاغْفِرْ|so forgive|fa-ghfir]] [[لِي|me,|lī]] [[فَإِنَّهُ|for indeed|fa-innahū]] [[لاَ|none|lā]] [[يَغْفِرُ|forgives|yaghfiru]] [[الذُّنُوبَ|sins|dh-dhunūba]] [[إِلاَّ|except|illā]] [[أَنْتَ|You.|anta.]]
 
-## {{ Hikmah | @hikmah }}
-
-If somebody recites it during the *day* with **firm faith** in it, and dies on the same day before the evening, *he will be from the people of Paradise*; 
-
-and if somebody recites it at *night* with **firm faith** in it, and dies before the morning, *he will be from the people of Paradise.*
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Ṣaḥīḥ al-Bukhārī 6306 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ al-Bukhārī 6306**
 
@@ -61,3 +54,9 @@ and if somebody recites it at *night* with **firm faith** in it, and dies before
 *🔗 Verify on sunnah.com 〜 [Sahih al-Bukhari 6306](https://sunnah.com/bukhari:6306)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[وَمَنْ|And whoever|wa-man]] [[قَالَهَا|says it|qālahā]] [[مِنَ|during|mina]] [[النَّهَارِ|the day|n-nahāri]] [[مُوقِنًا|with firm faith|mūqinan]] [[بِهَا،|in it,|bihā,]] [[فَمَاتَ|and dies|fa-māta]] [[مِنْ|on|min]] [[يَوْمِهِ|that day of his|yawmihī]] [[قَبْلَ|before|qabla]] [[أَنْ|that|an]] [[يُمْسِيَ،|he reaches evening,|yumsiya,]] [[فَهُوَ|then he is|fa-huwa]] [[مِنْ|from|min]] [[أَهْلِ|the people of|ahli]] [[الْجَنَّةِۖ|Paradise;|l-jannati;]]
+
+[[وَمَنْ|and whoever|wa-man]] [[قَالَهَا|says it|qālahā]] [[مِنَ|during|mina]] [[اللَّيْلِ|the night|l-layli]] [[وَهْوَ|while he is|wa-huwa]] [[مُوقِنٌ|firmly believing|mūqinun]] [[بِهَا،|in it,|bihā,]] [[فَمَاتَ|and dies|fa-māta]] [[قَبْلَ|before|qabla]] [[أَنْ|that|an]] [[يُصْبِحَ،|he reaches morning,|yuṣbiḥa,]] [[فَهُوَ|then he is|fa-huwa]] [[مِنْ|from|min]] [[أَهْلِ|the people of|ahli]] [[الْجَنَّةِ.|Paradise.|l-jannati.]]

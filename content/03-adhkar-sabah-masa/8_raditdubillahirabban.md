@@ -23,8 +23,8 @@ It was narrated that Thawbān (raḍiyallāhu ʿanhu) said: The Messenger of All
 
 [[وَبِمُحَمَّدٍ|and with Muhammad (ﷺ)|wa-bi-muḥammadin]] [[نَبِيًّا|as (my) Prophet.|nabiyyan.]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Jāmiʿ at-Tirmidhī 3389 (Ḥasan)</summary>
 
 **Ḥadīth ✦ Jāmiʿ at-Tirmidhī 3389**
 
@@ -43,3 +43,7 @@ It was narrated that Thawbān (raḍiyallāhu ʿanhu) said: The Messenger of All
 *🔗 Verify on sunnah.com 〜 [Jāmiʿ at-Tirmidhī 3389](https://sunnah.com/tirmidhi:3389)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[كَانَ|it is|kāna]] [[حَقًّا|a duty|ḥaqqan]] [[عَلَى|upon|ʿalā]] [[ٱللَّهِ|Allah|llāhi]] [[أَنْ|that|an]] [[يُرْضِيَهُۥ|He please him.|yurḍiyahū.]]

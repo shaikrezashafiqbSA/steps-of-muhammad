@@ -102,7 +102,7 @@ const SOM_DEFAULT_PLAN = {
     'content/02-salah/03-after/tasbih-33-33-34.md'
   ],
   'fajr.between': [
-    { set: 'sabah-sandwich' },
+    { set: 'sabah-set' },
   ],
 
   // ── Shurūq → Ẓuhr: Ḍuḥā and the working day ────────────
@@ -123,7 +123,6 @@ const SOM_DEFAULT_PLAN = {
 
   // ── ʿAṣr → Maghrib: the evening adhkār ─────────────────
   'asr.between': [
-    { set: 'sabah-sandwich' },
-    'content/01-dua/05-quran-in-heart/memoriser.md'
+    { set: 'masa-set' },
   ],
 };

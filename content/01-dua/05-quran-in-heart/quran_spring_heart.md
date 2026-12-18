@@ -57,14 +57,8 @@ It was said: “O Messenger of Allah, shall we learn it?” He said:
 
 > *“Yes, it is fitting for the one who hears it to learn it.”*
 
-## {{ Hikmah | @hikmah }}
-
-*Except that Allah will remove his grief and sadness and replace it with joy."* 
-
-[[إِلَّا|except that|illā]] [[أَذْهَبَ|He removes|adhhaba]] [[اللَّهُ|Allah|llāhu]] [[هَمَّهُ|his anxiety|hammahu]] [[وَحُزْنَهُ|and his grief|wa-ḥuznahu]] [[وَأَبْدَلَهُ|and replaces for him|wa-abdalahu]] [[مَكَانَهُ|in its place|makānahu]] [[فَرَجًا|joy|farajan]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Musnad Aḥmad 3712 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Musnad Aḥmad 3712**
 
@@ -103,6 +97,10 @@ It was said: “O Messenger of Allah, shall we learn it?” He said:
 *🔗 Verify on [sunnah.com 〜 Hisn al-Muslim 120](https://sunnah.com/hisn:120) • [dorar.net - Musnad Aḥmad 3712](https://dorar.net/hadith/sharh/116355)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[إِلَّا|except that|illā]] [[أَذْهَبَ|He removes|adhhaba]] [[اللَّهُ|Allah|llāhu]] [[هَمَّهُ|his anxiety|hammahu]] [[وَحُزْنَهُ|and his grief|wa-ḥuznahu]] [[وَأَبْدَلَهُ|and replaces for him|wa-abdalahu]] [[مَكَانَهُ|in its place|makānahu]] [[فَرَجًا|joy|farajan]]
 
 <details>
 <summary>📺 Why this Du'a? (Recommended context video) </summary>

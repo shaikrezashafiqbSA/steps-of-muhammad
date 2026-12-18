@@ -42,8 +42,8 @@ In the Islamic traditions of Singapore, Malaysia, and Indonesia (predominantly f
 
 [[تَبَارَكْتَ|Blessed are You,|tabārakta]] [[رَبَّنَا|our Lord,|rabbanā]] [[وَتَعَالَيْتَ|and Exalted,|wa-taʿālayta,]] [[يَا|O|yā]] [[ذَا|Possessor of|dhā]] [[الْجَلَالِ|Majesty|l-jalāli]] [[وَالْإِكْرَامِ|and Honor.|wa-l-ikrāmi.]]
 
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Muslim 591 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Ṣaḥīḥ Muslim 591**
 

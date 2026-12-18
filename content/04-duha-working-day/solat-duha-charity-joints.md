@@ -65,18 +65,8 @@ Saying *SubhanAllah*, *Alhamdulillah*, *Allahu Akbar*, spreading good, or cleari
 [[ مِنَ | from | mina ]]
 [[ الضُّحَى | the forenoon | d-duḥā ]]
 
-## {{ Hikmah | @hikmah }}
-
-[[ وَيُجْزِئُ | And it suffices | wa-yujzi'u ]]
-[[ مِنْ | from | min ]]
-[[ ذَلِكَ | that | dhālika ]]
-[[ رَكْعَتَانِ | two cycles | rakʿatāni ]]
-[[ يَرْكَعُهُمَا | he performs them | yarkaʿuhumā ]]
-[[ مِنَ | from | mina ]]
-[[ الضُّحَى | the forenoon | d-duḥā ]]
-
-<details>
-<summary>📜🔎 What is the {{ Dalīl | دَلِيل 〜 the textual evidence (Qurʾān or ḥadīth) a ruling or practice rests on }}? </summary>
+<details data-dalil>
+<summary>📜 Dalīl · Riyāḍ aṣ-Ṣāliḥīn 1140 (Ṣaḥīḥ)</summary>
 
 **Ḥadīth ✦ Riyāḍ aṣ-Ṣāliḥīn 1140**
 
@@ -103,3 +93,7 @@ As above
 *🔗 Verify on sunnah.com 〜 [Riyad as-Salihin 1140](https://sunnah.com/riyadussalihin:1140)*
 
 </details>
+
+## {{ Hikmah | @hikmah }}
+
+[[ وَيُجْزِئُ | And it suffices | wa-yujzi'u ]] [[ مِنْ | from | min ]] [[ ذَلِكَ | that | dhālika ]] [[ رَكْعَتَانِ | two cycles | rakʿatāni ]] [[ يَرْكَعُهُمَا | he performs them | yarkaʿuhumā ]] [[ مِنَ | from | mina ]] [[ الضُّحَى | the forenoon | d-duḥā ]]
