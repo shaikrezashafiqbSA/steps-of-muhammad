@@ -208,7 +208,7 @@ narrator: [Companion name with honorific (raḍiyallāhu ʿanhu)]
 collection: [Canonical collection name with macrons]
 book: Book [N] · [Book title]
 hadith: [Hadith number]
-grade: [Quranic Scripture | sahih | hasan | daif | mawdu | mutawatir | ijazah | unknown]
+grade: [Quranic Scripture | sahih | hasan | daif | mawdu | mutawatir | amalan | unknown]
 left-orb: [📖 Display text for left pill]
 right-orb: [🟢✦✦✦ Display text for right pill]
 right-orb-color: #28a745 (optional hex color override)
@@ -241,7 +241,7 @@ verify: https://sunnah.com/...
 | `mawdu` or `mawḍūʿ` | 🔴 Crimson |
 | `mutawatir` or `mutawātir` | 🟢 Deep green |
 | starts with `Qur` | 🔷 Teal |
-| `ijazah` (written `Qobiltu Ijazah`: a scholar's work, not Qurʾān or ḥadīth) | 🟣 Plum |
+| `amalan` (written `Amalan`: a scholar's work, not Qurʾān or ḥadīth) | 🟣 Plum |
 | (none match) | ⚪ Neutral cream |
 
 **Advanced overrides** 〜 custom colors, explicit compact form, and rank-pips, for when the defaults don't fit:
@@ -798,7 +798,7 @@ Use for: Practices from kitab kuning, Ḥaḍramī midwifery, Malay/Indonesian f
 
 Same structure as W2 (inline drawers) but with critical additions:
 
-- **Honest meta-card** 〜 `grade: ijazah` with `right-orb: Qobiltu Ijazah` when it comes from a named scholar or teacher, otherwise `grade: unknown`; `collection: Kitab kuning compilation` or `Ḥaḍramī Yemeni tradition`
+- **Honest meta-card** 〜 `grade: amalan` with `right-orb: Amalan` when it comes from a named scholar or teacher, otherwise `grade: unknown`; `collection: Kitab kuning compilation` or `Ḥaḍramī Yemeni tradition`
 - **Preserved original-language instructions** (italic + em-dash translation): `**Instruction:** *Setiap lepas sholat sambil memegang pusar baca do'a ini.* 〜 After every prayer, while gently touching the navel, recite this duʿā.`
 - **Contestation flags where needed:**
   > ⚠️ **Note on authenticity:** The phrase "Yā Ḥannā waladat Maryam..." is a folk supplication popular in Yemeni traditions but is not from authentic ḥadīth. Direct address to deceased persons for assistance is contested by reputable scholars; the safer practice is to address all petitions to Allah alone, omitting this line.

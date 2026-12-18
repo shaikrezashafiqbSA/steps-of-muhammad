@@ -3,11 +3,11 @@ narrator:
 collection: At-Tadhkīr al-Muṣṭafā li Awlād al-Muṣṭafā wa Ghayrihim
 book: Page 158
 hadith:
-grade: ijazah
+grade: amalan
 grade-comment: Ba'Alawī amal, no grade stated by the source
 left-orb: At-Tadhkīr al-Muṣṭafā p. 158
 left-orb-compact: 🕌
-right-orb: Qobiltu Ijazah
+right-orb: Amalan
 right-orb-compact: ✦
 ::
 
@@ -27,7 +27,7 @@ A supplication from the Ba'Alawī tradition of Ḥaḍramawt, recited on **Tuesd
 [[ x 7 ]][[ يَا | O | yā ]] [[ اللَّهُ | Allah | Allāh ]]
 
 <details data-dalil>
-<summary>📜 Dalīl · At-Tadhkīr al-Muṣṭafā p. 158 (Qobiltu Ijazah)</summary>
+<summary>📜 Dalīl · At-Tadhkīr al-Muṣṭafā p. 158 (Amalan)</summary>
 
 > 🔍 **Source pending verification:** This supplication is recorded in a Ba'Alawī text and is attributed to a narration in Musnad al-Firdaus. The wording of that narration and its chain have not been traced.
 

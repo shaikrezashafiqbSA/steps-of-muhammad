@@ -1,9 +1,9 @@
 ::meta
-right-orb: Qobiltu Ijazah
+right-orb: Amalan
 right-orb-compact: ✦
 left-orb: Ustaz Imam Nawawi Makki · Masjid Kampung Siglap
 left-orb-compact: 🕌
-grade: ijazah
+grade: amalan
 ::
 
 # Dua for Pregnancy - The compiled set said after each prayer

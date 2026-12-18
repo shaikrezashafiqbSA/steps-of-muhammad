@@ -3,13 +3,13 @@ narrator: Attributed to Abū al-Dardāʾ (raḍiyallāhu ʿanhu)
 collection: al-Khulāṣah, compiled by Ḥabīb ʿUmar bin Ḥafīẓ
 book: Wird al-Laṭīf of Imam al-Ḥaddād · p. 162 (morning), pp. 294–296 (before Maghrib)
 hadith:
-grade: ijazah
+grade: amalan
 grade-comment: The wording is confirmed in al-Khulāṣah. The ḥadīth report behind it is weak.
 hikmah-source: derived
 hikmah-citation:
 left-orb: al-Khulāṣah · Ḥabīb ʿUmar
 left-orb-compact: 🕌
-right-orb: Qobiltu Ijazah
+right-orb: Amalan
 right-orb-compact: ✦
 ::
 
@@ -28,7 +28,7 @@ This is a du'ā' of tawḥīd, submission to divine decree, and seeking refuge. 
 [[ اللَّهُمَّ | O Allah | Allāhumma ]] [[ إِنِّي | indeed I | innī ]] [[ أَعُوذُ | seek refuge | aʿūdhu ]] [[ بِكَ | in You | bika ]] [[ مِنْ | from | min ]] [[ شَرِّ | the evil | sharri ]] [[ نَفْسِي | of myself | nafsī ]] [[ وَمِنْ | and from | wa-min ]] [[ شَرِّ | the evil | sharri ]] [[ كُلِّ | of every | kulli ]] [[ دَابَّةٍ | creature | dābbatin ]] [[ أَنْتَ | You | anta ]] [[ آخِذٌ | hold | ākhidhun ]] [[ بِنَاصِيَتِهَا | its forelock | bi-nāṣiyatihā ]] [[ إِنَّ | indeed | inna ]] [[ رَبِّي | my Lord | Rabbī ]] [[ عَلَى | is upon | ʿalā ]] [[ صِرَاطٍ | a path | ṣirāṭin ]] [[ مُسْتَقِيمٍ | straight | mustaqīmin ]]
 
 <details data-dalil>
-<summary>📜 Dalīl · al-Khulāṣah, p. 162 (Qobiltu Ijazah)</summary>
+<summary>📜 Dalīl · al-Khulāṣah, p. 162 (Amalan)</summary>
 
 **Wird ✦ al-Khulāṣah, Ḥabīb ʿUmar bin Ḥafīẓ**
 

@@ -426,8 +426,8 @@
     /* The other two categories 〜 off the green ḥadīth scale, so they read as kinds, not grades */
     .grade-quran { background: rgba(31, 111, 120, 0.16); border-left: 3px solid #1F6F78; }
     .grade-quran:hover { background: rgba(31, 111, 120, 0.24); }
-    .grade-ijazah { background: rgba(122, 92, 142, 0.14); border-left: 3px solid #7A5C8E; }
-    .grade-ijazah:hover { background: rgba(122, 92, 142, 0.22); }
+    .grade-amalan { background: rgba(122, 92, 142, 0.14); border-left: 3px solid #7A5C8E; }
+    .grade-amalan:hover { background: rgba(122, 92, 142, 0.22); }
     /* Ungraded 〜 recitals and compilations with no source or scholar traced */
     .grade-wird { background: rgba(200, 230, 180, 0.20); border-left: 3px solid #C8E6B4; }
     .grade-wird:hover { background: rgba(200, 230, 180, 0.32); }
@@ -1946,7 +1946,7 @@
     .qalb-av-hasan { background: #4C9A2A; }
     .qalb-av-daif { background: #ACDF87; color: #1E5631; }
     .qalb-av-quran { background: #1F6F78; }
-    .qalb-av-ijazah { background: #7A5C8E; }
+    .qalb-av-amalan { background: #7A5C8E; }
     .qalb-av-none { background: #B08A4B; }
     .qalb-av-gap { background: transparent; border: 1px dashed #C9852E; color: #C9852E; }
     .qalb-line-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.1rem; }
@@ -2377,7 +2377,7 @@
     //     Qurʾān  "quran"
     //     Ḥadīth  "sahih" | "hasan" | "daif" 〜 greens, darker =
     //             higher-confidence transmission
-    //     Qobiltu Ijazah  "ijazah" 〜 a scholar's work (Ḥabīb ʿUmar …),
+    //     Amalan  "amalan" 〜 a scholar's work (Ḥabīb ʿUmar …),
     //             received from them; not Qurʾān or ḥadīth
     //   A card with no `grade` (no source or scholar traced) gets the palest tint (`grade-wird`). Rows with a `type` (family, overview, set, note) are
     //   left fully uncoloured.
@@ -2387,7 +2387,7 @@
       sahih: 'grade-sahih',
       hasan: 'grade-hasan',
       daif: 'grade-daif',
-      ijazah: 'grade-ijazah'
+      amalan: 'grade-amalan'
     };
 
     function getItemPrefix(type) {
@@ -2501,7 +2501,7 @@
           <span class="swatch"><span class="dot" style="background:#1E5631"></span>Ṣaḥīḥ</span>
           <span class="swatch"><span class="dot" style="background:#4C9A2A"></span>Ḥasan</span>
           <span class="swatch"><span class="dot" style="background:#ACDF87"></span>Ḍaʿīf</span>
-          <span class="swatch"><span class="dot" style="background:#7A5C8E"></span>Qobiltu Ijazah</span>
+          <span class="swatch"><span class="dot" style="background:#7A5C8E"></span>Amalan</span>
           <span class="swatch"><span class="dot" style="background:#C8E6B4"></span>Wird / Ungraded</span>
         </div>`;
 
