@@ -19,7 +19,7 @@
      last digit   v1.0.0 → v1.0.1   cards, wording, small fixes
      middle digit v1.0 → v1.1.0     a new feature
      first digit  v1 → v2.0.0       a big redesign */
-const VERSION = 'v1.0.2';
+const VERSION = 'v1.1.0';
 const SHELL_CACHE = `shell-${VERSION}`;
 const RUNTIME_CACHE = `runtime-${VERSION}`;
 const CDN_CACHE = `cdn-${VERSION}`;
@@ -40,6 +40,9 @@ const PRECACHE = [
   './web/plan-ui.js',
   './web/qalb-data.js',
   './web/qalb-ui.js',
+  './web/dua-match.js',
+  './web/dua-check-ui.js',
+  './web/dua-index.json',
   './web/card-sheet.js',
   './web/hijri-data.js',
   './web/hijri.js',

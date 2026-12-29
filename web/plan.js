@@ -293,27 +293,51 @@
     return scored.sort((a, b) => b.score - a.score).map(s => s.row);
   }
 
+  // A set's rows without the cards locked by the Grades filter, and how many
+  // were left out. A heading whose cards are all locked goes too.
+  function openItems(list) {
+    const locked = somLockTest();
+    const kept = (list || []).filter(i => {
+      if (!i || i.type === 'family') return !!i;
+      const path = cardPath(String(i.path || '').replace(/^\.\.\//, '')) || i.path;
+      const hit = libraryItem(path);
+      return !locked(hit && hit.item, path);
+    });
+    const cards = rows => rows.filter(i => i && i.type !== 'family').length;
+    return {
+      items: kept.filter((i, n) => i.type !== 'family' || (kept[n + 1] && kept[n + 1].type !== 'family')),
+      skipped: cards(list || []) - cards(kept)
+    };
+  }
+
   // ── Reading a slot as a sequence of cards ──────────────
-  // Same shape render.html builds collection pages from.
+  // Same shape render.html builds collection pages from. Cards locked by the
+  // Grades filter are left out and counted in `skipped`.
   function asCollection(slotId) {
     const def = SLOT_DEFS[slotId];
     if (!def) return null;
     const items = [];
+    let skipped = 0;
+    const addOpen = (list) => {
+      const o = openItems(list);
+      items.push(...o.items);
+      skipped += o.skipped;
+    };
     entries(slotId).forEach(raw => {
       const r = resolve(raw);
       if (!r) return;
-      if (r.type === 'card') items.push({ label: r.label, path: r.path });
+      if (r.type === 'card') addOpen([{ label: r.label, path: r.path }]);
       else if (r.type === 'set') {
         const s = setById(raw.set);
-        if (s) (s.items || []).forEach(i => items.push(i));
+        if (s) addOpen(s.items);
       } else items.push({ type: 'family', label: r.label + (r.reps ? ' ' + r.reps : ''), icon: '✦' });
     });
-    return { id: 'slot:' + slotId, name: PRAYER_NAME[def.prayer] + ' · ' + def.label, summary: def.hint, items };
+    return { id: 'slot:' + slotId, name: PRAYER_NAME[def.prayer] + ' · ' + def.label, summary: def.hint, items, skipped };
   }
 
   // Prev / next for a card opened from Action view (render.html?file=…&from=<slot>).
   // The sequence is what the reader saw on that prayer's tab: every slot in
-  // order, cards only. Hrefs are relative to web/render.html.
+  // order, cards only, passing over locked ones. Hrefs are relative to web/render.html.
   function cardHref(path, slotId) {
     return '../web/render.html?file=' + encodeURI(path) + '&from=' + encodeURIComponent(slotId);
   }
@@ -322,17 +346,21 @@
     if (/^qalb:/.test(slotId)) return global.SomQalb ? global.SomQalb.contextFor(slotId.slice(5), file) : null;
     const def = SLOT_DEFS[slotId];
     if (!def) return null;
-    const seq = [];
+    let seq = [];
     (BY_PRAYER[def.prayer] || []).forEach(d => {
       entries(d.id).forEach(e => {
         if (e.type !== 'card') return;
         const r = resolve(e);
-        seq.push({ slot: d.id, slotLabel: d.label, path: e.path, label: r.label, gloss: r.gloss, href: cardHref(e.path, d.id) });
+        seq.push({ item: r.item, slot: d.id, slotLabel: d.label, path: e.path, label: r.label, gloss: r.gloss, href: cardHref(e.path, d.id) });
       });
     });
     let i = seq.findIndex(x => x.slot === slotId && x.path === file);
     if (i === -1) i = seq.findIndex(x => x.path === file);
     if (i === -1) return null;
+    const current = seq[i];
+    const locked = somLockTest();
+    seq = seq.filter(x => x === current || !locked(x.item, x.path));
+    i = seq.indexOf(current);
     return {
       prev: i > 0 ? seq[i - 1] : null,
       next: i < seq.length - 1 ? seq[i + 1] : null,
@@ -362,7 +390,7 @@
     slotsFor: prayer => BY_PRAYER[prayer] || [],
     allSlots: () => PRAYER_ORDER.map(p => ({ prayer: p, name: PRAYER_NAME[p], slots: BY_PRAYER[p] || [] })),
     entries, defaultEntries, isCustom, reset, customSlots, resetAll, has, add, removeAt, move, write,
-    resolve, library, sets, setById, suggestionsFor, asCollection, shareText, contextFor,
+    resolve, library, sets, setById, suggestionsFor, openItems, asCollection, shareText, contextFor,
     onChange: fn => listeners.push(fn),
     get version() { return version; }
   };

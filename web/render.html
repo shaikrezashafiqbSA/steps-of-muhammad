@@ -17,7 +17,7 @@
   <meta name="twitter:title" content="Be the Imam: Steps of Muḥammad ﷺ (Nusantara Edition)">
   <meta name="twitter:description" content="Duʿā, dhikr and ṣalāh, recited word-by-word with full sourcing. Works offline.">
   <meta name="twitter:image" content="../assets/icons/icon-512.png">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="85d3d3cd-19ba-4195-aaa9-1407d18fef4c"></script>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="85d3d3cd-19ba-4195-aaa9-1407d18fef4c" data-domains="shaikrezashafiqbsa.github.io"></script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 
@@ -173,7 +173,7 @@
     /* ════════════════════════════════════════════════
        TOP BAR (v5)
        Always there, never collapses: source bubble on the left,
-       the card's title in the centre, authenticity on the right.
+       authenticity on the right. The title is the card's own H1.
        Long bubbles wrap to two lines, then trim with an ellipsis.
        Author controls colors via ::meta color fields.
        ════════════════════════════════════════════════ */
@@ -186,7 +186,7 @@
       left: 0;
       right: 0;
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       align-items: center;
       gap: 0.6rem;
       min-height: calc(3.1rem + env(safe-area-inset-top, 0px));
@@ -196,15 +196,7 @@
       box-shadow: 0 2px 10px rgba(125, 82, 67, 0.08);
       z-index: 90;
     }
-    .orb-title {
-      grid-column: 2;
-      text-align: center;
-      font-size: 0.86rem;
-      font-weight: 700;
-      line-height: 1.25;
-      color: var(--structural);
-    }
-    .orb-title, .orb .orb-label {
+    .orb .orb-label {
       display: -webkit-box;
       -webkit-box-orient: vertical;
       -webkit-line-clamp: 2;
@@ -227,7 +219,7 @@
     }
     .orb .orb-icon { flex-shrink: 0; }
     .orb-left { grid-column: 1; justify-self: start; }
-    .orb-right { grid-column: 3; justify-self: end; }
+    .orb-right { grid-column: 2; justify-self: end; }
 
     .orb-left {
       background: rgba(255, 251, 241, 0.92);
@@ -260,7 +252,6 @@
         --orb-padding-x: 0.65rem;
       }
       .orb-corner-wrap { gap: 0.4rem; padding-left: 0.5rem; padding-right: 0.5rem; }
-      .orb-title { font-size: 0.74rem; }
       .orb { letter-spacing: 0; }
       .orb .orb-icon:not(:last-child) { display: none; }   /* the words matter more than the icon here */
     }
@@ -2454,14 +2445,6 @@
       if (h1) document.title = h1.textContent + ' · ' + APP_META.short;
       if (orbTarget) {
         orbTarget.innerHTML = metaCardHTML;
-        if (h1) {
-          // the bar takes the name only: "Name - what it gives" → "Name"
-          const t = document.createElement('span');
-          t.className = 'orb-title';
-          t.textContent = h1.textContent.split(/\s+[-–—〜]\s+/)[0].trim();
-          t.title = h1.textContent.trim();
-          orbTarget.appendChild(t);
-        }
         orbTarget.style.display = orbTarget.children.length ? '' : 'none';
       }
       window._cardMeta = meta || null;
@@ -2562,6 +2545,10 @@
         });
 
         window.addEventListener('message', (e) => {
+          // Only our own preview page may send markdown in: it is drawn as HTML.
+          // Opened straight from disk, pages have no usable origin to compare.
+          if (e.source !== window.parent) return;
+          if (location.protocol !== 'file:' && e.origin !== location.origin) return;
           if (e.data && e.data.type === 'som-focus') { focusLine(e.data.line, true); return; }
           if (!e.data || e.data.type !== 'som-preview') return;
           const y = window.scrollY;
@@ -2596,7 +2583,7 @@
           const cols = JSON.parse(localStorage.getItem('som-collections') || '[]');
           const slotId = params.get('slot');
           const qalbId = params.get('qalb');
-          const col = qalbId
+          let col = qalbId
             ? (window.SomQalb ? SomQalb.asCollection(qalbId) : null)
             : slotId
             ? (window.SomPlan ? SomPlan.asCollection(slotId) : null)
@@ -2605,11 +2592,19 @@
             target.innerHTML = `<p style="color: var(--accent-crimson);">⚠️ Collection not found. <a href="../index.html">Back to home</a>.</p>`;
             return;
           }
+          // A set skips the reader's locked cards, as a slot does. Qalb pages never lock.
+          if (!qalbId && !slotId && window.SomPlan) col = Object.assign({}, col, SomPlan.openItems(col.items));
           // Set items take bare content paths; tolerate a pasted
           // "web/render.html?file=" wrapper rather than fetching this page.
           const items = (Array.isArray(col.items) ? col.items : []).map(it =>
             it && it.path ? Object.assign({}, it, { path: it.path.replace(/^(\.\.\/)?(web\/)?render\.html\?file=/, '') }) : it);
           const realItems = items.filter(it => it && it.type !== 'family');
+          const skippedText = col.skipped
+            ? `🔒 ${col.skipped} locked card${col.skipped === 1 ? '' : 's'} skipped by your Grades filter.` : '';
+          if (!realItems.length && col.skipped) {
+            target.innerHTML = `<p class="embed-status">${skippedText} Go back and tick more grades, or slide a card open, to read it here.</p>`;
+            return;
+          }
           if (!realItems.length) {
             target.innerHTML = `<p class="embed-status">Nothing in here yet. Open <a href="../index.html">Action view</a> and tap <strong>✎ Edit</strong> to fill this slot.</p>`;
             return;
@@ -2628,6 +2623,7 @@
           renderCard(
             `# ${col.name || 'Collection'}\n\n` +
             (col.summary ? `*${col.summary}*\n\n` : (col.note ? `*${col.note}*\n\n` : '')) +
+            (skippedText ? skippedText + '\n\n' : '') +
             moreLine +
             items.map(link).join('\n\n') + '\n');
           buildCollectionProgress(target);

@@ -151,6 +151,7 @@ const VAULT_NAVIGATION_TREE = [
       { label: "The Chief of Seeking Forgiveness - Say it with certainty and you are of Jannah", gloss: "Sayyid al-Istighfār", path: "web/render.html?file=content/03-adhkar-sabah-masa/4_sayyidul-istighfar.md", num: "6", ref: "Bukhārī 6306", grade: "sahih", time: ["day-fajr-post", "day-asr-post"] },
       { label: "The Words He ﷺ Never Abandoned - Complete well-being, morning and evening", gloss: "Allāhumma Innī Asʾaluka-l-ʿĀfiyah", path: "web/render.html?file=content/03-adhkar-sabah-masa/never-abandoned.md", num: "7", ref: "Ibn Mājah 3871 · Abū Dāwūd 5074", grade: "sahih", time: ["day-fajr-post", "day-asr-post"] },
       { label: "Duʿāʾ of Fāṭimah - Entrust every affair to the Ever-Living", gloss: "Yā Ḥayyu Yā Qayyūm", path: "web/render.html?file=content/03-adhkar-sabah-masa/6_ya-hayyu-ya-qayyum.md", num: "8", ref: "Ḥiṣn 88 · Nasāʾī al-Kubrā 10330", grade: "sahih", time: ["day-fajr-post", "day-asr-post"] },
+      { label: "Untangle from Debts and remove anxiety - When entangled in cares and debts", gloss: "Allāhumma innī aʿūdhu bika mina-l-hammi wa-l-ḥazan", path: "web/render.html?file=content/03-adhkar-sabah-masa/5b-hammi-wal-hazan.md", num: "9", ref: "Abū Dāwūd 1555", grade: "daif", time: ["day-fajr-post", "day-asr-post"] },
       { label: "Refuge from Anxiety, Grief and Debt - And the domination of men", gloss: "Allāhumma Innī Aʿūdhu bika mina-l-Hammi", path: "web/render.html?file=content/03-adhkar-sabah-masa/5-hammi-wal-hazan.md", num: "10", ref: "Bukhārī 2893", grade: "sahih", time: ["day-fajr-post", "day-asr-post"] },
       { label: "Body, Hearing, Sight - Refuge from disbelief and destitution", gloss: "Allāhumma ʿĀfinī fī Badanī", path: "web/render.html?file=content/03-adhkar-sabah-masa/7_body-hearing-sight.md", num: "11", ref: "Abū Dāwūd 5090", reps: "×3", grade: "hasan", time: ["day-fajr-post", "day-asr-post"] },
       { label: "Contentment with Allah, Islam and the Prophet ﷺ - Jannah made binding", gloss: "Raḍītu billāhi Rabbā", path: "web/render.html?file=content/03-adhkar-sabah-masa/8_raditdubillahirabban.md", num: "12", ref: "Tirmidhī 3389", reps: "×3", grade: "hasan", time: ["day-fajr-post", "day-asr-post"] },
@@ -320,7 +321,7 @@ const PRESET_COLLECTIONS = [
       { label: "Do Not Let Our Hearts Deviate - The ayah he ﷺ would follow up with", path: "content/01-dua/03-steadfastness/la-tuzigh-qulubana.md" },
       { label: "Good in This World and the Next - The dua he ﷺ said most often", path: "content/01-dua/02-asking-allah/rabbana-atina-fid-dunya.md" },
       { label: "Duʿāʾ of Fāṭimah - Entrust every affair to the Ever-Living", path: "content/03-adhkar-sabah-masa/6_ya-hayyu-ya-qayyum.md" },
-      { label: "Untangle from Debts and remove anxiety", path: "content/03-adhkar-sabah-masa/5b-hammi-wal-hazan.md" },
+      { label: "Untangle from Debts and remove anxiety - When entangled in cares and debts", path: "content/03-adhkar-sabah-masa/5b-hammi-wal-hazan.md" },
       { label: "Body, Hearing, Sight - Refuge from disbelief and destitution", path: "content/03-adhkar-sabah-masa/7_body-hearing-sight.md" },
       { label: "Contentment with Allah, Islam and the Prophet ﷺ - Jannah made binding", path: "content/03-adhkar-sabah-masa/8_raditdubillahirabban.md" },
 
@@ -362,7 +363,7 @@ const PRESET_COLLECTIONS = [
       { label: "Do Not Let Our Hearts Deviate - The ayah he ﷺ would follow up with", path: "content/01-dua/03-steadfastness/la-tuzigh-qulubana.md" },
       { label: "Good in This World and the Next - The dua he ﷺ said most often", path: "content/01-dua/02-asking-allah/rabbana-atina-fid-dunya.md" },
       { label: "Duʿāʾ of Fāṭimah - Entrust every affair to the Ever-Living", path: "content/03-adhkar-sabah-masa/6_ya-hayyu-ya-qayyum.md" },
-      { label: "Untangle from Debts and remove anxiety", path: "content/03-adhkar-sabah-masa/5b-hammi-wal-hazan.md" },
+      { label: "Untangle from Debts and remove anxiety - When entangled in cares and debts", path: "content/03-adhkar-sabah-masa/5b-hammi-wal-hazan.md" },
       { label: "Body, Hearing, Sight - Refuge from disbelief and destitution", path: "content/03-adhkar-sabah-masa/7_body-hearing-sight.md" },
       { label: "Contentment with Allah, Islam and the Prophet ﷺ - Jannah made binding", path: "content/03-adhkar-sabah-masa/8_raditdubillahirabban.md" },
 
@@ -393,6 +394,35 @@ function somParseViewerPath(path) {
 // The ordered, pageable cards of one category.
 function somCategorySequence(node) {
   return node.items.filter(item => somParseViewerPath(item.path));
+}
+
+// ── LOCKED CARDS ─────────────────────────────────────────
+// The reader's Grades filter (set on index.html), shared with the card pages:
+// a card is locked when its grade is unticked and the reader has not slid its
+// row open. Back / Next and "Open in order" pass over locked cards.
+const GRADE_FILTER_DEFAULT = ['quran', 'sahih'];   // ticked until the reader changes it
+const GRADE_FILTER_KEY = 'som-grade-filter';       // localStorage: ticked grades
+const SLID_OPEN_KEY = 'som-slid-open';             // sessionStorage: cards slid open, emptied when index.html loads
+
+function somReadList(storage, key, fallback) {
+  try {
+    const saved = JSON.parse(window[storage].getItem(key));
+    if (Array.isArray(saved)) return saved;
+  } catch (e) { /* private mode or damaged */ }
+  return fallback;
+}
+
+// A test for one card: (menu item or null, its content path) → locked?
+// Same rule as the rows: no grade counts as Ungraded, a `type` row never locks.
+function somLockTest() {
+  const on = new Set(somReadList('localStorage', GRADE_FILTER_KEY, GRADE_FILTER_DEFAULT));
+  const slid = new Set(somReadList('sessionStorage', SLID_OPEN_KEY, []));
+  const known = ['quran', 'sahih', 'hasan', 'daif', 'amalan'];
+  return (item, file) => {
+    if (item && item.type) return false;
+    const grade = item && known.includes(item.grade) ? item.grade : 'wird';
+    return !on.has(grade) && !slid.has(file);
+  };
 }
 
 // Stable anchor for a category, so Home can reopen the accordion it came from.
@@ -510,6 +540,13 @@ function somBuildCardNav() {
   const from = params.get('from');
   const plan = (file && from && window.SomPlan) ? SomPlan.contextFor(from, file) : null;
   const found = plan ? null : (file ? somLocateCard(viewer, file) : null);
+  if (found) {
+    // Pass over locked cards; the open card keeps its place even if locked.
+    const locked = somLockTest();
+    const current = found.seq[found.index];
+    found.seq = found.seq.filter(item => item === current || !locked(item, somParseViewerPath(item.path).file));
+    found.index = found.seq.indexOf(current);
+  }
 
   const prev = plan ? plan.prev : (found && found.index > 0 ? found.seq[found.index - 1] : null);
   const next = plan ? plan.next : (found && found.index < found.seq.length - 1 ? found.seq[found.index + 1] : null);

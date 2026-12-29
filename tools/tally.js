@@ -86,6 +86,10 @@ const md = lines.join('\n') + '\n';
 console.log(`${cards.length} cards, ${inUse.length} in use, ${unused.length} not linked, ${missing.length} broken links (+${glossary.length} glossary entries)`);
 for (const n of Object.keys(SOURCES)) console.log(`  ${n.padEnd(8)} ${cards.filter(c => refs[n].has(c)).length}`);
 if (missing.length) console.log('Broken links:\n  ' + missing.join('\n  '));
+if (!require('./build_index.js').isCurrent()) {
+  console.error('web/dua-index.json is out of date: "Check a dua" cannot see your latest cards. Run: node tools/build_index.js');
+  process.exitCode = 1;
+}
 if (process.argv.includes('--write')) {
   fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'docs/CONTENT_TALLY.md'), md);

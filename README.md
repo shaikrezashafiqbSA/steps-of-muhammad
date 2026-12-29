@@ -185,6 +185,9 @@ We welcome contributions from anyone who shares the commitment to honest provena
 
 | Command | What it does |
 |---|---|
+| `node tools/build_index.js` | Rebuilds web/dua-index.json, the search index behind "Check a duʿā". Run it after changing a card or a Library row; `node tools/tally.js` fails if you forget. |
+| `node --test tests/dua-match.test.js` | Tests the duʿā matcher and its index. |
+| `node tools/check_accuracy.js --write` | Measures the matcher and rewrites docs/CHECKER_RESULTS.md. |
 | `node tools/tally.js --write` | Counts the cards, finds ones no screen links to and links that point nowhere, and rewrites docs/CONTENT_TALLY.md. |
 | `python tools/make_icons.py` | Rebuilds the app icons in assets/icons/. |
 

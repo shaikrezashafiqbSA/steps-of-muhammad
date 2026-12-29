@@ -14,6 +14,16 @@
       }
     } catch (e) { /* private mode: just show it */ }
   </script>
+  <script>
+    // #check=<text> opens "Check a duʿā" filled in. Take the text out of the
+    // address now, before analytics loads, so it is never recorded.
+    (function () {
+      var m = /^#check=([\s\S]*)$/.exec(location.hash);
+      if (!m) return;
+      try { window.SOM_CHECK_TEXT = decodeURIComponent(m[1]); } catch (e) { window.SOM_CHECK_TEXT = m[1]; }
+      history.replaceState(history.state, '', location.pathname + location.search);
+    })();
+  </script>
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#7D5243">
   <meta name="mobile-web-app-capable" content="yes">
@@ -432,25 +442,79 @@
     .grade-wird { background: rgba(200, 230, 180, 0.20); border-left: 3px solid #C8E6B4; }
     .grade-wird:hover { background: rgba(200, 230, 180, 0.32); }
 
-    .grade-legend {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 0.9rem;
-      flex-wrap: wrap;
-      font-size: 9.5px;
-      color: #7A6F6C;
-      letter-spacing: 0.02em;
-      padding: 0 0.5rem 0.35rem;
+    /* The authenticity filter 〜 a small "Grades" button above search and share,
+       showing the ticked colours. It unfolds a slim strip with a checkbox for
+       each grade, which is also the colour key. Rows of an unticked grade shrink
+       to one locked line (LOCKED ROWS, below). */
+    .grade-fab {
+      position: fixed; right: 0.5rem; bottom: 7.3rem; z-index: 55; width: 3.4rem; min-height: 2.75rem; padding: 0.35rem 0;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem;
+      border: 1px solid rgba(176, 138, 75, 0.45); border-radius: 1rem; background: rgba(255, 251, 241, 0.94);
+      box-shadow: 0 4px 14px rgba(125, 82, 67, 0.28); backdrop-filter: blur(6px); cursor: pointer;
+      font-size: 0.62rem; font-weight: 700; line-height: 1.1; color: #7D5243;
     }
-    .grade-legend .swatch {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
+    .grade-fab:hover, .grade-fab[aria-expanded="true"] { border-color: #7D5243; }
+    .grade-fab:focus-visible { outline: 2px solid #7D5243; outline-offset: 2px; }
+    .grade-dots { display: grid; grid-template-columns: repeat(3, 0.5rem); gap: 0.2rem; }
+    .grade-dots i { width: 0.5rem; height: 0.5rem; border-radius: 0.15rem; border: 1px solid #B5AFAA; }
+    .grade-dots i.on { background: var(--grade); border-color: var(--grade); }
+    .grade-filter[hidden] { display: none; }
+    .grade-filter {
+      position: fixed; right: 0.5rem; bottom: 10.6rem; z-index: 55; width: 3.4rem; min-width: 0;
+      margin: 0; padding: 0.25rem 0; border: 1px solid rgba(176, 138, 75, 0.45); border-radius: 1rem;
+      display: flex; flex-direction: column; background: rgba(255, 251, 241, 0.94);
+      box-shadow: 0 4px 14px rgba(125, 82, 67, 0.28); backdrop-filter: blur(6px);
     }
-    .grade-legend .dot {
-      width: 8px; height: 8px; border-radius: 2px; flex-shrink: 0;
+    .grade-chip {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.15rem;
+      min-height: 2.5rem; border-radius: 0.7rem; cursor: pointer; user-select: none;
+      font-size: 0.62rem; font-weight: 600; line-height: 1.1; color: #3A2E2B;
     }
+    .grade-chip input {
+      appearance: none; width: 1.1rem; height: 1.1rem; margin: 0; border-radius: 0.3rem; cursor: pointer; outline: none;
+      border: 2px solid #9A918C; background: transparent; display: grid; place-content: center;
+    }
+    .grade-chip input:checked { border-color: var(--grade); background: var(--grade); }
+    .grade-chip input:checked::before { content: '✓'; font-size: 0.8rem; font-weight: 700; line-height: 1; color: var(--tick); }
+    .grade-chip:not(:has(input:checked)) { color: #6B6260; }
+    .grade-chip:has(input:focus-visible) { outline: 2px solid #7D5243; outline-offset: -2px; }
+    body:is(.plan-sheet-open, .card-sheet-open, .qalb-open) :is(.grade-filter, .grade-fab) { display: none; }
+    /* Too short for a column (a phone on its side): lie it down beside the buttons */
+    @media (max-height: 480px) {
+      .grade-filter { flex-direction: row; width: auto; right: 4.3rem; bottom: 7.3rem; padding: 0 0.25rem; }
+      .grade-chip { width: 3.2rem; }
+    }
+
+    /* LOCKED ROWS 〜 a duʿā whose grade is unticked: its title only, greyed.
+       A tap does nothing; sliding the lock to the right opens the row again.
+       --slide is how far the lock has been dragged (script: LOCKED ROWS). */
+    .row-lock, .row-lock-hint { display: none; }
+    a.is-locked {
+      align-items: center; gap: 0.5rem; min-height: 2.5rem; padding: 0.25rem 0.5rem 0.25rem 0.3rem; overflow: hidden;
+      background: rgba(236, 233, 229, 0.82); border-left: 3px solid #B5AFAA; color: #655D5A;
+      cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+    }
+    a.is-locked:hover { background: rgba(236, 233, 229, 0.95); color: #655D5A; }
+    a.is-locked > *, a.is-locked :is(.item-gloss, .item-meta) { display: none; }
+    a.is-locked > .leading-relaxed { display: block; }
+    a.is-locked .item-name {
+      display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+      font-size: 0.75rem; font-weight: 600; color: inherit; opacity: calc(1 - var(--slid, 0));
+    }
+    a.is-locked > .row-lock {
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0; position: relative; z-index: 1;
+      width: 2.4rem; height: 1.9rem; border-radius: 0.6rem; background: #FFFBF1; color: #655D5A;
+      box-shadow: 0 1px 4px rgba(58, 46, 43, 0.28); transform: translateX(var(--slide, 0px)); transition: transform 0.2s ease;
+    }
+    a.is-locked > .row-lock-hint { display: block; flex-shrink: 0; letter-spacing: -0.05em; color: #857C78; }
+    a.is-locked.is-sliding { cursor: grabbing; }
+    a.is-locked.is-sliding > .row-lock { transition: none; color: #1E5631; }
+    a.is-locked:focus-visible { outline: 2px solid #7D5243; outline-offset: -2px; }
+    a.is-locked.nudge > .row-lock { animation: row-lock-nudge 0.5s ease; }
+    @keyframes row-lock-nudge { 35% { transform: translateX(1.4rem); } 70% { transform: translateX(0); } 85% { transform: translateX(0.4rem); } }
+    a.just-unlocked { animation: row-unlocked 0.35s ease; }
+    @keyframes row-unlocked { from { opacity: 0.3; transform: translateX(0.6rem); } }
+    @media (prefers-reduced-motion: reduce) { a.is-locked.nudge > .row-lock, a.just-unlocked { animation: none; } }
 
     /* Sequence number badge 〜 replaces numbering baked into label text */
     .item-num-badge {
@@ -1387,7 +1451,11 @@
       color: #FFFBF1;
       vertical-align: middle;
     }
-    /* Before / During / After inside the Ṣalāh card. Own classes on purpose:
+    /* Before / During / After inside the Ṣalāh card: headings, not drawers. */
+    .plan-part { margin-bottom: 0.5rem; }
+    .plan-part:last-child { margin-bottom: 0; }
+    .plan-part .plan-slot-tools { padding: 0.4rem 0.2rem 0.2rem; }
+    /* In edit mode they still fold. Own classes on purpose:
        .root-node.active .branch-container and .chevron-icon cascade to every
        descendant and would hold these open and flip their chevrons. */
     .plan-sub { margin-bottom: 0.3rem; }
@@ -1592,7 +1660,7 @@
       .prayer-cell.pc-tahajjud .pc-name { letter-spacing: 0.01em; font-size: 0.5rem; }
     }
     .share-app-btn:hover { background: #7D5243; color: #FFFBF1; transform: translateY(-1px); }
-    body.plan-sheet-open .share-app-btn { display: none; }
+    body.plan-sheet-open .share-app-btn, body.plan-sheet-open #pwa-bar { display: none; }
 
     /* Version + manual update, in the footer */
     .app-ver { margin-top: 0.55rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem; flex-wrap: wrap; text-transform: none; letter-spacing: 0.08em; }
@@ -1972,6 +2040,47 @@
     }
 
     /* ══════════════════════════════════════════════════════
+       CHECK A DUA 〜 web/dua-check-ui.js, inside the plan sheet's frame
+       ══════════════════════════════════════════════════════ */
+    .check-fab { bottom: 4.1rem; }   /* the Share button's height plus a gap */
+    .check-fab:focus-visible, #check-sheet :is(button, a, textarea):focus-visible { outline: 2px solid #7D5243; outline-offset: 2px; }
+    .check-form .plan-sheet-sub { display: block; font-size: 0.8rem; }
+    #check-text {
+      width: 100%; min-height: 6rem; resize: vertical; padding: 0.65rem 0.75rem; border-radius: 10px;
+      border: 1px solid #C9B9A6; background: #FFFBF1; color: #3A2E2B;
+      font-family: 'Inter', 'Amiri', system-ui, sans-serif; font-size: 1rem; line-height: 1.7;
+    }
+    .check-actions { display: flex; gap: 0.5rem; margin-top: 0.5rem; }
+    .check-btn {
+      flex: 1; min-height: 2.75rem; padding: 0.5rem 1rem; border-radius: 10px; border: 1px solid #7D5243;
+      background: transparent; color: #7D5243; font-size: 0.85rem; font-weight: 700; cursor: pointer;
+    }
+    .check-btn-main { background: #7D5243; color: #FFFBF1; }
+    .check-none { display: block; width: 100%; margin-top: 0.2rem; }
+    .check-out { margin-top: 1rem; }
+    .check-note { margin: 0; font-size: 0.85rem; color: #5F5350; }
+    .check-state { display: flex; flex-direction: column; gap: 0.15rem; padding: 0 0 0.8rem; font-size: 0.85rem; line-height: 1.5; color: #3A2E2B; }
+    .check-state strong { font-size: 1rem; color: #7D5243; }
+    .check-card { margin-bottom: 0.8rem; border: 1px solid #E6DCD0; border-radius: 12px; background: #FFFDF8; overflow: hidden; }
+    .check-card-link { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.8rem 0.9rem; color: inherit; text-decoration: none; }
+    .check-card-link:hover .check-card-go { text-decoration: underline; }
+    .check-card-link:focus-visible { outline-offset: -3px !important; border-radius: 12px; }
+    .check-card-title { font-size: 0.95rem; font-weight: 700; line-height: 1.35; }
+    .check-card-gloss { font-size: 0.8rem; font-style: italic; color: #5F5350; }
+    .check-card-src { font-size: 0.78rem; color: #5F5350; }
+    .check-card-go { margin-top: 0.25rem; font-size: 0.82rem; font-weight: 700; color: #7D5243; }
+    .check-words-head { margin: 0; padding: 0.6rem 0.9rem 0; border-top: 1px solid #E6DCD0; font-size: 0.75rem; color: #5F5350; }
+    .check-words { margin: 0; padding: 0.3rem 0.9rem 0.8rem; font-size: 0.9rem; line-height: 1.9; max-height: 11rem; overflow-y: auto; overflow-wrap: anywhere; }
+    .check-words.is-ar { font-family: 'Amiri', 'Scheherazade New', serif; font-size: 1.4rem; line-height: 2; }
+    .check-words mark { background: rgba(172, 223, 135, 0.45); color: #1E5631; border-radius: 4px; padding: 0 0.15rem; }
+    .check-words s { color: #8A3B2A; text-decoration: underline dotted; text-underline-offset: 0.3em; }
+    .check-ask { font-size: 0.85rem; line-height: 1.6; color: #3A2E2B; }
+    .check-ask p { margin: 0 0 0.7rem; }
+    .check-ask .check-btn { width: 100%; }
+    .check-ask-done { margin-top: 0.7rem !important; }
+    .check-ask a { color: #7D5243; font-weight: 700; text-decoration: underline; }
+
+    /* ══════════════════════════════════════════════════════
        CARD SHEET 〜 a card opens over the page it was opened from
        (web/card-sheet.js). The iframe holds the real card page.
        Above the Qalb wheel (75) and the plan sheet (80).
@@ -2039,7 +2148,7 @@
       #compendium-view a::before, #action-view a::before, #qalb a::before { animation: none !important; }
     }
   </style>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="85d3d3cd-19ba-4195-aaa9-1407d18fef4c"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="85d3d3cd-19ba-4195-aaa9-1407d18fef4c" data-domains="shaikrezashafiqbsa.github.io"></script>
 </head>
 <body class="mode-action bg-[#FFFBF1] text-[#3A2E2B] min-h-screen flex flex-col justify-between antialiased selection:bg-[#B08A4B]/30 relative overflow-x-hidden">
 
@@ -2239,6 +2348,19 @@
   </main>
 
 
+  <!-- Authenticity filter: folds behind this button, above the two buttons below -->
+  <div id="grade-filter-host"></div>
+  <button type="button" class="grade-fab" id="grade-fab" aria-expanded="false" aria-controls="grade-filter" title="Choose which grades stay open">
+    <span class="grade-dots" aria-hidden="true"></span>Grades
+  </button>
+
+  <!-- Check a duʿā (web/dua-check-ui.js): a small floating button, just above Share -->
+  <button type="button" class="share-app-btn check-fab" data-check-open aria-haspopup="dialog" title="Check a duʿā you saw online" aria-label="Check a duʿā you saw online">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"></circle><line x1="16.2" y1="16.2" x2="21" y2="21"></line>
+    </svg>
+  </button>
+
   <!-- Share the app: a small floating button, bottom right -->
   <button type="button" id="share-app-btn" class="share-app-btn" title="Share this app" aria-label="Share this app">
     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -2298,6 +2420,9 @@
   </script>
   <script src="web/plan-ui.js"></script>
   <script src="web/qalb-ui.js"></script>
+  <!-- Check a duʿā: paste text, find the closest cards -->
+  <script src="web/dua-match.js"></script>
+  <script src="web/dua-check-ui.js"></script>
   <!-- Cards open in a pop-up sheet over this page (web/card-sheet.js) -->
   <script src="web/card-sheet.js"></script>
   <script>
@@ -2389,6 +2514,157 @@
       daif: 'grade-daif',
       amalan: 'grade-amalan'
     };
+
+    // =========================================================
+    // AUTHENTICITY FILTER
+    //   The reader ticks the grades to keep open; the rest shrink to one
+    //   locked line each (LOCKED ROWS), never hidden. Saved on this device. One floating strip, which is also
+    //   the colour key, serves the Library and Action view. It stays folded
+    //   behind the "Grades" button, so it never covers the cards for long.
+    // =========================================================
+    const GRADE_FILTERS = [
+      { id: 'quran',  label: 'Qurʾān',  color: '#1F6F78' },
+      { id: 'sahih',  label: 'Ṣaḥīḥ',   color: '#1E5631' },
+      { id: 'hasan',  label: 'Ḥasan',   color: '#4C9A2A' },
+      { id: 'daif',   label: 'Ḍaʿīf',   color: '#ACDF87', tick: '#1E5631' },
+      { id: 'amalan', label: 'Amalan',  color: '#7A5C8E' },
+      { id: 'wird',   label: 'Ungraded', color: '#C8E6B4', tick: '#1E5631' }
+    ];
+    // Storage keys and the default live in web/nav-data.js (LOCKED CARDS), which card pages read too.
+    const gradesOn = new Set(somReadList('localStorage', GRADE_FILTER_KEY, GRADE_FILTER_DEFAULT));
+
+    // ── LOCKED ROWS ───────────────────────────────────────
+    // Rows the reader has slid open stay open until the page reloads or
+    // their grade is unticked again. Keyed by card, so a duʿā opened in the
+    // Library is open in Action view too.
+    const slidOpen = new Set();
+    // Card pages read this to know which cards Back / Next may land on.
+    function saveSlidOpen() {
+      try { sessionStorage.setItem(SLID_OPEN_KEY, JSON.stringify([...slidOpen])); } catch (e) { /* private mode */ }
+    }
+    saveSlidOpen();
+    const rowKey = (href) => {
+      const m = /[?&]file=([^&#"]+)/.exec(href || '');
+      if (!m) return href || '';
+      try { return decodeURIComponent(m[1]); } catch (e) { return m[1]; }
+    };
+    const gradeOfRow = row => (GRADE_FILTERS.find(g => row.classList.contains('grade-' + g.id)) || {}).id;
+    const rowLocked = (grade, key) => !!grade && !gradesOn.has(grade) && !slidOpen.has(key);
+
+    function unlockRow(row) {
+      slidOpen.add(rowKey(row.getAttribute('href')));
+      saveSlidOpen();
+      applyGradeFilter();
+      row.classList.add('just-unlocked');
+      row.addEventListener('animationend', () => row.classList.remove('just-unlocked'), { once: true });
+    }
+
+    (function slideToUnlock() {
+      let d = null, slidAt = 0;
+      const lockedRow = e => e.target.closest && e.target.closest('a.is-locked');
+      const reset = () => {
+        if (!d) return;
+        d.row.classList.remove('is-sliding');
+        d.row.style.removeProperty('--slide');
+        d.row.style.removeProperty('--slid');
+        d = null;
+      };
+      document.addEventListener('pointerdown', (e) => {
+        const row = lockedRow(e);
+        if (!row || e.button !== 0 || !e.isPrimary) return;
+        row.classList.remove('nudge');
+        d = { row, id: e.pointerId, x: e.clientX, y: e.clientY, on: false, far: false,
+          track: row.clientWidth - row.querySelector('.row-lock').offsetWidth - 14 };
+      });
+      document.addEventListener('pointermove', (e) => {
+        if (!d || e.pointerId !== d.id) return;
+        const dx = e.clientX - d.x;
+        if (!d.on) {
+          if (Math.abs(e.clientY - d.y) > 10 && Math.abs(e.clientY - d.y) > Math.abs(dx)) { reset(); return; }   // scrolling
+          if (dx < 8) return;
+          d.on = true;
+          d.row.classList.add('is-sliding');
+          try { d.row.setPointerCapture(d.id); } catch (err) { /* pointer already gone */ }
+        }
+        const at = Math.max(0, Math.min(d.track, dx));
+        d.far = at >= d.track * 0.55;
+        d.row.style.setProperty('--slide', at + 'px');
+        d.row.style.setProperty('--slid', Math.min(1, at / d.track).toFixed(2));
+      });
+      document.addEventListener('pointerup', (e) => {
+        if (!d || e.pointerId !== d.id) return;
+        const { row, on, far } = d;
+        reset();
+        if (on) slidAt = Date.now();       // the click that follows a slide is not a tap
+        if (on && far) unlockRow(row);
+      });
+      document.addEventListener('pointercancel', reset);
+      document.addEventListener('dragstart', (e) => { if (lockedRow(e)) e.preventDefault(); });
+
+      // On window, before the card sheet's own click handler (web/card-sheet.js).
+      const onClick = (e) => {
+        if (!(e.target instanceof Element)) return;
+        const row = lockedRow(e);
+        const afterSlide = e.detail > 0 && Date.now() - slidAt < 80;
+        if (!row && !afterSlide) return;
+        e.preventDefault();
+        e.stopPropagation();
+        if (!row || afterSlide || e.type === 'auxclick') return;
+        // No pointer behind it: Enter, or a screen reader, which cannot slide.
+        if (e.detail === 0) { unlockRow(row); return; }
+        row.classList.remove('nudge');
+        void row.offsetWidth;              // restart the animation
+        row.classList.add('nudge');
+        SomPlanUI.toast('Locked by your Grades filter. Slide the lock to open it.');
+      };
+      window.addEventListener('click', onClick, true);
+      window.addEventListener('auxclick', onClick, true);
+    })();
+
+    function applyGradeFilter() {
+      document.querySelectorAll('a[class*="grade-"]').forEach(row => row.classList.toggle('is-locked', rowLocked(gradeOfRow(row), rowKey(row.getAttribute('href')))));
+      document.querySelectorAll('[data-grade-filter]').forEach(box => { box.checked = gradesOn.has(box.dataset.gradeFilter); });
+      document.querySelector('.grade-dots').innerHTML = GRADE_FILTERS.map(g =>
+        `<i style="--grade:${g.color}"${gradesOn.has(g.id) ? ' class="on"' : ''}></i>`).join('');
+    }
+
+    function gradeFilterHTML() {
+      return `<fieldset class="grade-filter" id="grade-filter" hidden aria-label="Authenticity: ticked grades stay open">${GRADE_FILTERS.map(g => `
+          <label class="grade-chip" style="--grade:${g.color};--tick:${g.tick || '#FFFBF1'}"><input type="checkbox" data-grade-filter="${g.id}"${gradesOn.has(g.id) ? ' checked' : ''}>${g.label}</label>`).join('')}
+        </fieldset>`;
+    }
+    document.getElementById('grade-filter-host').innerHTML = gradeFilterHTML();
+    applyGradeFilter();
+
+    const gradeFab = document.getElementById('grade-fab');
+    const gradeStrip = document.getElementById('grade-filter');
+    function foldGrades(fold) {
+      gradeStrip.hidden = fold;
+      gradeFab.setAttribute('aria-expanded', String(!fold));
+    }
+    gradeFab.addEventListener('click', () => foldGrades(!gradeStrip.hidden));
+    // Capture: some buttons on this page stop their clicks from bubbling.
+    document.addEventListener('click', (e) => {
+      if (!gradeStrip.hidden && !e.target.closest('#grade-filter, #grade-fab')) foldGrades(true);
+    }, true);
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || gradeStrip.hidden) return;
+      foldGrades(true);
+      gradeFab.focus();
+    });
+
+    document.addEventListener('change', (e) => {
+      const id = e.target.dataset && e.target.dataset.gradeFilter;
+      if (!id) return;
+      if (e.target.checked) gradesOn.add(id);
+      else {
+        gradesOn.delete(id);
+        document.querySelectorAll('a.grade-' + id).forEach(row => slidOpen.delete(rowKey(row.getAttribute('href'))));
+        saveSlidOpen();
+      }
+      try { localStorage.setItem(GRADE_FILTER_KEY, JSON.stringify([...gradesOn])); } catch (err) { /* private mode */ }
+      applyGradeFilter();
+    });
 
     function getItemPrefix(type) {
       if (type && ITEM_TYPE_TAGS[type]) return ITEM_TYPE_TAGS[type].prefix;
@@ -2494,16 +2770,6 @@
       const treeTarget = document.getElementById('navigation-tree');
 
       let treeHTML = SHOW_TIER_UI ? renderGlobalTierSwitch() : '';
-      treeHTML += `
-        <div class="grade-legend">
-          <span class="swatch"><span class="dot" style="background:#1F6F78"></span>Qurʾān</span>
-          <span class="swatch">Ḥadīth:</span>
-          <span class="swatch"><span class="dot" style="background:#1E5631"></span>Ṣaḥīḥ</span>
-          <span class="swatch"><span class="dot" style="background:#4C9A2A"></span>Ḥasan</span>
-          <span class="swatch"><span class="dot" style="background:#ACDF87"></span>Ḍaʿīf</span>
-          <span class="swatch"><span class="dot" style="background:#7A5C8E"></span>Amalan</span>
-          <span class="swatch"><span class="dot" style="background:#C8E6B4"></span>Wird / Ungraded</span>
-        </div>`;
 
       treeHTML += renderLibraryNodes({ idPrefix: 'node-', openId: activeNodeId });
       treeTarget.innerHTML = treeHTML;
@@ -2523,6 +2789,10 @@
         ? GRADE_CLASSES[item.grade]
         : (item.type ? '' : 'grade-wird');
       const hoverBgClass = gradeClass ? '' : 'hover:bg-[#B08A4B]/10';
+      // Only rows that open a card lock; the slot picker and Edit mode use div rows.
+      const canLock = tag === 'a' && !!gradeClass;
+      const locked = canLock && rowLocked(gradeClass.slice(6), rowKey((/href="([^"]*)"/.exec(o.attrs || '') || [])[1]));
+      const lockHTML = canLock ? `<span class="row-lock"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span class="sr-only">Locked by your Grades filter. Activate to unlock.</span></span>` : '';
       const numHTML = item.num ? `<span class="item-num-badge">${item.num}</span>` : '';
       // Three names, three weights: the familiar sound reads
       // first, the plain-English function under it, and the
@@ -2538,7 +2808,8 @@
         ? `<span class="item-meta">${refHTML}${repsHTML}${extraMeta}</span>` : '';
       return `
                   <${tag} ${o.attrs || ''}
-                     class="flex items-start gap-3 p-3 rounded-lg text-xs font-medium text-[#3A2E2B] hover:text-[#A94442] ${hoverBgClass} transition-all group ${gradeClass} ${o.inFamily ? 'family-child' : ''} ${o.extraClass || ''}">
+                     class="flex items-start gap-3 p-3 rounded-lg text-xs font-medium text-[#3A2E2B] hover:text-[#A94442] ${hoverBgClass} transition-all group ${gradeClass} ${o.inFamily ? 'family-child' : ''} ${locked ? 'is-locked' : ''} ${o.extraClass || ''}">
+                    ${lockHTML}
                     ${numHTML}
                     <span class="text-[#B08A4B] group-hover:text-[#A94442] font-mono-app select-none flex-shrink-0">${getItemPrefix(item.type)}</span>
                     <span class="leading-relaxed flex-1 min-w-0">
@@ -2547,6 +2818,7 @@
                       ${metaHTML}
                     </span>
                     ${o.trail || ''}
+                    ${canLock ? '<span class="row-lock-hint" aria-hidden="true">›››</span>' : ''}
                   </${tag}>
                 `;
     }
@@ -2774,7 +3046,8 @@
     // the nalayn lit; closing the last one extinguishes it.
     function updateNurFromDrawers() {
       const anyOpen = document.body.classList.contains('plan-sheet-open')
-        || !!document.querySelector('.root-node.active');
+        // The Ṣalāh card is open from the start, so it does not count as opened.
+        || !!document.querySelector('.root-node.active:not([data-slot="salah"])');
       if (anyOpen) igniteNur(); else extinguishNur();
     }
   </script>

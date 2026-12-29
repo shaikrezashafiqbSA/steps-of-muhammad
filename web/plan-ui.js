@@ -24,9 +24,12 @@
   // card, family headings inside it, and the Library's own duʿā rows
   // (grade tint, three names, citation) 〜 index.html → somLibraryRow.
 
-  // Which slot is open on the current tab. undefined = not chosen yet
-  // (the first filled one opens), '' = the reader closed them all.
-  let openSlot;
+  // Which card is open on the current tab, the Ṣalāh card aside ('' = none).
+  let openSlot = '';
+  // The Ṣalāh card starts open on every tab, so its duʿās are one tap away.
+  // It folds on its own: opening another card leaves it as it is, or the
+  // page would jump under the reader's thumb.
+  let salahOpen = true;
 
   const SET_FALLBACK = { grade: '', tier: '' };
 
@@ -107,6 +110,8 @@
     return {
       count: list.length,
       custom,
+      tools,
+      rows,
       html: `${tools}${rows}
         ${edit && !list.length ? '<p class="plan-slot-empty">Nothing here yet.</p>' : ''}
         ${edit ? `<button type="button" class="plan-add-btn" data-plan-add data-slot="${def.id}">＋ Add to ${esc(def.label)}</button>` : ''}`
@@ -141,13 +146,27 @@
       </div>`;
   }
 
-  // A collapsible inside the Ṣalāh card (Before / During / After).
+  // Before / During / After inside the Ṣalāh card: a plain heading, the duʿās
+  // straight under it, and the slot's tools last so they never push a duʿā down.
+  function salahPart(def, inner) {
+    return `
+      <section class="plan-part" data-slot="${def.id}" aria-label="${esc(def.label)}">
+        <div class="family-divider family-olive plan-part-head">
+          <span>${def.icon}</span>
+          <span class="family-divider-label">${titleHTML(def.label, def.ar, inner.custom)}</span>
+        </div>
+        <div class="space-y-0.5">${inner.rows}</div>
+        ${inner.tools}
+      </section>`;
+  }
+
+  // The same part in edit mode, where it still folds.
   // Deliberately not .root-node / .branch-container: those rules cascade to
   // every descendant and would force these open with their parent.
-  function subCard(def, inner, isOpen) {
+  function subCard(def, inner) {
     return `
-      <div class="plan-sub${isOpen ? ' active' : ''}" data-slot="${def.id}">
-        <button type="button" data-sub-toggle="${def.id}" class="family-divider family-olive plan-sub-head" aria-expanded="${isOpen ? 'true' : 'false'}">
+      <div class="plan-sub active" data-slot="${def.id}">
+        <button type="button" data-sub-toggle="${def.id}" class="family-divider family-olive plan-sub-head" aria-expanded="true">
           <span>${def.icon}</span>
           <span class="family-divider-label">${titleHTML(def.label, def.ar, inner.custom)}</span>
           <span class="plan-slot-count plan-sub-count">${inner.count}</span>
@@ -159,9 +178,6 @@
       </div>`;
   }
 
-  // Which Ṣalāh sub-section is open: undefined = not chosen yet (the first
-  // filled one opens), '' = the reader closed them all.
-  let openSub;
   let lastPrayer = null;
 
   function renderPrayer(prayerKey, opts) {
@@ -172,7 +188,7 @@
     if (opts.withPresleep && key !== 'presleep' && key !== 'tahajjud') defs = defs.concat(P.slotsFor('presleep'));
     const count = defs.reduce((sum, d) => sum + P.entries(d.id).length, 0);
 
-    // Before / During / After fold into one Ṣalāh card; everything else
+    // Before / During / After share one Ṣalāh card; everything else
     // (the stretch until the next prayer, tahajjud, before sleep) stays its own card.
     const salahDefs = defs.filter(d => d.role === 'before' || d.role === 'during' || d.role === 'after');
     const others = defs.filter(d => salahDefs.indexOf(d) === -1);
@@ -181,15 +197,12 @@
     others.forEach(d => tops.push({ id: d.id, group: false, defs: [d] }));
     tops.forEach(t => { t.total = t.defs.reduce((n, d) => n + P.entries(d.id).length, 0); });
 
-    // Everything starts folded, so a prayer tab reads as a high-level outline
-    // (card titles + counts). What the reader opens stays open until they
-    // switch tab; each tab starts folded again.
-    if (key !== lastPrayer) { openSlot = undefined; openSub = undefined; lastPrayer = key; }
-    const open = tops.some(t => t.id === openSlot) ? openSlot : '';
-    const subOpen = salahDefs.some(d => d.id === openSub) ? openSub : '';
+    // The Ṣalāh card starts open and the rest start folded. What the reader
+    // opens or folds stays that way until they switch tab.
+    if (key !== lastPrayer) { openSlot = ''; salahOpen = true; lastPrayer = key; }
 
     let html = tops.map(t => {
-      const isOpen = edit || t.id === open;
+      const isOpen = edit || (t.group ? salahOpen : t.id === openSlot);
       if (!t.group) {
         const d = t.defs[0];
         if (!t.total && !edit) return '';
@@ -200,7 +213,7 @@
       const subs = t.defs.map(d => {
         const inner = slotInner(d, edit);
         if (!inner.count && !edit) return '';
-        return subCard(d, inner, edit || d.id === subOpen);
+        return edit ? subCard(d, inner) : salahPart(d, inner);
       }).join('');
       const anyCustom = t.defs.some(d => P.isCustom(d.id));
       return topCard('salah', '🕌', titleHTML('Ṣalāh', 'الصَّلَاة', anyCustom),
@@ -466,17 +479,11 @@
       const editing = !!listEl.querySelector('.plan-edit-note');
       const refreshLit = () => { if (typeof global.updateNurFromDrawers === 'function') global.updateNurFromDrawers(); };
 
-      // Before / During / After inside the Ṣalāh card.
+      // Before / During / After in edit mode: each folds on its own.
       const subTog = e.target.closest('[data-sub-toggle]');
       if (subTog) {
         const sub = subTog.closest('.plan-sub');
-        const id = sub.dataset.slot;
-        if (editing) {
-          sub.classList.toggle('active');   // edit mode: each folds on its own
-        } else {
-          openSub = (openSub === id || (openSub === undefined && sub.classList.contains('active'))) ? '' : id;
-          listEl.querySelectorAll('.plan-sub').forEach(n => n.classList.toggle('active', n.dataset.slot === openSub));
-        }
+        sub.classList.toggle('active');
         subTog.setAttribute('aria-expanded', sub.classList.contains('active') ? 'true' : 'false');
         return;
       }
@@ -488,9 +495,16 @@
         const node = tog.closest('.plan-slot-node');
         if (editing) {
           node.classList.toggle('active');
+        } else if (id === 'salah') {
+          salahOpen = !salahOpen;
+          node.classList.toggle('active', salahOpen);
         } else {
-          openSlot = (openSlot === id || (openSlot === undefined && node.classList.contains('active'))) ? '' : id;
-          listEl.querySelectorAll('.plan-slot-node').forEach(n => n.classList.toggle('active', n.dataset.slot === openSlot));
+          openSlot = openSlot === id ? '' : id;
+          listEl.querySelectorAll('.plan-slot-node:not([data-slot="salah"])').forEach(n => {
+            const on = n.dataset.slot === openSlot;
+            n.classList.toggle('active', on);
+            n.querySelector('[data-slot-toggle]').setAttribute('aria-expanded', String(on));
+          });
         }
         tog.setAttribute('aria-expanded', node.classList.contains('active') ? 'true' : 'false');
         refreshLit();
