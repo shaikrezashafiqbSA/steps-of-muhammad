@@ -1,0 +1,52 @@
+::meta
+narrator: Allah's narration concerning Sulaymān ibn Dāwūd ؑ
+collection: Qur'an
+book: Sūrah Ṣād · 38 · Makkī
+hadith: 38:35
+grade: Quranic Scripture
+hikmah-source: commentary
+hikmah-citation: Tafsīr Ibn Kathīr, Ismāʿīl ibn ʿUmar ibn Kathīr (pointer; wording unverified)
+left-orb: Qur'an 38:35
+left-orb-compact: ۞📜
+right-orb: Qur'an
+right-orb-compact: ۞۞۞
+::
+
+# Sulaymān's Forgiveness - The Unmatched Kingdom
+
+After Allah tested Sulaymān ؑ with a body (jasad) on his throne and he turned back to Allah in repentance..
+
+> And Allah answered: the wind was subjected to him, the devils were made to serve him, and he was told, "This is Our gift, so give or withhold as you wish, never to be called to account."
+
+## 📜✨ Du'a
+
+[[ رَبِّ | O my Lord, | rabbi ]] [[ اغْفِرْ | forgive | ighfir ]] [[ لِي | for me, | lī ]] 
+
+[[ وَهَبْ | and grant | wa-hab ]] [[ لِي | for me | lī ]] [[ مُلْكًا | a kingdom | mulkan ]] [[ لَا | not | lā ]] [[ يَنْبَغِي | befitting | yanbaghī ]] [[ لِأَحَدٍ | for anyone | li-aḥadin ]] [[ مِنْ | from | min ]] [[ بَعْدِي | after me, | baʿdī ]]
+
+[[ إِنَّكَ | indeed You | innaka ]] [[ أَنْتَ | are | anta ]] [[ الْوَهَّابُ | the Ever-Bestower. | al-Wahhāb ]]
+
+<details data-dalil>
+<summary>📜 Dalīl · Qur'an 38:35</summary>
+
+**Qurʾān ✦ Sūrat Ṣād 38:34–40** (the duʿāʾ is 38:35)
+
+<iframe src="https://quranwbw.com/38/34:40" width="100%" height="500px" title="QuranWBW Embed" style="border:none;"></iframe>
+
+**Qurʾān ✦ Sūrat Ṣād 38:36–39 · Allah's answer**
+
+[[ فَسَخَّرْنَا | So We subjected | fa-sakhkharnā ]] [[ لَهُ | to him | lahu ]] [[ الرِّيحَ | the wind | ar-rīḥa ]]
+
+[[ وَالشَّيَاطِينَ | and the devils, | wash-shayāṭīna ]] [[ كُلَّ | every | kulla ]] [[ بَنَّاءٍ | builder | bannāʾin ]] [[ وَغَوَّاصٍ | and diver, | wa-ghawwāṣin ]]
+
+[[ هَٰذَا | This | hādhā ]] [[ عَطَاؤُنَا | is Our gift, | ʿaṭāʾunā ]] [[ فَامْنُنْ | so grant | fa-mnun ]] [[ أَوْ | or | aw ]] [[ أَمْسِكْ | withhold | amsik ]] [[ بِغَيْرِ | without | bi-ghayri ]] [[ حِسَابٍ | account. | ḥisābin ]]
+
+[[ وَإِنَّ | And indeed, | wa-inna ]] [[ لَهُ | for him | lahu ]] [[ عِنْدَنَا | with Us | ʿindanā ]] [[ لَزُلْفَىٰ | is surely nearness | la-zulfā ]] [[ وَحُسْنَ | and a good | wa-ḥusna ]] [[ مَآبٍ | place of return. | maʾābin ]]
+
+**Tafsīr ✦ pointer to Ibn Kathīr ؒ, aṭ-Ṭabarī and al-Qurṭubī, on 38:34–40**
+
+*Pointer only: the wording below is not verified against the original 〜 a place to consult, not a quotation.*
+
+The tafsīr tradition on this passage (found in Ibn Kathīr, at-Ṭabarī, and al-Qurṭubī at this āyah) explains that Sulaymān's request came after the test of the body placed on his throne, when he turned back to Allah. The commentators note that he asked for a kingdom *not befitting anyone after him* 〜 some explain he asked this so that the unparalleled dominion would serve as a clear sign of his prophethood, unique to him and not transferable to a later pretender.
+
+</details>

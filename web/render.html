@@ -3,9 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document Viewer</title>
+  <title>Be the Imam: Steps of Muḥammad ﷺ (Nusantara Edition)</title>
+
+  <!-- ═══ Social preview (static 〜 crawlers don't run JS, so this can't
+       be per-card; it's the same branded card for every shared link) ═══ -->
+  <meta name="description" content="Duʿā, dhikr and ṣalāh, recited word-by-word with full sourcing. Works offline.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Be the Imam: Steps of Muḥammad ﷺ">
+  <meta property="og:title" content="Be the Imam: Steps of Muḥammad ﷺ (Nusantara Edition)">
+  <meta property="og:description" content="Duʿā, dhikr and ṣalāh, recited word-by-word with full sourcing. Works offline.">
+  <meta property="og:image" content="../assets/icons/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Be the Imam: Steps of Muḥammad ﷺ (Nusantara Edition)">
+  <meta name="twitter:description" content="Duʿā, dhikr and ṣalāh, recited word-by-word with full sourcing. Works offline.">
+  <meta name="twitter:image" content="../assets/icons/icon-512.png">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="85d3d3cd-19ba-4195-aaa9-1407d18fef4c" data-domains="shaikrezashafiqbsa.github.io"></script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <!-- Shared menu tree 〜 tells this card which category it belongs to,
+       and which duʿā sits before and after it -->
+  <script src="app-meta.js"></script>
+  <script src="nav-data.js"></script>
+  <script src="default-plan.js"></script>
+  <script src="plan.js"></script>
+  <script src="qalb-data.js"></script>
+  <script src="tips.js" defer></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,7 +36,7 @@
 
   <style type="text/tailwindcss">
     /* ════════════════════════════════════════════════
-       KFGQPC UTHMANIC HAFS — self-hosted
+       KFGQPC UTHMANIC HAFS 〜 self-hosted
        ════════════════════════════════════════════════ */
     @font-face {
       font-family: 'UthmanicHafs';
@@ -37,7 +60,7 @@
       --orb-font-size: 0.72rem;
       --orb-padding-y: 0.4rem;
       --orb-padding-x: 0.85rem;
-      --orb-radius: 999px;
+      --orb-radius: 14px;
     }
 
     html, body {
@@ -46,6 +69,14 @@
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
       letter-spacing: 0.01em;
       scroll-behavior: smooth;
+    }
+
+    /* Editor-caret highlight (preview mode only) */
+    .src-hl {
+      background: rgba(176, 138, 75, 0.22) !important;
+      box-shadow: 0 0 0 4px rgba(176, 138, 75, 0.22), 0 0 0 5px rgba(176, 138, 75, 0.55);
+      border-radius: 6px;
+      transition: background 0.15s ease, box-shadow 0.15s ease;
     }
 
     .paper-card {
@@ -140,68 +171,55 @@
     }
 
     /* ════════════════════════════════════════════════
-       FLOATING CORNER ORBS (v4.4)
-       Sticky floating pills in top-left and top-right corners.
-       Initial view: full text (📖 Musnad Aḥmad 3712)
-       After scroll:  compact form (📖 only)
+       TOP BAR (v5)
+       Always there, never collapses: source bubble on the left,
+       authenticity on the right. The title is the card's own H1.
+       Long bubbles wrap to two lines, then trim with an ellipsis.
        Author controls colors via ::meta color fields.
        ════════════════════════════════════════════════ */
 
+    html { scroll-padding-top: calc(4rem + env(safe-area-inset-top, 0px)); }
+
     .orb-corner-wrap {
       position: fixed;
-      top: 1rem;
-      left: 1rem;
-      right: 1rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      pointer-events: none;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: center;
+      gap: 0.6rem;
+      min-height: calc(3.1rem + env(safe-area-inset-top, 0px));
+      padding: calc(0.4rem + env(safe-area-inset-top, 0px)) 1rem 0.4rem;
+      background: rgba(255, 251, 241, 0.96);
+      border-bottom: 1px solid var(--divider-sand);
+      box-shadow: 0 2px 10px rgba(125, 82, 67, 0.08);
       z-index: 90;
     }
-
-    .orb-corner-wrap .orb {
-      pointer-events: auto;
+    .orb .orb-label {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+      overflow-wrap: anywhere;
     }
 
     .orb {
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
+      min-width: 0;
+      max-width: 100%;
       font-size: var(--orb-font-size);
       font-weight: 600;
+      line-height: 1.25;
       letter-spacing: 0.02em;
       padding: var(--orb-padding-y) var(--orb-padding-x);
       border-radius: var(--orb-radius);
-      box-shadow:
-        0 2px 8px rgba(125, 82, 67, 0.12),
-        0 1px 3px rgba(125, 82, 67, 0.08);
-      white-space: nowrap;
-      max-width: 100%;
-      transition:
-        max-width 0.35s cubic-bezier(0.4, 0, 0.2, 1),
-        padding 0.3s ease,
-        opacity 0.3s ease;
-      overflow: hidden;
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
     }
-
-    .orb .orb-label {
-      transition: opacity 0.25s ease, max-width 0.35s ease;
-      display: inline-block;
-      white-space: nowrap;
-    }
-
-    body.orbs-compact .orb .orb-label {
-      opacity: 0;
-      max-width: 0;
-      margin-left: 0;
-      overflow: hidden;
-    }
-
-    body.orbs-compact .orb {
-      padding: var(--orb-padding-y) calc(var(--orb-padding-y) + 0.1rem);
-    }
+    .orb .orb-icon { flex-shrink: 0; }
+    .orb-left { grid-column: 1; justify-self: start; }
+    .orb-right { grid-column: 2; justify-self: end; }
 
     .orb-left {
       background: rgba(255, 251, 241, 0.92);
@@ -219,6 +237,8 @@
     .orb-right-daif      { background: #B08A4B; }
     .orb-right-mawdu     { background: #A94442; }
     .orb-right-mutawatir { background: #2D5F2D; }
+    .orb-right-quran     { background: #1F6F78; }
+    .orb-right-amalan    { background: #7A5C8E; }
     .orb-right-neutral   {
       background: rgba(255, 251, 241, 0.92);
       color: var(--text-espresso);
@@ -231,17 +251,9 @@
         --orb-padding-y: 0.32rem;
         --orb-padding-x: 0.65rem;
       }
-      .orb-corner-wrap {
-        top: 0.6rem;
-        left: 0.6rem;
-        right: 0.6rem;
-      }
-      .orb {
-        gap: 0.25rem;
-        box-shadow:
-          0 1px 4px rgba(125, 82, 67, 0.15),
-          0 1px 2px rgba(125, 82, 67, 0.1);
-      }
+      .orb-corner-wrap { gap: 0.4rem; padding-left: 0.5rem; padding-right: 0.5rem; }
+      .orb { letter-spacing: 0; }
+      .orb .orb-icon:not(:last-child) { display: none; }   /* the words matter more than the icon here */
     }
 
     /* ════════════════════════════════════════════════
@@ -250,7 +262,7 @@
        image). Reader can pin it via the 📌 button so it
        freezes near the top of the viewport (below the
        orbs) while they scroll the word-by-word text
-       beneath it — useful for learners, skippable for
+       beneath it 〜 useful for learners, skippable for
        those who've memorized it. Resets to unpinned on
        every page load (no persistence).
        ════════════════════════════════════════════════ */
@@ -313,10 +325,11 @@
 
     .toc-floating-panel {
       position: fixed;
-      bottom: 11rem;
-      right: 1.5rem;
+      bottom: 7.5rem;
+      right: auto;
       top: auto;
-      left: auto;
+      left: 50%;
+      transform: translateX(-50%);
       max-width: 22rem;
       width: min(22rem, calc(100vw - 3rem));
       background: var(--bg-cream);
@@ -353,31 +366,44 @@
       color: var(--structural);
     }
     .toc-list .toc-h2 { font-weight: 600; }
+    .toc-list .toc-title a { font-weight: 700; padding-bottom: 0.5rem; margin-bottom: 0.2rem; border-bottom: 1px solid rgba(125, 82, 67, 0.15); border-radius: 4px 4px 0 0; }
+    .toc-list .toc-title a::before { content: '↑'; margin-right: 0.45rem; color: var(--accent-ochre, #B08A4B); }
+    .toc-list .toc-card > a::after { content: '▸'; float: right; color: var(--text-taupe); }
+    .toc-list .toc-card.is-unfolded > a::after { content: '▾'; }
+    .toc-list .toc-card.is-unfolded > a { color: var(--structural); border-left-color: var(--structural); }
+    .toc-list .toc-sub { list-style: none; margin: 0 0 0.3rem 0.6rem; padding: 0; }
+    .toc-list .toc-sub .toc-h2 a { padding-left: 1rem; font-size: 0.78rem; font-weight: 600; }
+    .toc-list .toc-sub .toc-h3 a { padding-left: 1.7rem; }
+    .markdown-body details.embed-card { scroll-margin-top: 1rem; }
     .toc-list .toc-h3 a {
       padding-left: 1.5rem;
       font-size: 0.76rem;
       color: var(--text-taupe);
     }
+    .toc-list .toc-drawer a {
+      padding-left: 1.5rem;
+      font-size: 0.76rem;
+      color: var(--text-taupe);
+    }
+    .toc-list .toc-in-drawer a { padding-left: 2.6rem; }
+    .toc-list .toc-drawer a::before { content: '▸'; margin-right: 0.45rem; color: var(--accent-ochre, #B08A4B); }
 
     /* ════════════════════════════════════════════════
-       FLOATING BOTTOM-LEFT READING MODE FAN (v4.3)
+       READING MODE FAN (v5.1)
+       The Rumi slot in the HUD tool row toggles transliteration
+       on a tap; pressing and holding it (or right-clicking)
+       pops a stack of readable text pills upward, one per
+       reading mode, for the two less common modes.
        ════════════════════════════════════════════════ */
 
     .mode-fan {
-      position: fixed;
-      bottom: 1.5rem;
-      left: 1.5rem;
-      z-index: 100;
+      position: relative;
       display: flex;
-      flex-direction: column;
-      align-items: center;
+      align-items: stretch;
+      flex: 1 1 0;
+      min-width: 0;
     }
 
-    .mode-fan-trigger {
-      font-family: 'Inter', 'UthmanicHafs', 'Amiri Quran', sans-serif;
-      font-weight: 600;
-      font-size: 1rem;
-    }
     .mode-fan-trigger.fan-open {
       background: rgba(125, 82, 67, 0.12);
       box-shadow: inset 0 1px 3px rgba(125, 82, 67, 0.2);
@@ -385,36 +411,31 @@
 
     .mode-fan-items {
       position: absolute;
-      bottom: 100%;
-      left: 0;
-      margin-bottom: 0.65rem;
+      bottom: calc(100% + 0.6rem);
+      left: 50%;
+      transform: translateX(-50%);
       display: flex;
-      flex-direction: column-reverse;
-      align-items: center;
-      gap: 0.5rem;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.4rem;
       pointer-events: none;
     }
 
     .mode-fan-item {
-      width: 2.5rem;
-      height: 2.5rem;
-      border-radius: 50%;
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
       border: 1px solid var(--divider-sand);
       background: var(--bg-cream);
       box-shadow: 0 2px 8px rgba(125, 82, 67, 0.15);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.95rem;
+      font-size: 0.72rem;
       font-weight: 600;
-      font-family: 'Inter', 'UthmanicHafs', 'Amiri Quran', sans-serif;
+      font-family: 'Inter', sans-serif;
       color: var(--text-espresso);
       cursor: pointer;
       user-select: none;
-      padding: 0;
-      position: relative;
+      white-space: nowrap;
       opacity: 0;
-      transform: translateY(15px) scale(0.6);
+      transform: translateY(10px) scale(0.85);
       transition:
         opacity 0.22s ease,
         transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
@@ -438,25 +459,17 @@
     .mode-fan-item:hover {
       background: rgba(176, 138, 75, 0.15);
       box-shadow: 0 4px 14px rgba(125, 82, 67, 0.22);
-      transform: translateY(0) scale(1.08);
     }
 
-    .mode-fan-item.active::after {
-      content: '';
-      position: absolute;
-      bottom: -0.4rem;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 0.35rem;
-      height: 0.35rem;
-      border-radius: 50%;
-      background: var(--accent-crimson);
+    .mode-fan-item.active {
+      background: rgba(176, 138, 75, 0.18);
+      border-color: rgba(176, 138, 75, 0.55);
+      color: var(--structural);
     }
 
     @media (max-width: 640px) {
-      .mode-fan { bottom: 1rem; left: 1rem; }
-      .mode-fan-item { width: 2.2rem; height: 2.2rem; font-size: 0.85rem; }
-      .mode-fan-items { gap: 0.4rem; margin-bottom: 0.55rem; }
+      .mode-fan-items { gap: 0.35rem; bottom: calc(100% + 0.5rem); }
+      .mode-fan-item { font-size: 0.66rem; padding: 0.32rem 0.75rem; }
     }
 
     /* ════════════════════════════════════════════════
@@ -523,7 +536,7 @@
     }
 
     /* ════════════════════════════════════════════════
-       AYAH BLOCK — Quran-app style word-grid
+       AYAH BLOCK 〜 Quran-app style word-grid
        ════════════════════════════════════════════════ */
     .markdown-body .ayah {
       direction: rtl;
@@ -558,7 +571,7 @@
       font-family: 'UthmanicHafs', 'Amiri Quran', 'Scheherazade New', serif;
       font-weight: 400;
       font-size: 2.1rem;
-      line-height: 2.6;
+      line-height: 1.6;
       color: var(--text-espresso);
       direction: rtl;
       letter-spacing: 0;
@@ -571,7 +584,7 @@
       font-weight: 500;
       color: var(--text-espresso);
       direction: ltr;
-      margin-top: 0.15rem;
+      margin-top: 0;
       line-height: 1.3;
       max-width: 130px;
     }
@@ -622,7 +635,142 @@
     }
 
     /* ════════════════════════════════════════════════
-       COLLAPSIBLE DETAILS — Hadith narration drawer
+       SUBJECT FORMS 〜 he / she / them
+       [[ لَهُ ~ لَهَا ~ لَهُمْ | … ]] renders all three forms; the body's
+       data-subject picks which one shows. Only the pronoun itself
+       (هُ / هَا / هُمْ, him / her / them, -hu / -hā / -hum) is coloured.
+       ════════════════════════════════════════════════ */
+    :root {
+      --subj-m: #3C8D4A;   /* he 〜 green */
+      --subj-f: #C8577A;   /* she 〜 rose pink */
+      --subj-p: #3A72B8;   /* them 〜 blue */
+    }
+    body { --subj-c: var(--subj-m); }
+    body[data-subject="f"] { --subj-c: var(--subj-f); }
+    body[data-subject="p"] { --subj-c: var(--subj-p); }
+
+    .fv { display: none; }
+    body:not([data-subject]) .fv[data-f="m"],
+    body[data-subject="m"] .fv[data-f="m"],
+    body[data-subject="f"] .fv[data-f="f"],
+    body[data-subject="p"] .fv[data-f="p"] { display: inline; }
+
+    .markdown-body .ayah .w .subj-hl { color: var(--subj-c); }
+    .markdown-body .ayah .w > i .subj-hl,
+    .markdown-body .ayah .w > u .subj-hl { font-weight: 700; }
+
+    .subject-switch {
+      display: inline-flex;
+      gap: 2px;
+      padding: 3px;
+      margin: 0.25rem 0 0.5rem;
+      border: 1px solid var(--divider-sand);
+      border-radius: 999px;
+      background: rgba(230, 220, 208, 0.3);
+      font-family: 'Inter', sans-serif;
+    }
+    .subject-switch button {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      color: var(--text-taupe);
+      background: transparent;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .subject-switch button[data-f="m"] { --c: var(--subj-m); }
+    .subject-switch button[data-f="f"] { --c: var(--subj-f); }
+    .subject-switch button[data-f="p"] { --c: var(--subj-p); }
+    .subject-switch button:hover { color: var(--c); }
+    .subject-switch button[aria-pressed="true"] { background: var(--c); color: #fff; }
+    .subject-switch button:focus-visible { outline: 2px solid var(--c); outline-offset: 1px; }
+
+    /* ════════════════════════════════════════════════
+       READINGS 〜 one du'a, several narrations
+       (( … )) additions are a soft highlight behind each word, in the colour
+       of the best grade among the narrations that have them (same colours
+       as the orbs). The words flow like the rest of the line; hovering shows
+       the narration names.
+       ════════════════════════════════════════════════ */
+    [data-grade="mutawatir"] { --rd-c: #2D5F2D; }
+    [data-grade="sahih"]     { --rd-c: #3C763D; }
+    [data-grade="hasan"]     { --rd-c: #2C7BB0; }
+    [data-grade="daif"]      { --rd-c: #B08A4B; }
+    [data-grade="mawdu"]     { --rd-c: #A94442; }
+    [data-grade="neutral"], [data-grade="all"] { --rd-c: var(--structural); }
+
+    .reading-switch { flex-wrap: wrap; border-radius: 14px; }
+    .reading-switch button { --c: var(--rd-c); }
+
+    /* the wrapper takes no space: its words sit in the line like any other */
+    .markdown-body .ayah .rd-add { display: contents; }
+    .markdown-body .ayah .rd-add > .w,
+    .markdown-body .ayah .w.rd-var {
+      background: color-mix(in srgb, var(--rd-c) 11%, transparent);
+      cursor: help;
+    }
+    .markdown-body .ayah .rd-add > .w:hover,
+    .markdown-body .ayah .w.rd-var:hover { background: color-mix(in srgb, var(--rd-c) 18%, transparent); }
+    .markdown-body .ayah .rd-add[hidden],
+    .markdown-body .ayah[hidden] { display: none; }
+
+    /* ════════════════════════════════════════════════
+       DALĪL FOOTNOTE 〜 <details data-reading="…"> after a du'a line:
+       small brown tags in a row tucked under the line's box, for those
+       who want to check the source; one opens to the full width.
+       ════════════════════════════════════════════════ */
+    .markdown-body .dalil-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;   /* bottom-left: where an Arabic line ends */
+      align-items: flex-start;
+      gap: 0.3rem;
+      margin: 0.4rem 0.6rem 1.5rem;
+    }
+    .markdown-body .dalil-row.under-ayah { margin-top: -1.35rem; }
+    .markdown-body .dalil-row[hidden] { display: none; }
+    .markdown-body details.dalil-note {
+      direction: ltr;
+      text-align: left;
+      margin: 0;
+      padding: 0.1rem 0.55rem 0.15rem;
+      border: 0;
+      border-radius: 999px;
+      background: #E9DACB;
+      color: var(--text-espresso);
+      font-size: 0.8rem;
+    }
+    .markdown-body details.dalil-note[hidden] { display: none; }
+    .markdown-body details.dalil-note > summary {
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--structural);
+      padding: 0;
+      white-space: nowrap;
+    }
+    .markdown-body details.dalil-note > summary::before { margin-right: 0.3rem; font-size: 0.5rem; color: var(--structural); }
+    .markdown-body details.dalil-note[open] {
+      flex: 1 1 100%;
+      border-radius: 8px;
+      padding: 0.5rem 0.8rem 0.7rem;
+      background: #E9DACB;
+    }
+    .markdown-body details.dalil-note > *:not(summary) { margin-top: 0.5rem; }
+    .markdown-body details.dalil-note .ayah {
+      background: rgba(255, 251, 241, 0.6);
+      padding: 0.6rem 0.5rem 0.4rem;
+      margin: 0.5rem 0;
+      gap: 0.25rem 0.5rem;
+    }
+    .markdown-body details.dalil-note .ayah .w { min-width: 40px; padding: 0.15rem; }
+    .markdown-body details.dalil-note .ayah .w > b { font-size: 1.35rem; line-height: 1.5; }
+    .markdown-body details.dalil-note .ayah .w > i { font-size: 0.64rem; max-width: 90px; }
+    .markdown-body details.dalil-note .ayah .w > u { font-size: 0.58rem; max-width: 90px; }
+
+    /* ════════════════════════════════════════════════
+       COLLAPSIBLE DETAILS 〜 Hadith narration drawer
        ════════════════════════════════════════════════ */
     .markdown-body details {
       background: rgba(125, 82, 67, 0.04);
@@ -670,6 +818,42 @@
     }
 
     /* ════════════════════════════════════════════════
+       HIKMAH 〜 a rare-item gleam
+       The box is either a drawer whose summary carries the {{ Hikmah | @hikmah }} glossary
+       word, or a plain "## Hikmah" section (wrapped in .hikmah-box by wrapHikmahSections).
+       Warm gold edge, a slow pulsing glow, and a light sweep across the whole box.
+       ════════════════════════════════════════════════ */
+    .markdown-body details:has(> summary .som-tip[data-kalima="hikmah"]),
+    .markdown-body .hikmah-box {
+      position: relative; overflow: hidden;
+      border: 1px solid rgba(201, 162, 74, 0.7);
+      border-left: 3px solid #b8892f;
+      border-radius: 6px;
+      background-image: linear-gradient(135deg, rgba(212, 175, 55, 0.14), rgba(255, 244, 214, 0.38) 45%, rgba(212, 175, 55, 0.12));
+      box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.3), 0 0 14px rgba(212, 175, 55, 0.25);
+      animation: hikmah-glow 3.6s ease-in-out infinite;
+    }
+    .markdown-body .hikmah-box { padding: 0.4rem 1rem 0.85rem; margin: 1.25rem 0; }
+    .markdown-body .hikmah-box > h2 { margin-top: 0.6rem; }
+    .markdown-body details:has(> summary .som-tip[data-kalima="hikmah"]) > summary { color: #6b4a12; }
+    .markdown-body details:has(> summary .som-tip[data-kalima="hikmah"])::after,
+    .markdown-body .hikmah-box::after {
+      content: ''; position: absolute; top: 0; bottom: 0; left: -60%; width: 30%;
+      background: linear-gradient(105deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+      transform: skewX(-18deg); pointer-events: none; z-index: 2;
+      animation: hikmah-sheen 4.4s ease-in-out infinite;
+    }
+    @keyframes hikmah-sheen { 0%, 55% { left: -60%; } 100% { left: 130%; } }
+    @keyframes hikmah-glow {
+      0%, 100% { box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.3), 0 0 10px rgba(212, 175, 55, 0.18); }
+      50%      { box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.5), 0 0 22px rgba(212, 175, 55, 0.42); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .markdown-body details:has(> summary .som-tip[data-kalima="hikmah"]), .markdown-body .hikmah-box,
+      .markdown-body details:has(> summary .som-tip[data-kalima="hikmah"])::after, .markdown-body .hikmah-box::after { animation: none; }
+    }
+
+    /* ════════════════════════════════════════════════
        MOBILE TIGHTENING
        ════════════════════════════════════════════════ */
     @media (max-width: 640px) {
@@ -678,7 +862,7 @@
 
       .markdown-body .ayah { padding: 1rem 0.7rem 0.8rem; gap: 0.3rem 0.5rem; }
       .markdown-body .ayah .w { min-width: 50px; padding: 0.25rem 0.15rem; }
-      .markdown-body .ayah .w > b { font-size: 1.75rem; line-height: 2.4; }
+      .markdown-body .ayah .w > b { font-size: 1.75rem; line-height: 1.6; }
 
       body[data-mode="arabic-first"] .ayah .w > b { font-size: 1.95rem; }
       body[data-mode="arabic-only"] .ayah .w > b { font-size: 2.2rem; line-height: 2.6; }
@@ -690,61 +874,297 @@
     }
 
     /* ════════════════════════════════════════════════
-       FLOATING BOTTOM-RIGHT CONTROLS
+       EMBEDDED CARD 〜 [label](?file=x.md "embed")
+       Reuses the drawer look; the summary carries a grade badge.
        ════════════════════════════════════════════════ */
-    .float-controls {
+    .markdown-body details.embed-card { border-left-width: 4px; margin: 1.4rem 0; }
+    .markdown-body details.embed-card > summary {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; font-size: 0.9rem;
+    }
+    .markdown-body details.embed-card > summary::before { margin-right: 0; }
+    .embed-badge {
+      font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 0.6rem; font-weight: 700;
+      letter-spacing: 0.05em; text-transform: uppercase; padding: 0.2rem 0.5rem; border-radius: 999px;
+      color: #FFFBF1; background: var(--text-taupe); flex-shrink: 0;
+    }
+    .embed-badge.g-sahih     { background: #3C763D; }
+    .embed-badge.g-hasan     { background: #2C7BB0; }
+    .embed-badge.g-daif      { background: #B08A4B; }
+    .embed-badge.g-mawdu     { background: #A94442; }
+    .embed-badge.g-mutawatir { background: #2D5F2D; }
+    .embed-badge.g-quran     { background: #1F6F78; }
+    .embed-badge.g-amalan    { background: #7A5C8E; }
+    .embed-footer {
+      margin-top: 1rem; padding-top: 0.7rem; border-top: 1px dashed var(--divider-sand);
+      font-size: 0.74rem; color: var(--text-taupe);
+    }
+    .embed-footer a { color: var(--structural); text-decoration: none; font-weight: 600; }
+    .embed-footer a:hover { text-decoration: underline; }
+    .embed-status { font-size: 0.82rem; font-style: italic; color: var(--text-taupe); }
+    .embed-status.err { color: var(--accent-crimson, #A94442); }
+
+    /* ════════════════════════════════════════════════
+       BOTTOM HUD BAR (v5.1)
+       Full-width bar docked to the bottom of the viewport,
+       two tiers inside a centred column:
+         1. title strip 〜 Back / Next with the short card name,
+            built from the shared menu tree in nav-data.js;
+            tucks away while scrolling down, returns on scroll up
+         2. tool row 〜 icon over caption: Home · Contents ·
+            Rumi · Size · Share
+       The page gets extra bottom padding so the bar never
+       covers the closing content or footer.
+       ════════════════════════════════════════════════ */
+    .hud-bar {
       position: fixed;
-      bottom: 1.5rem;
-      right: 1.5rem;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(255, 251, 241, 0.96);
+      border-top: 1px solid var(--divider-sand);
+      box-shadow: 0 -2px 12px rgba(125, 82, 67, 0.08);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .hud-inner { max-width: 40rem; margin: 0 auto; }
+
+    /* ── Tier 1: title strip ── */
+    .hud-nav {
+      display: flex;
+      align-items: stretch;
+      overflow: hidden;
+      max-height: 4.5rem;
+      border-bottom: 1px solid var(--divider-sand);
+      transition: max-height 0.22s ease, opacity 0.18s ease;
+    }
+    .hud-nav[hidden] { display: none; }
+    .hud-nav.is-tucked { max-height: 0; opacity: 0; border-bottom-width: 0; }
+
+    .hud-nav-btn {
+      flex: 1 1 0;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-width: 0;
+      min-height: 2.9rem;
+      padding: 0.45rem 0.8rem;
+      color: var(--text-espresso);
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    a.hud-nav-btn:hover { background: rgba(176, 138, 75, 0.12); }
+    .hud-nav-btn.is-disabled { opacity: 0.35; cursor: not-allowed; }
+    .hud-nav-end {
+      justify-content: flex-end;
+      text-align: right;
+      border-left: 1px solid var(--divider-sand);
+    }
+
+    .hud-nav-arrow {
+      flex-shrink: 0;
+      color: var(--accent-ochre);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .hud-nav-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .hud-nav-kicker {
+      font-size: 0.68rem;
+      font-weight: 500;
+      line-height: 1.1;
+      color: var(--text-taupe);
+    }
+    .hud-nav-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      line-height: 1.25;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* ── Tier 2: tool row ── */
+    .hud-tools {
+      display: flex;
+      align-items: stretch;
+    }
+    .hud-slot {
+      flex: 1 1 0;
+      min-width: 0;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 0.45rem;
-      z-index: 100;
+      justify-content: center;
+      gap: 0.2rem;
+      padding: 0.5rem 0.15rem 0.4rem;
+      background: transparent;
+      border: 0 solid var(--divider-sand);
+      color: var(--structural);
+      font-family: 'Inter', sans-serif;
+      text-decoration: none;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      -webkit-tap-highlight-color: transparent;
+      transition: background 0.15s ease;
     }
-    .float-btn {
-      width: 2.5rem;
-      height: 2.5rem;
-      border-radius: 50%;
-      border: 1px solid var(--divider-sand);
-      background: var(--bg-cream);
-      box-shadow: 0 2px 8px rgba(125,82,67,0.15), 0 1px 2px rgba(125,82,67,0.06);
+    .hud-slot:hover:not(:disabled) { background: rgba(176, 138, 75, 0.12); }
+    .hud-slot.toc-open { background: rgba(125, 82, 67, 0.12); }
+    .hud-tools > * + * { border-left: 1px solid var(--divider-sand); }
+
+    .hud-slot-icon {
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.9rem;
-      line-height: 1;
-      cursor: pointer;
-      transition: box-shadow 0.18s ease, transform 0.15s ease, background 0.15s ease;
-      font-family: 'Inter', sans-serif;
+      height: 1.6rem;
+    }
+    .hud-slot-icon svg {
+      width: 1.4rem;
+      height: 1.4rem;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .hud-slot-cap {
+      font-size: 0.7rem;
+      font-weight: 500;
+      line-height: 1.1;
       color: var(--text-espresso);
-      user-select: none;
-      padding: 0;
+      white-space: nowrap;
     }
-    .float-btn:hover:not(:disabled) {
-      background: rgba(125,82,67,0.08);
-      box-shadow: 0 4px 14px rgba(125,82,67,0.22);
-      transform: scale(1.09);
+
+    /* Rumi: outlined when off, filled when on */
+    .rumi-glyph {
+      font-size: 0.8rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.02em;
+      padding: 0.2rem 0.4rem;
+      border: 1.5px solid currentColor;
+      border-radius: 6px;
     }
-    .float-btn:disabled {
-      opacity: 0.28;
-      cursor: not-allowed;
-      transform: none;
+    .hud-slot.is-on .rumi-glyph {
+      background: var(--accent-ochre);
+      border-color: var(--accent-ochre);
+      color: var(--bg-cream);
     }
-    .float-btn.toc-open {
-      background: rgba(125,82,67,0.12);
-      box-shadow: inset 0 1px 3px rgba(125,82,67,0.2);
+
+    /* Size: two direct buttons share one captioned slot */
+    .hud-size {
+      flex: 1.5 1 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.2rem;
+      padding: 0.5rem 0.15rem 0.4rem;
     }
+    .hud-size-btns { display: flex; align-items: center; height: 1.6rem; }
+    .hud-size-btn {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 0.05rem;
+      min-width: 2.3rem;
+      height: 1.9rem;
+      padding: 0 0.4rem;
+      background: transparent;
+      border: none;
+      border-radius: 6px;
+      color: var(--structural);
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      line-height: 1.9rem;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: background 0.15s ease;
+    }
+    .hud-size-btn:hover:not(:disabled) { background: rgba(176, 138, 75, 0.12); }
+    .hud-size-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+    .hud-size-btn .zoom-glyph { color: var(--structural); }
+    .hud-size-btn .zg-sm { font-size: 0.85rem; }
+    .hud-size-btn .zg-lg { font-size: 1.3rem; }
+    .hud-size-btn .zg-sign { font-size: 0.85rem; color: var(--accent-ochre); }
+
+    .zoom-glyph { font-weight: 700; }
+
+    .share-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 8rem;
+      transform: translateX(-50%) translateY(6px);
+      z-index: 120;
+      background: var(--structural);
+      color: var(--bg-cream);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.6rem 1.1rem;
+      border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+    .share-toast.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Collection / slot pages: "where am I" strip riding on top of the HUD bar */
+    .col-progress {
+      position: absolute;
+      left: 0; right: 0; bottom: 100%;
+      padding: 0.35rem 1rem 0;
+      background: rgba(255, 251, 241, 0.96);
+      border-top: 1px solid var(--divider-sand);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      pointer-events: none;
+    }
+    .col-progress[hidden] { display: none; }
+    .col-progress-text {
+      display: flex; align-items: baseline; gap: 0.5rem;
+      font-size: 0.72rem; color: var(--text-taupe); white-space: nowrap;
+    }
+    .col-progress-family { color: var(--accent-ochre); font-weight: 600; flex: none; }
+    .col-progress-card { color: var(--text-espresso); overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+    .col-progress-count { margin-left: auto; flex: none; font-variant-numeric: tabular-nums; }
+    .col-progress-track { height: 3px; margin-top: 0.3rem; background: var(--divider-sand); border-radius: 2px; overflow: hidden; }
+    .col-progress-fill { height: 100%; width: 0; background: var(--structural); transition: width 0.12s linear; }
+
     @media (max-width: 640px) {
-      .float-controls { bottom: 1rem; right: 1rem; }
-      .float-btn { width: 2.2rem; height: 2.2rem; font-size: 0.8rem; }
-      .toc-floating-panel { bottom: 9.5rem; right: 1rem; }
+      .hud-nav-btn { padding: 0.4rem 0.65rem; gap: 0.35rem; }
+      .hud-nav-label { font-size: 0.76rem; }
+      .hud-slot-cap { font-size: 0.66rem; }
     }
   </style>
+
+  <!-- ═══ PWA ═══ -->
+  <link rel="manifest" href="../manifest.json">
+  <meta name="theme-color" content="#7D5243">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Be the Imam">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/icons/favicon-48.png">
 </head>
 <body data-mode="arabic-first" class="min-h-screen antialiased">
 
-  <main class="max-w-3xl mx-auto px-4 sm:px-6 pt-16 pb-8">
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 pt-16 pb-28">
 
     <!-- Floating TOC panel (hidden by default) -->
     <nav id="toc" class="toc-floating-panel" style="display:none;">
@@ -760,39 +1180,66 @@
 
   </main>
 
-  <!-- ────────── Floating bottom-left Reading Mode fan ────────── -->
-  <div class="mode-fan" id="modeFan">
-    <div class="mode-fan-items" id="modeFanItems"></div>
-    <button class="float-btn mode-fan-trigger" id="modeFanTrigger" type="button" title="Reading Mode">
-      <span id="modeFanTriggerIcon">Aa</span>
-    </button>
+  <!-- ────────── Bottom HUD bar: title strip (Back / Next) over a captioned tool row ────────── -->
+  <div class="hud-bar" id="hudBar">
+    <div class="hud-inner">
+      <nav id="somHudNav" class="hud-nav" hidden></nav>
+      <div class="hud-tools">
+        <a class="hud-slot" id="hudHome" href="../index.html" title="Back to the menu">
+          <span class="hud-slot-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></span>
+          <span class="hud-slot-cap">Home</span>
+        </a>
+        <button class="hud-slot" id="hudTocBtn" type="button" title="Jump to a section of this card" style="display:none;">
+          <span class="hud-slot-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+          <span class="hud-slot-cap">Contents</span>
+        </button>
+        <div class="mode-fan" id="modeFan">
+          <div class="mode-fan-items" id="modeFanItems"></div>
+          <button class="hud-slot mode-fan-trigger" id="modeFanTrigger" type="button" aria-pressed="false" title="Rumi (transliteration). Tap to turn on or off, hold for more reading modes">
+            <span class="hud-slot-icon"><span class="rumi-glyph" aria-hidden="true">Abc</span></span>
+            <span class="hud-slot-cap">Rumi</span>
+          </button>
+        </div>
+        <div class="hud-size">
+          <div class="hud-size-btns">
+            <button class="hud-size-btn" id="floatZoomOut" type="button" title="Smaller text (Ctrl −)" aria-label="Smaller text"><span class="zoom-glyph zg-sm">A</span><span class="zg-sign">−</span></button>
+            <button class="hud-size-btn" id="floatZoomIn" type="button" title="Larger text (Ctrl +)" aria-label="Larger text"><span class="zoom-glyph zg-lg">A</span><span class="zg-sign">+</span></button>
+          </div>
+          <span class="hud-slot-cap">Size</span>
+        </div>
+        <button class="hud-slot" id="shareCardBtn" type="button" title="Share this card" style="display:none;">
+          <span class="hud-slot-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3"/><path d="M8 7l4-4 4 4"/><path d="M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg></span>
+          <span class="hud-slot-cap">Share</span>
+        </button>
+      </div>
+    </div>
   </div>
 
-  <!-- ────────── Floating bottom-right controls ────────── -->
-  <div class="float-controls" id="floatControls">
-    <button class="float-btn" id="floatTocBtn" title="Table of Contents" style="display:none;">📜</button>
-    <button class="float-btn" id="floatZoomIn"  title="Zoom in">🔍+</button>
-    <button class="float-btn" id="floatZoomOut" title="Zoom out">🔍−</button>
-  </div>
+  <!-- Transient confirmation after copying a share link (Web Share API unavailable) -->
+  <div id="shareToast" class="share-toast" hidden></div>
 
-  <!-- ────────── Floating corner orbs (rendered by parser) ────────── -->
+  <!-- ────────── Top bar: source · title · authenticity (rendered by renderCard) ────────── -->
   <div class="orb-corner-wrap" id="orb-corner-wrap" style="display:none;"></div>
 
-  <footer class="text-center text-[10px] font-semibold tracking-widest uppercase py-6" style="color: var(--text-taupe);">
+  <footer class="text-center text-[10px] font-semibold tracking-widest uppercase pt-2" style="color: var(--text-taupe); padding-bottom: 8rem;">
     Steps of Rasul · Collectible Sunnah Card
   </footer>
 
   <script>
     // ════════════════════════════════════════════
-    // Reading Mode Fan v4.3
-    // 🔧 TUNE HERE: change icons, labels, or order below
+    // Reading Mode Fan v5.1
+    // 🔧 TUNE HERE: change labels or order below 〜 `label` is the
+    // readable text shown on the fan pills; `rumi` marks the modes that
+    // show transliteration (what the HUD's Rumi slot toggles)
     // ════════════════════════════════════════════
     const READING_MODES = [
-      { key: 'arabic-first', icon: 'أ',  label: 'Arabic-first' },
-      { key: 'learner',      icon: 'Aa', label: 'Learner' },
-      { key: 'verbal',       icon: '🔊', label: 'Verbal' },
-      { key: 'arabic-only',  icon: 'ٱ',  label: 'Arabic-only' }
+      { key: 'arabic-first', label: 'Arabic and meaning',       rumi: false },
+      { key: 'learner',      label: 'Arabic, Rumi and meaning', rumi: true  },
+      { key: 'verbal',       label: 'Rumi first',               rumi: true  },
+      { key: 'arabic-only',  label: 'Arabic only',              rumi: false }
     ];
+    const RUMI_OFF_MODE = 'arabic-first';
+    const RUMI_ON_MODE  = 'learner';
 
     const MODE_KEY = 'tahlil-reading-mode';
     const DEFAULT_MODE = 'arabic-first';
@@ -812,11 +1259,11 @@
       document.body.setAttribute('data-mode', cfg.key);
       localStorage.setItem(MODE_KEY, cfg.key);
 
-      const triggerIcon = document.getElementById('modeFanTriggerIcon');
-      if (triggerIcon) triggerIcon.textContent = cfg.icon;
-
       const trigger = document.getElementById('modeFanTrigger');
-      if (trigger) trigger.title = `Reading Mode: ${cfg.label}`;
+      if (trigger) {
+        trigger.classList.toggle('is-on', cfg.rumi);
+        trigger.setAttribute('aria-pressed', cfg.rumi);
+      }
 
       document.querySelectorAll('.mode-fan-item').forEach(b => {
         b.classList.toggle('active', b.dataset.modeKey === cfg.key);
@@ -837,12 +1284,6 @@
       if (trigger) trigger.classList.remove('fan-open');
     }
 
-    function toggleFan() {
-      const fan = document.getElementById('modeFan');
-      if (fan.classList.contains('fan-open')) closeFan();
-      else openFan();
-    }
-
     function buildModeFan() {
       const container = document.getElementById('modeFanItems');
       const trigger   = document.getElementById('modeFanTrigger');
@@ -855,7 +1296,7 @@
         btn.className = 'mode-fan-item';
         btn.dataset.modeKey = m.key;
         btn.title = m.label;
-        btn.textContent = m.icon;
+        btn.textContent = m.label;
         btn.addEventListener('click', (e) => {
           e.stopPropagation();
           applyMode(m.key);
@@ -864,9 +1305,25 @@
         container.appendChild(btn);
       });
 
+      // Tap flips Rumi on/off; hold (touch) or right-click (mouse) opens the
+      // fan for the other reading modes.
+      let holdTimer = null, held = false;
+      trigger.addEventListener('pointerdown', () => {
+        held = false;
+        clearTimeout(holdTimer);
+        holdTimer = setTimeout(() => { held = true; openFan(); }, 450);
+      });
+      ['pointerup', 'pointerleave', 'pointercancel'].forEach(t =>
+        trigger.addEventListener(t, () => clearTimeout(holdTimer)));
+      trigger.addEventListener('contextmenu', (e) => {
+        e.preventDefault();
+        openFan();
+      });
       trigger.onclick = (e) => {
         e.stopPropagation();
-        toggleFan();
+        if (held) { held = false; return; }
+        closeFan();
+        applyMode(getModeConfig(getCurrentMode()).rumi ? RUMI_OFF_MODE : RUMI_ON_MODE);
       };
 
       document.addEventListener('click', (e) => {
@@ -885,7 +1342,7 @@
     applyMode(getCurrentMode());
 
     // ════════════════════════════════════════════
-    // Follow-along video — pin/unpin toggle
+    // Follow-along video 〜 pin/unpin toggle
     // Off by default on every load; reader opts in.
     // ════════════════════════════════════════════
     document.addEventListener('click', (e) => {
@@ -942,6 +1399,23 @@
         applyZoom(ZOOM_DEFAULT);
       }
     });
+
+    // ════════════════════════════════════════════
+    // HUD title strip: tucks away while reading downward to give the
+    // text more room; returns on any scroll up and at the end of the card.
+    // ════════════════════════════════════════════
+    (function () {
+      const strip = document.getElementById('somHudNav');
+      if (!strip) return;
+      let lastY = window.scrollY;
+      window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        const atEnd = window.innerHeight + y >= document.documentElement.scrollHeight - 80;
+        if (atEnd || y < lastY - 6) strip.classList.remove('is-tucked');
+        else if (y > lastY + 6 && y > 160) strip.classList.add('is-tucked');
+        lastY = y;
+      }, { passive: true });
+    })();
 
     // ════════════════════════════════════════════
     // Slugify helper (used by TOC)
@@ -1018,7 +1492,7 @@
 
       if (!leftFull && !rightFull) return '';
 
-      // Compact forms — explicit override wins, else auto-extract leading icon
+      // Leading icon forms 〜 explicit override wins, else auto-extract leading icon
       const leftCompact  = meta['left-orb-compact']  || extractLeadingIcon(leftFull)  || leftFull;
       const rightCompact = meta['right-orb-compact'] || extractLeadingIcon(rightFull) || rightFull;
 
@@ -1030,6 +1504,8 @@
       else if (rightLower.includes('ḍaʿīf') || rightLower.includes('daif')) rightColorClass = 'orb-right-daif';
       else if (rightLower.includes('mawḍūʿ') || rightLower.includes('mawdu')) rightColorClass = 'orb-right-mawdu';
       else if (rightLower.includes('mutawātir') || rightLower.includes('mutawatir')) rightColorClass = 'orb-right-mutawatir';
+      else if (/^qur/.test(rightLower)) rightColorClass = 'orb-right-quran';
+      else if (/amalan/.test(rightLower)) rightColorClass = 'orb-right-amalan';
 
       // Inline style overrides if author specified colors
       const leftStyle  = buildOrbStyle(meta['left-orb-color'],  meta['left-orb-text']);
@@ -1041,7 +1517,7 @@
 
       const leftHTML = leftFull
         ? `<span class="orb orb-left" ${leftStyle}><span class="orb-icon">${leftCompact}</span>${leftLabel ? `<span class="orb-label">${leftLabel}</span>` : ''}</span>`
-        : '<span></span>';
+        : '';
 
       const rightHTML = rightFull
         ? `<span class="orb orb-right ${rightColorClass}" ${rightStyle}><span class="orb-icon">${rightCompact}</span>${rightLabel ? `<span class="orb-label">${rightLabel}</span>` : ''}</span>`
@@ -1051,52 +1527,303 @@
     }
 
     // ════════════════════════════════════════════
-    // Orb scroll watcher — triggers compact mode
-    // when user scrolls past threshold
-    // ════════════════════════════════════════════
-    function initOrbScrollWatcher() {
-      const SCROLL_THRESHOLD = 100;
-
-      let ticking = false;
-      function onScroll() {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(() => {
-          const scrolled = window.scrollY > SCROLL_THRESHOLD;
-          document.body.classList.toggle('orbs-compact', scrolled);
-          ticking = false;
-        });
-      }
-
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
-    }
-
-    // ════════════════════════════════════════════
     // Word-stack parser
     //   [[arabic|english|translit]]  →  <span class="w"><b>...</b><i>...</i><u>...</u></span>
     // ════════════════════════════════════════════
     function parseWordStacks(rootEl) {
       const html = rootEl.innerHTML;
-      const wordRe = /(?<!\\)\[\[([^\[\]|]+)(?:\|([^\[\]|]*))?(?:\|([^\[\]|]*))?\]\]/g;
+      // Preview mode prefixes each stack with its source line number
+      // wrapped in word joiners (U+2060) so it can be traced back.
+      const wordRe = /(?<!\\)(?:⁠(\d+)⁠)?\[\[([^\[\]|]+)(?:\|([^\[\]|]*))?(?:\|([^\[\]|]*))?(?:\|([^\[\]|]*))?\]\]/g;
 
-      const transformed = html.replace(wordRe, (match, ar, en, tr) => {
+      // A "::readings …" line opens a narration scope that lasts until the
+      // next heading; inside it, "~" and (( … )) mean narrations. Drawers in
+      // the scope (the Dalīl footnotes) keep their text as narrated.
+      let rset = null, depth = 0;
+      const stack = (match, line, ar, en, tr, kal) => {
+        const rs = depth ? null : rset;
         const arabic = (ar || '').trim();
         const english = (en || '').trim();
         const translit = (tr || '').trim();
-        let inner = `<b>${arabic}</b>`;
-        if (english) inner += `<i>${english}</i>`;
-        if (translit) inner += `<u>${translit}</u>`;
-        return `<span class="w">${inner}</span>`;
-      })
+        const isVar = [arabic, english, translit].some(s => s.includes('~'));
+        let cls = 'w', extra = '', field = s => s;
+        const keys = new Set();
+        if (isVar && rs) {
+          // Narration forms: "default ~ M: other" (see READINGS)
+          cls += ' rd-var';
+          field = s => readingForms(s, keys);
+        } else if (isVar) {
+          // Subject forms: "he ~ she ~ them" (see SUBJECT_FORMS)
+          cls += ' w-var';
+          field = subjectForms;
+        }
+        let inner = `<b>${field(arabic, 'ar')}</b>`;
+        if (english) inner += `<i>${field(english, 'en')}</i>`;
+        if (translit) inner += `<u>${field(translit, 'tr')}</u>`;
+        if (isVar && rs) {
+          const alt = arabic.split('~').slice(1).map(p => {
+            const m = p.match(/^\s*([A-Za-z]+(?:[\s,]+[A-Za-z]+)*)\s*:\s*(.*)$/);
+            return m ? `${m[1].trim().split(/[\s,]+/).map(k => rs.labels[k] || k).join(', ')}: ${m[2].trim()}` : p.trim();
+          }).join(' · ');
+          extra = ` data-rset="${rs.id}" data-grade="${bestGrade(rs, [...keys])}" title="${alt}"`;
+        }
+        // optional 4th field: a glossary slug → tapping the word opens content/kalima/<slug>.md
+        const slug = (kal || '').trim().replace(/^@/, '').toLowerCase();
+        const label = arabic.split('~')[0].trim();
+        const kalAttrs = /^[a-z0-9-]+$/.test(slug)
+          ? ` data-kalima="${slug}" tabindex="0" role="button" aria-label="${label}: open glossary entry"` : '';
+        return `<span class="${cls}"${line ? ` data-line="${line}"` : ''}${extra}${kalAttrs}>${inner}</span>`;
+      };
+
+      const transformed = html.split(READINGS_SPLIT_RE).map(piece => {
+        const def = !depth && piece.match(READINGS_DEF_RE);
+        if (def) {
+          rset = parseReadings(def[1]);
+          return `<div class="rd-def" data-rset="${rset.id}"></div>`;
+        }
+        if (/^<\/details>/.test(piece)) { depth = Math.max(0, depth - 1); return piece; }
+        if (/^<details[\s>]/.test(piece)) {
+          depth++;
+          // a top-level drawer in the scope joins its narration switch
+          return depth === 1 && rset ? piece.replace('<details', `<details data-rset="${rset.id}"`) : piece;
+        }
+        if (!depth && /^<h[1-6][\s>]/.test(piece)) rset = null;
+        if (rset && !depth) {
+          // (( D N M : [[…]] [[…]] )) 〜 words only some narrations have
+          piece = piece.replace(READINGS_GROUP_RE, (m, keys, body) => {
+            const ks = keys.trim().split(/[\s,]+/);
+            return `<span class="rd-add" data-rset="${rset.id}" data-src="${ks.join(' ')}"` +
+              ` data-grade="${bestGrade(rset, ks)}" title="${ks.map(k => rset.labels[k] || k).join(' · ')}">${body}</span>`;
+          });
+        }
+        return piece.replace(wordRe, stack);
+      }).join('')
       .replace(/\\\[\[/g, '[[');
 
       rootEl.innerHTML = transformed;
+      somParseTips(rootEl);   // {{ word | note }} tooltips (web/tips.js)
       groupAyahs(rootEl);
+      addSubjectSwitches(rootEl);
+      addReadingSwitches(rootEl);
+      attachDalilNotes(rootEl);
+      wrapHikmahSections(rootEl);
+    }
+
+    // <details data-reading="T M"> written right after a du'a line becomes a
+    // small footnote tag tucked under that line's box, out of the way of the
+    // words; tags after the same line share one row. It opens to the full
+    // width. Its narrations are the ones it documents, so the readings switch
+    // hides it when another narration is chosen.
+    //   <details data-dalil> is the same footnote for a card without readings.
+    function attachDalilNotes(rootEl) {
+      rootEl.querySelectorAll('details[data-reading], details[data-dalil]').forEach(det => {
+        det.classList.add('dalil-note');
+        const prev = det.previousElementSibling;
+        if (prev && prev.classList.contains('dalil-row')) { prev.appendChild(det); return; }
+        const row = document.createElement('div');
+        row.className = 'dalil-row';
+        if (det.dataset.rset) row.dataset.rset = det.dataset.rset;
+        det.before(row);
+        row.appendChild(det);
+        // tucked up against a du'a box; after anything else it keeps a normal gap
+        if (row.previousElementSibling && row.previousElementSibling.classList.contains('ayah')) row.classList.add('under-ayah');
+      });
+    }
+
+    // ════════════════════════════════════════════
+    // Readings 〜 one du'a, several narrations
+    //   ::readings T: Tirmidhī 3544 (sahih) | M: Ibn Mājah 3858 (hasan)
+    //   (( M : [[…]] [[…]] ))        words found only in the listed narrations,
+    //                                drawn as a bracket in the colour of the
+    //                                best grade among them
+    //   [[ ذَا ~ M: ذُو | … ]]        a word one narration says differently
+    //   The switch (All + one button per narration) shows the combined text
+    //   or exactly one narration's wording.
+    // ════════════════════════════════════════════
+    const READINGS_DEF_RE = /^<p>::readings\s+([^<]*)<\/p>$/;
+    const READINGS_SPLIT_RE = /(<p>::readings[^<]*<\/p>|<h[1-6][\s>]|<details[\s>]|<\/details>)/;
+    const READINGS_GROUP_RE = /\(\(\s*([A-Za-z]+(?:[\s,]+[A-Za-z]+)*)\s*:([\s\S]*?)\)\)/g;
+    const GRADE_RANK = ['mutawatir', 'sahih', 'hasan', 'daif', 'mawdu'];
+    let readingsCount = 0;
+
+    function parseReadings(spec) {
+      const set = { id: 'rs' + (++readingsCount), list: [], labels: {}, grades: {} };
+      spec.split('|').forEach(part => {
+        const m = part.match(/^\s*([A-Za-z]+)\s*:\s*(.*?)\s*(?:\(([^)]*)\))?\s*$/);
+        if (!m) return;
+        const [, key, name, grade] = m;
+        const g = (grade || '').toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
+        const short = name.replace(/\s+[\d\s.,a-z]+$/i, '').trim() || name;
+        set.list.push({ key, name, short, grade: GRADE_RANK.includes(g) ? g : 'neutral' });
+        set.labels[key] = short;
+        set.grades[key] = GRADE_RANK.includes(g) ? g : 'neutral';
+      });
+      READINGS[set.id] = set;
+      return set;
+    }
+    const READINGS = {};
+
+    function bestGrade(set, keys) {
+      const gs = keys.map(k => set.grades[k]).filter(g => GRADE_RANK.includes(g));
+      return gs.sort((a, b) => GRADE_RANK.indexOf(a) - GRADE_RANK.indexOf(b))[0] || 'neutral';
+    }
+
+    // "default ~ M: other ~ D N: third" → spans; keys collects the narrations named
+    function readingForms(s, keys) {
+      const parts = s.split('~');
+      let out = `<span class="rv" data-r="*">${parts[0].trim()}</span>`;
+      parts.slice(1).forEach(p => {
+        const m = p.match(/^\s*([A-Za-z]+(?:[\s,]+[A-Za-z]+)*)\s*:\s*([\s\S]*)$/);
+        if (!m) return;
+        const ks = m[1].trim().split(/[\s,]+/);
+        ks.forEach(k => keys.add(k));
+        out += `<span class="rv" data-r="${ks.join(' ')}" hidden>${m[2].trim()}</span>`;
+      });
+      return out;
+    }
+
+    function addReadingSwitches(rootEl) {
+      rootEl.querySelectorAll('.rd-def').forEach(def => {
+        const set = READINGS[def.dataset.rset];
+        if (!set) { def.remove(); return; }
+        const sw = document.createElement('div');
+        sw.className = 'subject-switch reading-switch';
+        sw.dataset.rset = set.id;
+        sw.setAttribute('role', 'group');
+        sw.setAttribute('aria-label', 'Which narration to read');
+        sw.innerHTML = `<button type="button" data-r="*" data-grade="all" aria-pressed="true">All</button>` +
+          set.list.map(r => `<button type="button" data-r="${r.key}" data-grade="${r.grade}" title="${r.name}" aria-pressed="false">${r.short}</button>`).join('');
+        def.replaceWith(sw);
+      });
+    }
+
+    function applyReading(rsetId, key) {
+      const scope = document.querySelectorAll(`[data-rset="${rsetId}"]`);
+      scope.forEach(el => {
+        if (el.classList.contains('reading-switch')) {
+          el.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.r === key));
+        } else if (el.classList.contains('rd-add')) {
+          el.hidden = key !== '*' && !el.dataset.src.split(' ').includes(key);
+        } else if (el.dataset.reading) {
+          el.hidden = key !== '*' && !el.dataset.reading.split(/[\s,]+/).includes(key);
+        } else if (el.classList.contains('rd-var')) {
+          el.querySelectorAll('b, i, u').forEach(f => {
+            const forms = [...f.querySelectorAll(':scope > .rv')];
+            const pick = forms.find(r => r.dataset.r.split(' ').includes(key)) || forms[0];
+            forms.forEach(r => { r.hidden = r !== pick; });
+          });
+        }
+      });
+      // a line made only of hidden additions disappears with them, and so
+      // does a row of footnote tags whose narrations are all hidden
+      new Set([...scope].map(el => el.closest('.ayah')).filter(Boolean)).forEach(ayah => {
+        ayah.hidden = ![...ayah.children].some(c => !c.hidden);
+      });
+      document.querySelectorAll(`.dalil-row[data-rset="${rsetId}"]`).forEach(row => {
+        row.hidden = ![...row.children].some(c => !c.hidden);
+      });
+    }
+
+    document.addEventListener('click', e => {
+      const b = e.target.closest && e.target.closest('.reading-switch button');
+      if (b) applyReading(b.closest('.reading-switch').dataset.rset, b.dataset.r);
+    });
+
+    // ════════════════════════════════════════════
+    // Subject forms 〜 he / she / them
+    //   A field written "لَهُ ~ لَهَا ~ لَهُمْ" holds the three forms in
+    //   SUBJECT_FORMS order. A field with no "~" stays the same in every form.
+    //   Only the pronoun is coloured (SUBJECT_PRONOUN_RE), not the whole word.
+    //   One switch per section (after its heading); all switches stay in sync.
+    // ════════════════════════════════════════════
+    const SUBJECT_FORMS = [
+      { key: 'm', label: 'He' },
+      { key: 'f', label: 'She' },
+      { key: 'p', label: 'Them' }
+    ];
+    const SUBJECT_KEY = 'som-dua-subject';
+    const SUBJECT_PRONOUN_RE = {
+      // attached pronoun at the end of the word: هُ هِ هَا هُمْ هِمْ (before any ، . ؛)
+      ar: /ه[ً-ْٰ]*(?:ا|م[ً-ْ]*)?(?=[\s،؛.]*$)/,
+      en: /\b(?:him|her|them|his|their)\b/gi,
+      // -hu -hi -hā -hum -him at the end of the transliteration
+      tr: /h(?:um|im|u|i|ā)(?=[^a-zāīū]*$)/
+    };
+
+    function subjectForms(s, kind) {
+      const parts = s.split('~').map(p => p.trim());
+      const re = SUBJECT_PRONOUN_RE[kind];
+      return SUBJECT_FORMS.map((f, i) => {
+        let part = parts[Math.min(i, parts.length - 1)];
+        if (re && parts.length > 1) part = part.replace(re, m => `<span class="subj-hl">${m}</span>`);
+        return `<span class="fv" data-f="${f.key}">${part}</span>`;
+      }).join('');
+    }
+
+    function getSubject() {
+      let saved = null;
+      try { saved = localStorage.getItem(SUBJECT_KEY); } catch (e) {}
+      return SUBJECT_FORMS.some(f => f.key === saved) ? saved : 'm';
+    }
+
+    function applySubject(key) {
+      document.body.setAttribute('data-subject', key);
+      try { localStorage.setItem(SUBJECT_KEY, key); } catch (e) {}
+      document.querySelectorAll('.subject-switch button').forEach(b => {
+        b.setAttribute('aria-pressed', b.dataset.f === key);
+      });
+    }
+
+    function addSubjectSwitches(rootEl) {
+      const key = getSubject();
+      rootEl.querySelectorAll('.ayah').forEach(ayah => {
+        if (!ayah.querySelector('.w-var')) return;
+        // walk back to this section's heading (or the start of its container)
+        let anchor = ayah, n = ayah.previousElementSibling;
+        while (n && !/^H[1-6]$/.test(n.tagName) && !n.classList.contains('subject-switch')) {
+          anchor = n;
+          n = n.previousElementSibling;
+        }
+        if (n && n.classList.contains('subject-switch')) return;   // section already has one
+        const sw = document.createElement('div');
+        sw.className = 'subject-switch';
+        sw.setAttribute('role', 'group');
+        sw.setAttribute('aria-label', 'Who the du\'a is for');
+        sw.innerHTML = SUBJECT_FORMS.map(f =>
+          `<button type="button" data-f="${f.key}" aria-pressed="${f.key === key}">${f.label}</button>`
+        ).join('');
+        if (n) n.after(sw); else anchor.before(sw);
+      });
+    }
+
+    document.body.setAttribute('data-subject', getSubject());
+    document.addEventListener('click', e => {
+      const b = e.target.closest && e.target.closest('.subject-switch button');
+      if (b) applySubject(b.dataset.f);
+    });
+
+    // "## {{ Hikmah | @hikmah }}" plus what follows it (up to the next heading, drawer or rule)
+    // goes in one .hikmah-box, so the whole section can carry the gleam.
+    function wrapHikmahSections(rootEl) {
+      rootEl.querySelectorAll('h2').forEach(h => {
+        if (h.parentElement.classList.contains('hikmah-box')) return;
+        if (!h.querySelector('.som-tip[data-kalima="hikmah"]')) return;
+        const box = document.createElement('div');
+        box.className = 'hikmah-box';
+        h.parentNode.insertBefore(box, h);
+        let n = h;
+        while (n && (n === h || !/^(H1|H2|H3|DETAILS|HR)$/.test(n.tagName))) {
+          const next = n.nextElementSibling;
+          box.appendChild(n);
+          n = next;
+        }
+      });
     }
 
     function groupAyahs(rootEl) {
-      const allW = Array.from(rootEl.querySelectorAll('span.w'));
+      // a reading bracket (.rd-add) is one unit of the line, with its stacks inside
+      const allW = Array.from(rootEl.querySelectorAll('span.w, span.rd-add'))
+        .filter(el => !el.parentElement.closest('.rd-add'));
       let i = 0;
       while (i < allW.length) {
         const first = allW[i];
@@ -1109,7 +1836,8 @@
             next = next.nextSibling;
             continue;
           }
-          if (next.nodeType === Node.ELEMENT_NODE && next.classList && next.classList.contains('w')) {
+          if (next.nodeType === Node.ELEMENT_NODE && next.classList &&
+              (next.classList.contains('w') || next.classList.contains('rd-add'))) {
             group.push(next);
             next = next.nextSibling;
             continue;
@@ -1143,33 +1871,70 @@
     // TOC builder v4.1
     // ════════════════════════════════════════════
     function buildTOC(target) {
+      if (window._collectionToc) return buildCollectionTOC(target);
       const tocPanel = document.getElementById('toc');
       const tocList = document.getElementById('tocList');
-      const floatTocBtn = document.getElementById('floatTocBtn');
-      const headings = target.querySelectorAll('h2, h3');
+      const hudTocBtn = document.getElementById('hudTocBtn');
+      // Sections are h2/h3 headings plus top-level drawers (the Dalīl, Ḥikmah,
+      // Original Arabic …), listed by their <summary> in document order.
+      // Embedded cards and drawers nested inside another drawer stay out.
+      const headings = Array.from(target.querySelectorAll('h2, h3, details')).filter(el =>
+        el.tagName !== 'DETAILS' ||
+        (!el.classList.contains('embed-card') && !el.classList.contains('dalil-note') &&
+         !el.parentElement.closest('details')));
 
+      // The title is not counted: a card with fewer than two sections still gets no TOC.
       if (headings.length < 2) {
         if (tocPanel) tocPanel.style.display = 'none';
-        if (floatTocBtn) floatTocBtn.style.display = 'none';
+        if (hudTocBtn) hudTocBtn.style.display = 'none';
         return;
       }
 
       tocList.innerHTML = '';
+
+      // First row: the card title (H1), a back-to-top link. Single cards only.
+      const titleEl = target.querySelector('h1');
+      if (titleEl && !titleEl.closest('details')) {
+        const tli = document.createElement('li');
+        tli.className = 'toc-title';
+        const ta = document.createElement('a');
+        ta.href = '#';
+        ta.textContent = titleEl.textContent.replace(/\s+/g, ' ').trim();
+        ta.addEventListener('click', (e) => {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          closeTOC();
+        });
+        tli.appendChild(ta);
+        tocList.appendChild(tli);
+      }
+
       headings.forEach((h, i) => {
-        if (!h.id) h.id = slugify(h.textContent) || `section-${i}`;
+        const isDrawer = h.tagName === 'DETAILS';
+        const label = (isDrawer ? h.querySelector('summary') || h : h).textContent.replace(/\s+/g, ' ').trim();
+        if (!h.id) {
+          // Repeated titles (several "Allah's Guarantee" sections) get -2, -3 …
+          const base = slugify(label) || `section-${i}`;
+          let id = base, n = 2;
+          while (document.getElementById(id)) id = `${base}-${n++}`;
+          h.id = id;
+        }
         const li = document.createElement('li');
-        li.className = h.tagName === 'H2' ? 'toc-h2' : 'toc-h3';
+        li.className = isDrawer ? 'toc-drawer' : h.tagName === 'H2' ? 'toc-h2' : 'toc-h3';
+        if (!isDrawer && h.closest('details')) li.classList.add('toc-in-drawer');   // sections written inside a drawer
         const a = document.createElement('a');
         a.href = `#${h.id}`;
-        a.textContent = h.textContent;
+        a.textContent = label;
 
         a.addEventListener('click', () => {
           const heading = document.getElementById(h.id);
-          if (heading) {
+          if (isDrawer) {
+            heading.open = true;
+          } else if (heading) {
             let node = heading.nextElementSibling;
             while (node && !['H1', 'H2', 'H3'].includes(node.tagName)) {
-              if (node.tagName === 'DETAILS') node.open = true;
-              if (node.querySelectorAll) node.querySelectorAll('details').forEach(d => d.open = true);
+              if (node.tagName === 'DETAILS' && !node.classList.contains('embed-card')) node.open = true;
+              if (node.querySelectorAll) node.querySelectorAll('details:not(.embed-card)').forEach(d => d.open = true);
               node = node.nextElementSibling;
             }
             const parentDetails = heading.closest('details');
@@ -1182,38 +1947,170 @@
         tocList.appendChild(li);
       });
 
-      if (floatTocBtn) floatTocBtn.style.display = 'flex';
+      if (hudTocBtn) hudTocBtn.style.display = 'flex';
+      wireTocButton(tocPanel, hudTocBtn);
+    }
 
-      if (floatTocBtn) {
-        floatTocBtn.onclick = (e) => {
+    // Collection and slot pages: a thin progress bar above the HUD showing the
+    // family and card being read. Cards are read top to bottom, so "current" is
+    // the last card whose top has passed a probe line near the upper third.
+    function buildCollectionProgress(target) {
+      const hud = document.getElementById('hudBar');
+      if (!hud) return;
+      const stops = [];
+      let family = '';
+      Array.from(target.children).forEach(el => {
+        if (el.tagName === 'H3') family = el.textContent.trim();
+        else if (el.matches('details.embed-card')) stops.push({ el, family });
+      });
+      if (stops.length < 2) return;
+
+      let bar = document.getElementById('colProgress');
+      if (!bar) {
+        bar = document.createElement('div');
+        bar.id = 'colProgress';
+        bar.className = 'col-progress';
+        bar.innerHTML = '<div class="col-progress-text"><span class="col-progress-family"></span>' +
+          '<span class="col-progress-card"></span><span class="col-progress-count"></span></div>' +
+          '<div class="col-progress-track"><div class="col-progress-fill"></div></div>';
+        hud.appendChild(bar);
+      }
+      const famEl = bar.querySelector('.col-progress-family');
+      const cardEl = bar.querySelector('.col-progress-card');
+      const countEl = bar.querySelector('.col-progress-count');
+      const fillEl = bar.querySelector('.col-progress-fill');
+      const n = stops.length;
+
+      let ticking = false;
+      function update() {
+        ticking = false;
+        const probe = window.innerHeight * 0.35;
+        const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+        let idx = -1;
+        stops.forEach((s, i) => { if (s.el.getBoundingClientRect().top <= probe) idx = i; });
+        bar.hidden = idx < 0;           // still on the intro, above the first card
+        if (idx < 0) return;
+        const s = stops[idx];
+        const r = s.el.getBoundingClientRect();
+        const within = Math.min(1, Math.max(0, (probe - r.top) / Math.max(r.height, 1)));
+        const frac = atEnd ? 1 : (idx + within) / n;
+        famEl.textContent = s.family ? s.family + ' ·' : '';
+        cardEl.textContent = s.el.dataset.label || s.el.dataset.path;
+        countEl.textContent = (idx + 1) + ' / ' + n;
+        fillEl.style.width = (frac * 100).toFixed(1) + '%';
+      }
+      const schedule = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+      window.addEventListener('scroll', schedule, { passive: true });
+      window.addEventListener('resize', schedule);
+      // Embeds load async and change heights; recompute as they settle.
+      if (window.ResizeObserver) new ResizeObserver(schedule).observe(target);
+      update();
+    }
+
+    function wireTocButton(tocPanel, hudTocBtn) {
+      if (hudTocBtn) {
+        hudTocBtn.onclick = (e) => {
           e.stopPropagation();
           if (tocPanel.style.display === 'block') closeTOC();
           else openTOC();
         };
       }
 
+      if (window._tocOutsideBound) return;
+      window._tocOutsideBound = true;
       document.addEventListener('click', (e) => {
         if (tocPanel.style.display === 'block' &&
           !tocPanel.contains(e.target) &&
-          e.target !== floatTocBtn &&
-          !(floatTocBtn && floatTocBtn.contains(e.target))) {
+          e.target !== hudTocBtn &&
+          !(hudTocBtn && hudTocBtn.contains(e.target))) {
           closeTOC();
         }
       });
     }
 
+    // Collection and slot pages: the TOC lists the embedded cards.
+    // Tapping one opens + scrolls to it and unfolds that card's own h2/h3
+    // sections underneath (one card unfolded at a time).
+    function buildCollectionTOC(target) {
+      const tocPanel = document.getElementById('toc');
+      const tocList = document.getElementById('tocList');
+      const hudTocBtn = document.getElementById('hudTocBtn');
+      const cards = target.querySelectorAll('details.embed-card');
+      tocList.innerHTML = '';
+      if (cards.length < 2) {
+        if (tocPanel) tocPanel.style.display = 'none';
+        if (hudTocBtn) hudTocBtn.style.display = 'none';
+        return;
+      }
+
+      const lis = [];
+      cards.forEach((card, i) => {
+        const li = document.createElement('li');
+        li.className = 'toc-h2 toc-card';
+        const a = document.createElement('a');
+        a.href = '#';
+        a.textContent = card.dataset.label || card.dataset.path;
+        const sub = document.createElement('ul');
+        sub.className = 'toc-sub';
+        sub.hidden = true;
+        li.append(a, sub);
+        lis.push(li);
+
+        a.addEventListener('click', async (e) => {
+          e.preventDefault();
+          card.open = true;
+          card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          const wasOpen = li.classList.contains('is-unfolded');
+          lis.forEach(l => { l.classList.remove('is-unfolded'); l.querySelector('.toc-sub').hidden = true; });
+          if (wasOpen) return;
+          if (!sub.childElementCount) {
+            if (!card.querySelector('.embed-footer')) { try { await loadEmbed(card.dataset.path); } catch (_) {} }
+            card.querySelectorAll('.embed-body h2, .embed-body h3').forEach((h, j) => {
+              if (!h.id) h.id = `emb-${i}-${j}`;
+              const sli = document.createElement('li');
+              sli.className = h.tagName === 'H2' ? 'toc-h2' : 'toc-h3';
+              const sa = document.createElement('a');
+              sa.href = `#${h.id}`;
+              sa.textContent = h.textContent;
+              sa.addEventListener('click', (ev) => {
+                ev.preventDefault();
+                card.open = true;
+                let node = h.nextElementSibling;
+                while (node && !['H1', 'H2', 'H3'].includes(node.tagName)) {
+                  if (node.tagName === 'DETAILS') node.open = true;
+                  if (node.querySelectorAll) node.querySelectorAll('details').forEach(d => d.open = true);
+                  node = node.nextElementSibling;
+                }
+                const pd = h.closest('details:not(.embed-card)');
+                if (pd) pd.open = true;
+                h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                closeTOC();
+              });
+              sli.appendChild(sa);
+              sub.appendChild(sli);
+            });
+          }
+          if (sub.childElementCount) { li.classList.add('is-unfolded'); sub.hidden = false; }
+        });
+        tocList.appendChild(li);
+      });
+
+      if (hudTocBtn) hudTocBtn.style.display = 'flex';
+      wireTocButton(tocPanel, hudTocBtn);
+    }
+
     function openTOC() {
       const tocPanel = document.getElementById('toc');
-      const floatTocBtn = document.getElementById('floatTocBtn');
+      const hudTocBtn = document.getElementById('hudTocBtn');
       if (tocPanel) tocPanel.style.display = 'block';
-      if (floatTocBtn) floatTocBtn.classList.add('toc-open');
+      if (hudTocBtn) hudTocBtn.classList.add('toc-open');
     }
 
     function closeTOC() {
       const tocPanel = document.getElementById('toc');
-      const floatTocBtn = document.getElementById('floatTocBtn');
+      const hudTocBtn = document.getElementById('hudTocBtn');
       if (tocPanel) tocPanel.style.display = 'none';
-      if (floatTocBtn) floatTocBtn.classList.remove('toc-open');
+      if (hudTocBtn) hudTocBtn.classList.remove('toc-open');
     }
 
     // ════════════════════════════════════════════
@@ -1236,10 +2133,506 @@
     // ════════════════════════════════════════════
     // Markdown fetch & render
     // ════════════════════════════════════════════
+    // Shared by the file loader and the live preview (web/preview.html).
+    // Preview only: render block by block so every element carries the
+    // source line it came from (data-line) 〜 drives the caret highlight.
+    function renderWithLines(src, offset) {
+      const tokens = marked.lexer(src);
+      const nl = (t) => (t.match(/\n/g) || []).length;
+      let line = offset + 1;
+      let out = '';
+      for (const tok of tokens) {
+        const start = line;
+        line += nl(tok.raw);
+        if (tok.type === 'space') continue;
+        const one = [tok];
+        one.links = tokens.links;
+        const html = marked.parser(one)
+          .replace(/^(\s*)<([a-zA-Z][\w-]*)/, `$1<$2 data-line="${start}"`);
+        out += html.replace(/(?<!\\)\[\[/g, (m, idx) => `⁠${start + nl(html.slice(0, idx))}⁠[[`);
+      }
+      return out;
+    }
+
+    function focusLine(line, scroll, keepClosed) {
+      const target = document.getElementById('markdown-target');
+      document.querySelectorAll('.src-hl').forEach(e => e.classList.remove('src-hl'));
+      if (!line) return;
+
+      let els;
+      if (line <= (window._metaLines || 0)) {
+        els = Array.from(document.querySelectorAll('#orb-corner-wrap .orb'));
+      } else {
+        const all = Array.from(target.querySelectorAll('[data-line]'));
+        let best = 0;
+        all.forEach(e => { const n = +e.dataset.line; if (n <= line && n > best) best = n; });
+        els = all.filter(e => +e.dataset.line === best)
+                 .map(e => e.tagName === 'DETAILS' ? (e.querySelector('summary') || e) : e);
+        // keepClosed: the reader just clicked a drawer's summary 〜 let that click
+        // toggle it instead of force-opening it here and having it toggle shut.
+        if (!keepClosed) els.forEach(e => {
+          let d = e.parentElement && e.parentElement.closest('details');
+          while (d) { d.open = true; d = d.parentElement && d.parentElement.closest('details'); }
+        });
+      }
+      els.forEach(e => e.classList.add('src-hl'));
+      if (scroll && els[0]) {
+        const r = els[0].getBoundingClientRect();
+        if (r.top < 60 || r.bottom > window.innerHeight - 90) {
+          els[0].scrollIntoView({ block: 'center', behavior: 'smooth' });
+        }
+      }
+    }
+
+    // ════════════════════════════════════════════
+    // Embedded cards:  [label](?file=path/to/card.md "embed")
+    // Renders the whole atomic card as a collapsed drawer inside this one.
+    // Capped at one level 〜 links inside an embedded card stay plain links.
+    // ════════════════════════════════════════════
+    const EMBED_TEXT = new Map();      // path → markdown (successful loads)
+    const EMBED_PENDING = new Map();   // path → in-flight fetch
+    const EMBED_OPEN = new Set();      // paths the reader has expanded (survives preview re-renders)
+
+    function embedGradeClass(meta) {
+      const probe = ((meta.grade || meta['right-orb'] || '')).toLowerCase();
+      if (/sahih|ṣaḥīḥ/.test(probe)) return 'g-sahih';
+      if (/hasan|ḥasan/.test(probe)) return 'g-hasan';
+      if (/daif|ḍaʿīf/.test(probe)) return 'g-daif';
+      if (/mawdu|mawḍūʿ/.test(probe)) return 'g-mawdu';
+      if (/mutawatir|mutawātir/.test(probe)) return 'g-mutawatir';
+      if (/^qur/.test(probe)) return 'g-quran';
+      if (/^amalan/.test(probe)) return 'g-amalan';
+      return '';
+    }
+
+    function loadEmbed(path) {
+      if (EMBED_PENDING.has(path)) return EMBED_PENDING.get(path);
+      const p = fetch('../' + path)
+        .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.text(); })
+        .then(md => { EMBED_TEXT.set(path, md); return md; })
+        .finally(() => EMBED_PENDING.delete(path));
+      EMBED_PENDING.set(path, p);
+      return p;
+    }
+
+    function fillEmbed(card, md, path, label) {
+      const { meta, stripped } = parseMetaBlock(md);
+      const m = meta || {};
+      const badgeText = m.grade ? m.grade.toUpperCase()
+        : (m['right-orb-compact'] || (m['right-orb'] || '').replace(LEADING_ICON_RE, ''));
+      const summary = card.querySelector('summary');
+      summary.innerHTML = '';
+      if (badgeText) {
+        const b = document.createElement('span');
+        b.className = 'embed-badge ' + embedGradeClass(m);
+        b.textContent = badgeText;
+        summary.appendChild(b);
+      }
+      const l = document.createElement('span');
+      l.textContent = label;
+      summary.appendChild(l);
+
+      const body = card.querySelector('.embed-body');
+      body.innerHTML = marked.parse(stripped);
+      parseWordStacks(body);
+
+      const foot = document.createElement('div');
+      foot.className = 'embed-footer';
+      const ref = m['left-orb'] ? document.createElement('span') : null;
+      if (ref) { ref.textContent = m['left-orb'] + ' · '; foot.appendChild(ref); }
+      const a = document.createElement('a');
+      a.href = 'render.html?file=' + encodeURI(path);
+      a.target = '_blank'; a.rel = 'noopener';
+      a.textContent = 'Open standalone ↗';
+      foot.appendChild(a);
+      body.appendChild(foot);
+    }
+
+    function makeEmbed(path, label, line) {
+      const card = document.createElement('details');
+      card.className = 'embed-card';
+      card.dataset.path = path;
+      card.dataset.label = label;
+      if (line) card.dataset.line = line;
+      card.open = EMBED_OPEN.has(path);
+      card.innerHTML = '<summary></summary><div class="embed-body"></div>';
+      card.querySelector('summary').textContent = label;
+      card.addEventListener('toggle', () => { card.open ? EMBED_OPEN.add(path) : EMBED_OPEN.delete(path); });
+
+      const body = card.querySelector('.embed-body');
+      if (EMBED_TEXT.has(path)) {
+        fillEmbed(card, EMBED_TEXT.get(path), path, label);   // cached: no flash while typing
+      } else {
+        body.innerHTML = '<p class="embed-status">Loading…</p>';
+        loadEmbed(path)
+          .then(md => fillEmbed(card, md, path, label))
+          .catch(() => { body.innerHTML = `<p class="embed-status err">⚠️ Could not load <code></code></p>`; body.querySelector('code').textContent = path; });
+      }
+      return card;
+    }
+
+    function expandEmbeds(root) {
+      root.querySelectorAll('a[title="embed"]').forEach(a => {
+        const m = (a.getAttribute('href') || '').match(/^\?file=([^#]+\.md)$/);
+        if (!m) return;
+        let path;
+        try { path = decodeURI(m[1]).trim(); } catch (e) { path = m[1].trim(); }
+        const label = a.textContent.trim() || path;
+
+        let block = a.closest('p, li');
+        if (!block) { block = a; while (block.parentElement && block.parentElement !== root) block = block.parentElement; }
+        const card = makeEmbed(path, label, block.dataset && block.dataset.line);
+
+        if (block.tagName === 'P' && block.textContent.trim() === a.textContent.trim()) block.replaceWith(card);
+        else if (block.tagName === 'LI') block.appendChild(card);
+        else block.after(card);
+      });
+    }
+
+    // Renders markdown with the card pipeline (word stacks, ayah grouping, tooltips, embeds) into a
+    // detached element. web/tips.js uses it to draw a glossary entry as a mini card in its popover.
+    window.somRenderInto = function (md, el) {
+      marked.setOptions({ gfm: true, breaks: false });
+      el.innerHTML = marked.parse(md);
+      parseWordStacks(el);
+      expandEmbeds(el);
+    };
+
+    // ════════════════════════════════════════════
+    // Live preview: patch, don't rebuild.
+    // The builder re-renders after every pause in typing. Replacing the whole card reloaded the
+    // follow-along video and every embed and closed the drawers the author had open. Instead the new
+    // version is built off-screen and only the blocks that changed are swapped into the live card;
+    // untouched blocks (and the iframes, open drawers and pinned video inside them) stay as they are.
+    // Used for the preview only; published pages still render in one pass.
+    // ════════════════════════════════════════════
+    const SIG_TRANSIENT = new Set(['src-hl', 'pinned', 'is-open', 'is-unfolded']);
+
+    // What a block "is", ignoring things that only change at runtime: ids added for the TOC, the
+    // open state of drawers, source line numbers, the pinned state of the video, the caret highlight.
+    function previewSig(el) {
+      return el.outerHTML
+        .replace(/ data-line="\d+"/g, '')
+        .replace(/ id="[^"]*"/g, '')
+        .replace(/ open=""/g, '')
+        .replace(/class="([^"]*)"/g, (m, c) => {
+          const k = c.split(/\s+/).filter(x => x && !SIG_TRANSIENT.has(x)).join(' ');
+          return k ? 'class="' + k + '"' : '';
+        })
+        .replace(/ +>/g, '>')
+        .replace(/📌 Pinned/g, '📌 Follow along');
+    }
+
+    const hasLooseText = (el) => Array.from(el.childNodes).some(n => n.nodeType === 3 && n.textContent.trim());
+
+    function lcsPairs(a, b) {   // longest common subsequence of two int arrays → [[i, j], …] in order
+      const n = a.length, m = b.length;
+      const dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+      for (let i = n - 1; i >= 0; i--)
+        for (let j = m - 1; j >= 0; j--)
+          dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+      const out = [];
+      let i = 0, j = 0;
+      while (i < n && j < m) {
+        if (a[i] === b[j]) { out.push([i, j]); i++; j++; }
+        else if (dp[i + 1][j] >= dp[i][j + 1]) i++;
+        else j++;
+      }
+      return out;
+    }
+
+    const lineEls = (el) => [el].concat(Array.from(el.querySelectorAll('[data-line]'))).filter(e => e.hasAttribute('data-line'));
+
+    // A kept block keeps its DOM, but its source line numbers may have moved (lines added above it).
+    function syncLines(o, n) {
+      const a = lineEls(o), b = lineEls(n);
+      if (a.length !== b.length) return false;
+      a.forEach((e, i) => e.setAttribute('data-line', b[i].getAttribute('data-line')));
+      return true;
+    }
+
+    // A block that must be replaced still inherits the reader's state: open drawers and the pinned video.
+    function carryState(o, n) {
+      const drawers = (el) => (el.tagName === 'DETAILS' ? [el] : []).concat(Array.from(el.querySelectorAll('details')));
+      const od = drawers(o), nd = drawers(n);
+      if (od.length === nd.length) od.forEach((d, i) => { if (!d.classList.contains('embed-card')) nd[i].open = d.open; });
+      const videos = (el) => (el.matches('.video-card') ? [el] : []).concat(Array.from(el.querySelectorAll('.video-card')));
+      const ov = videos(o), nv = videos(n);
+      if (ov.length === nv.length) ov.forEach((v, i) => {
+        if (v.classList.contains('pinned')) {
+          nv[i].classList.add('pinned');
+          const b = nv[i].querySelector('.video-pin-toggle');
+          if (b) b.textContent = '📌 Pinned';
+        }
+      });
+    }
+
+    // Make oldP's element children match newP's, touching as little as possible.
+    function patchChildren(oldP, newP, depth) {
+      const O = Array.from(oldP.children), N = Array.from(newP.children);
+      const ids = new Map();
+      const id = (s) => { if (!ids.has(s)) ids.set(s, ids.size); return ids.get(s); };
+      const pairs = lcsPairs(O.map(el => id(previewSig(el))), N.map(el => id(previewSig(el))));
+      let oi = 0, ni = 0;
+
+      // The stretch between two kept blocks: pair up old and new blocks by position.
+      const flush = (oEnd, nEnd, ref) => {
+        const olds = O.slice(oi, oEnd), news = N.slice(ni, nEnd);
+        const k = Math.min(olds.length, news.length);
+        for (let x = 0; x < k; x++) {
+          const o = olds[x], n = news[x];
+          if (depth < 2 && o.tagName === 'DETAILS' && n.tagName === 'DETAILS' && !hasLooseText(o) && !hasLooseText(n)) {
+            // a drawer that was edited: patch inside it, so it stays open and its embeds stay loaded
+            Array.from(n.attributes).forEach(a => {
+              if (a.name !== 'open' && a.name !== 'id' && o.getAttribute(a.name) !== a.value) o.setAttribute(a.name, a.value);
+            });
+            Array.from(o.attributes).forEach(a => {
+              if (a.name !== 'open' && a.name !== 'id' && !n.hasAttribute(a.name) && !SIG_TRANSIENT.has(a.name)) o.removeAttribute(a.name);
+            });
+            patchChildren(o, n, depth + 1);
+          } else {
+            carryState(o, n);
+            o.replaceWith(n);
+          }
+        }
+        olds.slice(k).forEach(o => o.remove());
+        news.slice(k).forEach(n => oldP.insertBefore(n, ref));
+      };
+
+      pairs.forEach(([i, j]) => {
+        flush(i, j, O[i]);
+        if (!syncLines(O[i], N[j])) { carryState(O[i], N[j]); O[i].replaceWith(N[j]); }
+        oi = i + 1; ni = j + 1;
+      });
+      flush(O.length, N.length, null);
+    }
+
+    function patchPreview(target, scratch) {
+      if (!target.children.length || hasLooseText(target) || hasLooseText(scratch)) {
+        target.innerHTML = '';
+        while (scratch.firstChild) target.appendChild(scratch.firstChild);
+        return;
+      }
+      patchChildren(target, scratch, 0);
+      Array.from(target.childNodes).forEach(n => { if (n.nodeType === 3 && !n.textContent.trim()) n.remove(); });
+    }
+
+    function renderCard(md, withLines) {
+      const target = document.getElementById('markdown-target');
+      marked.setOptions({ gfm: true, breaks: false });
+      const { meta, stripped } = parseMetaBlock(md);
+      const nlCount = (t) => (t.match(/\n/g) || []).length;
+      window._metaLines = nlCount(md) - nlCount(stripped);
+      const metaCardHTML = renderMetaCard(meta);
+
+      const orbTarget = document.getElementById('orb-corner-wrap');
+
+      if (withLines) {
+        // live preview: build off-screen, then patch only what changed (videos and open drawers survive)
+        const scratch = document.createElement('div');
+        scratch.innerHTML = renderWithLines(stripped, window._metaLines);
+        parseWordStacks(scratch);
+        expandEmbeds(scratch);   // before the TOC so embedded headings never enter it
+        patchPreview(target, scratch);
+      } else {
+        target.innerHTML = marked.parse(stripped);
+        parseWordStacks(target);
+        expandEmbeds(target);   // before the TOC so embedded headings never enter it
+      }
+      buildTOC(target);
+
+      const h1 = target.querySelector('h1');
+      if (h1) document.title = h1.textContent + ' · ' + APP_META.short;
+      if (orbTarget) {
+        orbTarget.innerHTML = metaCardHTML;
+        orbTarget.style.display = orbTarget.children.length ? '' : 'none';
+      }
+      window._cardMeta = meta || null;
+      revealShareButton();
+    }
+
+    // ════════════════════════════════════════════
+    // Share this card 〜 Web Share API where available (native
+    // share sheet: WhatsApp / Messages / etc.), clipboard-copy
+    // fallback everywhere else. The URL is just the page's own
+    // ?file= link, so the receiver lands on this exact card 〜
+    // and pwa-install.js already shows them the install banner.
+    // ════════════════════════════════════════════
+    function revealShareButton() {
+      const btn = document.getElementById('shareCardBtn');
+      if (btn) btn.style.display = '';
+    }
+
+    function showShareToast(msg) {
+      const toast = document.getElementById('shareToast');
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.hidden = false;
+      requestAnimationFrame(() => toast.classList.add('is-visible'));
+      clearTimeout(toast._hideTimer);
+      toast._hideTimer = setTimeout(() => {
+        toast.classList.remove('is-visible');
+        setTimeout(() => { toast.hidden = true; }, 200);
+      }, 2200);
+    }
+
+    async function shareCard() {
+      const meta = window._cardMeta || {};
+      const h1 = document.querySelector('#markdown-target h1');
+      const title = (h1 ? h1.textContent : document.title).trim();
+      const source = (meta['left-orb'] || '').replace(LEADING_ICON_RE, '').trim();
+      const grade = (meta['right-orb'] || meta.grade || '').replace(LEADING_ICON_RE, '').trim();
+      const tagline = [source, grade].filter(Boolean).join(' · ');
+      const text = `${title}${tagline ? '\n' + tagline : ''}\n\nRecited word-by-word, fully sourced, on ${APP_META.name}.`;
+      // Inside the card sheet the address carries ?sheet=1: share the plain card.
+      const shareUrl = new URL(window.location.href);
+      shareUrl.searchParams.delete('sheet');
+      const url = shareUrl.href;
+
+      if (navigator.share) {
+        try { await navigator.share({ title, text, url }); }
+        catch (err) { if (err && err.name !== 'AbortError') console.warn('Share failed:', err); }
+        return;
+      }
+
+      try {
+        await navigator.clipboard.writeText(url);
+        showShareToast('Link copied. Paste it anywhere');
+      } catch (err) {
+        showShareToast(url);
+      }
+    }
+
+    document.getElementById('shareCardBtn').addEventListener('click', shareCard);
+
     document.addEventListener('DOMContentLoaded', async () => {
       const params = new URLSearchParams(window.location.search);
       const file = params.get('file');
       const target = document.getElementById('markdown-target');
+
+      // Preview mode: web/preview.html embeds this page and posts markdown
+      // in, so the pasted card renders with exactly the live styling.
+      if (params.get('preview')) {
+        target.innerHTML = '';
+
+        // Same HUD as a published card, minus the navigation: Back / Next
+        // and Home are greyed out, the TOC works against the pasted markdown.
+        const hud = document.getElementById('somHudNav');
+        hud.innerHTML = `${somRenderHudEnd(null, 'prev')}${somRenderHudEnd(null, 'next')}`;
+        hud.hidden = false;
+        const hudHome = document.getElementById('hudHome');
+        hudHome.removeAttribute('href');
+        hudHome.classList.add('is-disabled');
+        hudHome.style.cssText = 'opacity:.35;cursor:not-allowed;';
+        hudHome.title = 'Not linked in preview';
+
+        // Click anywhere on the card → tell the editor which source line it came from.
+        document.addEventListener('click', (e) => {
+          const a = e.target.closest('a');
+          if (a && a.target !== '_blank' && !(a.getAttribute('href') || '').startsWith('#')) e.preventDefault();   // keep the preview in place
+          if (e.target.closest('#hudBar, #toc')) return;
+          let line = 0;
+          const orb = e.target.closest('#orb-corner-wrap');
+          if (orb) line = 1;
+          else {
+            const el = e.target.closest('[data-line]');
+            if (el) line = +el.dataset.line;
+          }
+          if (line) {
+            focusLine(line, false, !!e.target.closest('summary'));
+            window.parent.postMessage({ type: 'som-goto', line }, '*');
+          }
+        });
+
+        window.addEventListener('message', (e) => {
+          // Only our own preview page may send markdown in: it is drawn as HTML.
+          // Opened straight from disk, pages have no usable origin to compare.
+          if (e.source !== window.parent) return;
+          if (location.protocol !== 'file:' && e.origin !== location.origin) return;
+          if (e.data && e.data.type === 'som-focus') { focusLine(e.data.line, true); return; }
+          if (!e.data || e.data.type !== 'som-preview') return;
+          const y = window.scrollY;
+          try { renderCard(e.data.md || '', true); focusLine(e.data.line, false); }
+          catch (err) { target.innerHTML = `<p style="color: var(--accent-crimson);">⚠️ ${err.message}</p>`; }
+          window.scrollTo(0, y);
+        });
+        // Embedded players (QuranWBW, YouTube) grab keyboard focus when they load. Tell the builder, so it
+        // can hand the keyboard back to the editor, and tell it when the reader really clicks in here.
+        document.addEventListener('load', (e) => {
+          if (e.target && e.target.tagName === 'IFRAME') window.parent.postMessage({ type: 'som-iframe-loaded' }, '*');
+        }, true);
+        document.addEventListener('pointerdown', (e) => {
+          if (e.isTrusted) window.parent.postMessage({ type: 'som-preview-touched' }, '*');
+        }, true);
+        window.parent.postMessage({ type: 'som-preview-ready' }, '*');
+        return;
+      }
+
+      // Built first, and unconditionally 〜 a card that failed to load is
+      // exactly when the reader most needs a way back to the menu.
+      somBuildCardNav();
+
+      // ?collection=<set id>  〜 a shipped set;  ?slot=<prayer.role> 〜 one slot of the reader's plan
+      // (web/plan.js);  ?qalb=<state id> 〜 one heart state's duʿās (web/qalb-data.js).
+      // Each becomes a card of embeds, same drawers as authored cards.
+      if (params.get('collection') || params.get('slot') || params.get('qalb') || params.get('favorites') === '1') {
+        try {
+          const id = params.get('collection');
+          const presets = (typeof PRESET_COLLECTIONS !== 'undefined') ? PRESET_COLLECTIONS : [];
+          const preset = id ? presets.find(c => c.id === id) : null;
+          const cols = JSON.parse(localStorage.getItem('som-collections') || '[]');
+          const slotId = params.get('slot');
+          const qalbId = params.get('qalb');
+          let col = qalbId
+            ? (window.SomQalb ? SomQalb.asCollection(qalbId) : null)
+            : slotId
+            ? (window.SomPlan ? SomPlan.asCollection(slotId) : null)
+            : (preset || (Array.isArray(cols) ? (id ? cols.find(c => c.id === id) : cols[0]) : null));
+          if (!col) {
+            target.innerHTML = `<p style="color: var(--accent-crimson);">⚠️ Collection not found. <a href="../index.html">Back to home</a>.</p>`;
+            return;
+          }
+          // A set skips the reader's locked cards, as a slot does. Qalb pages never lock.
+          if (!qalbId && !slotId && window.SomPlan) col = Object.assign({}, col, SomPlan.openItems(col.items));
+          // Set items take bare content paths; tolerate a pasted
+          // "web/render.html?file=" wrapper rather than fetching this page.
+          const items = (Array.isArray(col.items) ? col.items : []).map(it =>
+            it && it.path ? Object.assign({}, it, { path: it.path.replace(/^(\.\.\/)?(web\/)?render\.html\?file=/, '') }) : it);
+          const realItems = items.filter(it => it && it.type !== 'family');
+          const skippedText = col.skipped
+            ? `🔒 ${col.skipped} locked card${col.skipped === 1 ? '' : 's'} skipped by your Grades filter.` : '';
+          if (!realItems.length && col.skipped) {
+            target.innerHTML = `<p class="embed-status">${skippedText} Go back and tick more grades, or slide a card open, to read it here.</p>`;
+            return;
+          }
+          if (!realItems.length) {
+            target.innerHTML = `<p class="embed-status">Nothing in here yet. Open <a href="../index.html">Action view</a> and tap <strong>✎ Edit</strong> to fill this slot.</p>`;
+            return;
+          }
+          const esc = s => String(s).replace(/([\\\[\]])/g, '\\$1');
+          // Family-divider rows become a subheading; real items become embeds.
+          const link = it => it.type === 'family'
+            ? `### ${it.icon ? it.icon + ' ' : ''}${esc(it.label)}`
+            : `[${esc(it.label || it.path)}](?file=${encodeURI(it.path).replace(/[()]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase())} "embed")`;
+          // A set is read top to bottom 〜 unfold every card so it scrolls like one page.
+          realItems.forEach(it => EMBED_OPEN.add(it.path));
+          window._collectionToc = true;
+          const moreLine = col.moreHref
+            ? `[Read the etiquette →](?file=${encodeURI(col.moreHref)})\n\n`
+            : '';
+          renderCard(
+            `# ${col.name || 'Collection'}\n\n` +
+            (col.summary ? `*${col.summary}*\n\n` : (col.note ? `*${col.note}*\n\n` : '')) +
+            (skippedText ? skippedText + '\n\n' : '') +
+            moreLine +
+            items.map(link).join('\n\n') + '\n');
+          buildCollectionProgress(target);
+        } catch (err) {
+          console.error(err);
+          target.innerHTML = `<p style="color: var(--accent-crimson);">⚠️ Could not load this collection.</p>`;
+        }
+        return;
+      }
 
       if (!file) {
         target.innerHTML = `<p style="color: var(--accent-crimson);">⚠️ No file specified. Append <code>?file=yourfile.md</code> to the URL.</p>`;
@@ -1249,27 +2642,8 @@
       try {
         const res = await fetch('../' + file);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const md = await res.text();
-
-        marked.setOptions({ gfm: true, breaks: false });
-        const { meta, stripped } = parseMetaBlock(md);
-        const metaCardHTML = renderMetaCard(meta);
-
-        const orbTarget = document.getElementById('orb-corner-wrap');
-        if (orbTarget && metaCardHTML) {
-          orbTarget.innerHTML = metaCardHTML;
-          orbTarget.style.display = 'flex';
-          initOrbScrollWatcher();
-        }
-
-        target.innerHTML = marked.parse(stripped);
-
-        parseWordStacks(target);
-        buildTOC(target);
+        renderCard(await res.text());
         handleHashOpen();
-
-        const h1 = target.querySelector('h1');
-        if (h1) document.title = h1.textContent;
       } catch (err) {
         console.error(err);
         target.innerHTML = `
@@ -1283,10 +2657,22 @@
     document.fonts.ready.then(() => {
       const hasUthmanic = Array.from(document.fonts).some(f => f.family.includes('UthmanicHafs') && f.status === 'loaded');
       if (!hasUthmanic) {
-        console.info('ℹ️  KFGQPC UthmanicHafs not found at ../fonts/UthmanicHafsVer18.ttf — falling back to Amiri Quran.');
+        console.info('ℹ️  KFGQPC UthmanicHafs not found at ../fonts/UthmanicHafsVer18.ttf 〜 falling back to Amiri Quran.');
       }
     });
   </script>
+
+  <!-- ═══ PWA service worker 〜 offline support ═══ -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('../sw.js').catch((err) => {
+          console.warn('SW registration failed:', err);
+        });
+      });
+    }
+  </script>
+  <script src="pwa-install.js"></script>
 </body>
 </html> 
 
